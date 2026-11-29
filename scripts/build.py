@@ -140,6 +140,13 @@ def analytics_tag():
             f'<script data-goatcounter="https://{code}.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>\n')
 
 
+def station_text(b, info):
+    """Name, first sentence and source of a walk station from the Wikipedia data."""
+    i = info.get(b.get('wikidata'), {})
+    nm = (i.get('title') or b.get('name') or b.get('wikidata')).replace(' (Lübeck)', '')
+    return {'name': nm, 'short_name': nm, 'blurb': first_sentence(i.get('intro') or ''), 'source': i.get('title') and {'title': i['title'], 'url': i.get('url')}}
+
+
 def first_sentence(text):
     """The opening sentence of a Wikipedia introduction (abbreviations like St. and dates stay intact)."""
     text = re.sub(r'\s+', ' ', text).strip()
@@ -347,13 +354,16 @@ def city_page(name, config, cities, outline=None, tiles=None, fill=None, base=''
                 by_q[b['wikidata']] = b
         import hashlib
         key = hashlib.sha256(tour_file.read_bytes() + (bundle / 'walkable.json').read_bytes() + (bundle / 'buildings.json').read_bytes()
-                             + (info_file.read_bytes() if info_file.exists() else b'')
-                             + b''.join(f.read_bytes() for f in sorted((ROOT / 'info').glob(f'{name}.*.json')) if 'stolper' not in f.name)
+                             + b''.join(f.read_bytes() for f in sorted((ROOT / 'info').glob(f'{name}.*.json')) if 'stolper' not in f.name and f != info_file)
                              + Path(__file__).read_bytes()).hexdigest()
         cache = ROOT / 'config' / f'{name}.walks.json'
         ids = hit_ids(bundle)
         if ids is None and cache.exists() and json.loads(cache.read_text())['key'] == key:
             tours = json.loads(cache.read_text())['tours']           # CI: paths measured locally against the hit map
+            for t in tours:                                          # names and texts from today's Wikipedia data; the paths do not depend on them
+                for st in t['stations']:
+                    b = st.get('building') and next((x for x in by_q.values() if x['id'] == st['building']), None)
+                    if b: st.update(station_text(b, info))
         else:
             if ids is None: print(f'warning: {name}: no hit map, walk paths drawn without hiding (run the build locally)')
             walk = Walk(bundle, ids); places = Places(name, bundle)
@@ -375,11 +385,8 @@ def city_page(name, config, cities, outline=None, tiles=None, fill=None, base=''
                     b = by_q.get(st['wikidata'])
                     if not b:
                         print(f"warning: tour {t['id']}: {st['wikidata']} not in bundle"); continue
-                    i = info.get(st['wikidata'], {})
-                    nm = (i.get('title') or b.get('name') or st['wikidata']).replace(' (Lübeck)', '')
-                    station = {'id': f"{t['id']}-{k + 1}", 'name': nm, 'short_name': nm, 'x': b['centre'][0], 'y': b['centre'][1],
-                               'view_width': 900, 'building': b['id'], 'blurb': first_sentence(i.get('intro') or ''),
-                               'source': i.get('title') and {'title': i['title'], 'url': i.get('url')}}
+                    station = {'id': f"{t['id']}-{k + 1}", **station_text(b, info), 'x': b['centre'][0], 'y': b['centre'][1],
+                               'view_width': 900, 'building': b['id']}
                     if st.get('quiz'): station['quiz'] = st['quiz']
                     if previous:
                         metres, path = walk.route(previous, b, at); at = walk.end

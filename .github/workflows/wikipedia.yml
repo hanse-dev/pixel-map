@@ -1,0 +1,37 @@
+name: Wikipedia-Daten aktualisieren
+# Monthly: fetch the building texts, facts and images again; a pull request only when entries changed.
+on:
+  schedule:
+    - cron: '17 4 3 * *'          # the 3rd of each month, 04:17 UTC
+  workflow_dispatch:
+permissions:
+  contents: write
+  pull-requests: write
+concurrency:
+  group: wikipedia-update
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.13'
+      - run: python scripts/fetch_info.py cities/luebeck --lang de
+      - id: changes
+        run: |
+          if python scripts/info_changes.py luebeck --out "$RUNNER_TEMP/pr.md"; then echo "changed=true" >> "$GITHUB_OUTPUT"; fi
+      - if: steps.changes.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          branch="wikipedia-$(date -u +%Y-%m)"
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898729+github-actions[bot]@users.noreply.github.com'
+          git switch -c "$branch"
+          git add info/
+          git commit -m "Wikipedia-Daten $(date -u +%Y-%m)"
+          git push --force origin "$branch"
+          gh pr view "$branch" >/dev/null 2>&1 \
+            && gh pr edit "$branch" --body-file "$RUNNER_TEMP/pr.md" \
+            || gh pr create --head "$branch" --title "Wikipedia-Daten $(date -u +%Y-%m)" --body-file "$RUNNER_TEMP/pr.md"

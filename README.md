@@ -15,6 +15,7 @@ Illustrative, not survey-grade. Live: https://hanse-dev.github.io/pixel-map/
 
 Local preview: `python3 scripts/build.py && python3 -m http.server -d _site 8000` (needs Pillow).
 Update texts after a new bundle: `python3 scripts/fetch_info.py cities/luebeck --lang de`.
+Every month `.github/workflows/wikipedia.yml` fetches them again and opens a pull request when entries changed (`scripts/info_changes.py` lists them, and which narrations to redo).
 
 ## Credits and licences
 

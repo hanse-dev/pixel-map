@@ -91,7 +91,7 @@ Offene Punkte für Pixel Map, die Lübeck-Karte und die Spiele. Stand: 22.11.202
 
 ## Infrastruktur
 
-- [ ] Entscheidung: monatliche automatische Aktualisierung der Wikipedia-Daten als Pull Request (braucht ausdrückliche Freigabe)
+- [x] Monatliche Aktualisierung der Wikipedia-Daten als Pull Request (am 3. jedes Monats, `.github/workflows/wikipedia.yml`); PR nur bei echten Änderungen, mit Liste der neu zu vertonenden Texte. Die Wege der Rundgänge hängen nicht mehr an den Texten (kein lokaler Build nötig)
 - [ ] GitHub zeigt für `pixel-map` noch 848 MB; falls das nach einigen Tagen nicht sinkt, GitHub-Support um Bereinigung bitten
 
 ## Geschichte einzelner Häuser (Ideen)
