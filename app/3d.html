@@ -115,13 +115,14 @@ let pins = [], fly = null, tour = null;
 function flyTo(b) {                         // keep the viewing direction, come close enough to see the whole building
   const c = b.box.getCenter(new THREE.Vector3()), size = b.box.getSize(new THREE.Vector3()).length();
   const dir = camera.position.clone().sub(controls.target).normalize(), dist = Math.max(220, size * 2.2);
-  fly = { t: matchMedia('(prefers-reduced-motion: reduce)').matches ? 1 : 0, from: [controls.target.clone(), camera.position.clone()], to: [c, c.clone().add(dir.multiplyScalar(dist))] };
+  fly = { start: matchMedia('(prefers-reduced-motion: reduce)').matches ? -1e9 : performance.now(), from: [controls.target.clone(), camera.position.clone()], to: [c, c.clone().add(dir.multiplyScalar(dist))] };
   show(b.id, b.ranges);
 }
 function pin(text, b, cls, onclick) {
   const e = document.createElement('button'); e.className = 'pin ' + cls; e.textContent = text; e.onclick = onclick;
   const c = b.box.getCenter(new THREE.Vector3()); c.y = b.box.max.y + 4;
-  $('labels').append(e); pins.push({ e, at: c });
+  const box = $('labels'), hid = box.hidden; box.hidden = false; box.append(e);   // measured once, also while names are switched off
+  pins.push({ e, at: c, w: e.offsetWidth, h: e.offsetHeight }); box.hidden = hid;
 }
 function landmarkPins() {
   $('labels').replaceChildren(); pins = [];
@@ -155,12 +156,15 @@ Promise.all([loaded, modelReady]).then(() => {
   landmarkPins();
 });
 const v3 = new THREE.Vector3();
-function placePins() {
-  for (const p of pins) {
-    v3.copy(p.at).project(camera);
-    const off = v3.z > 1 || Math.abs(v3.x) > 1.1 || Math.abs(v3.y) > 1.1;
+function placePins() {                       // nearest first; a name that would overlap one already placed is left out
+  const shown = [], order = pins.map(p => { v3.copy(p.at).project(camera); return { p, x: (v3.x + 1) / 2 * innerWidth, y: (1 - v3.y) / 2 * innerHeight, z: v3.z } })
+    .sort((a, b) => (b.p.e.classList.contains('now') - a.p.e.classList.contains('now')) || a.z - b.z);
+  for (const { p, x, y, z } of order) {
+    const r = [x - p.w / 2 - 2, y - p.h - 8, x + p.w / 2 + 2, y];
+    const off = z > 1 || x < -50 || y < -20 || x > innerWidth + 50 || y > innerHeight + 40
+      || shown.some(o => r[0] < o[2] && o[0] < r[2] && r[1] < o[3] && o[1] < r[3]);
     p.e.style.display = off ? 'none' : '';
-    if (!off) { p.e.style.left = `${(v3.x + 1) / 2 * innerWidth}px`; p.e.style.top = `${(1 - v3.y) / 2 * innerHeight}px`; p.e.style.zIndex = String(Math.round((1 - v3.z) * 1e6)) }
+    if (!off) { shown.push(r); p.e.style.left = `${x}px`; p.e.style.top = `${y}px` }
   }
 }
 document.getElementById('sun').oninput = e => placeSun(+e.target.value);
@@ -168,9 +172,9 @@ function resize() { const w = innerWidth, h = innerHeight; renderer.setSize(w, h
 addEventListener('resize', resize); resize();
 renderer.setAnimationLoop(() => {
   if (fly) {                                   // ease target and camera together
-    fly.t = Math.min(1, fly.t + 1 / 60); const e = fly.t < .5 ? 2 * fly.t * fly.t : 1 - (-2 * fly.t + 2) ** 2 / 2;
+    const t = Math.min(1, (performance.now() - fly.start) / 1200), e = t < .5 ? 2 * t * t : 1 - (-2 * t + 2) ** 2 / 2;
     controls.target.lerpVectors(fly.from[0], fly.to[0], e); camera.position.lerpVectors(fly.from[1], fly.to[1], e);
-    if (fly.t >= 1) fly = null;
+    if (t >= 1) fly = null;
   }
   controls.update(); renderer.render(scene, camera); placePins();
 });
