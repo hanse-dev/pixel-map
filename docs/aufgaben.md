@@ -9,7 +9,7 @@ Offene Punkte für Pixel Map, die Lübeck-Karte und die Spiele. Stand: 22.11.202
 2. [ ] **Statistik ohne Tracking** – eingebaut, wartet auf den GoatCounter-Code (`config/analytics.json`) (keine Cookies, keine personenbezogenen Daten): welche Gebäude, Rundgänge, Spiele genutzt werden
 3. [x] **Neue Rundgänge**: „Gänge und Höfe“ (6 zugängliche Gänge/Höfe, Texte aus der Wikipedia-Liste), „Stadtmauer und Tore“ (4,1 km, auch verschwundene Tore), „Rätselrunde für Kinder“ (5 Rätsel mit Quellen; automatisch weiter erst nach gelöstem Rätsel)
 4. [x] **Thema „Geschichte“**: Zeitleiste mit Schieberegler (24 Ereignisse, 26 Baujahre, „Damals schon gebaut“), Karte in Sepia, „Früher“-Galerie mit gemeinfreien Bildern aus Commons für 23 Gebäude. Offen: frühere Läden aus der OSM-Versionsgeschichte, mehr Baujahre auf Wikidata
-5. [x] **Krimi**: Figuren stehen an ihren Orten (mit Hinweis, wenn es Neues gibt), alle Dialoge vorgelesen (männliche/weibliche Stimme je Person), 🔊 an/aus. Offen: Weg zum nächsten Ort als Linie wie bei den Rundgängen
+5. [x] **Krimi**: Figuren stehen an ihren Orten (mit Hinweis, wenn es Neues gibt), alle Dialoge vorgelesen (männliche/weibliche Stimme je Person), 🔊 an/aus. Weg zum nächsten Ort als gestrichelte Linie wie bei den Rundgängen (pixel-map-game, 29.11., im Browser noch ansehen)
 
 **GPU, nacheinander:** dritter Ring → Gleise neu → Uferkacheln → Vorlese-Pilot (Chatterbox) → **Nachtfassung** (beleuchtete Fenster, als Ansicht umschaltbar) → **Drehen**: Pilot-Ausschnitt Marienkirche aus Süden, umschaltbar unter Ansicht → Blickrichtung
 
@@ -36,7 +36,7 @@ Offene Punkte für Pixel Map, die Lübeck-Karte und die Spiele. Stand: 22.11.202
 - Nachtfassung (outputs/night-pilot): sehr gut – ganze Karte ≈ 400 Fenster, mehrere Nächte
 - Drehen, Blick von Süden (outputs/south-pilot): stimmig – pro Richtung eine ganze Karte
 - Leere Straßen: ganze Karte fertig und online (26.11.)
-- Nachtfassung ganze Karte: läuft seit 26.11. 07:13 (391 Fenster, ≈ 33 h), Basis ist die Karte mit leeren Straßen
+- Nachtfassung ganze Karte: läuft seit 26.11. 07:13 (391 Fenster), Basis ist die Karte mit leeren Straßen; 29.11. abends 303/391, tagsüber durch Speichermangel ~50 Min. pro Fenster statt 5–12
 - Hörprobe Chatterbox: ~Desktop/stimmen-vergleich (je ~5 Min. Rechenzeit pro 40 s Audio)
 
 ## Digitaler Zwilling
@@ -64,8 +64,8 @@ Offene Punkte für Pixel Map, die Lübeck-Karte und die Spiele. Stand: 22.11.202
 - [ ] **Karte drehen**: vier feste Blickrichtungen (N/O/S/W), je eine eigene gemalte Karte, Umschalten in der Ansicht. Erst Pilot: 1024er-Ausschnitt um die Marienkirche aus Süden neben der heutigen Ansicht (startet nach dem dritten Ring, die GPU ist bis dahin belegt)
 - [ ] **Thema „Geschichte“** fertigstellen: Zeitleiste (Daten in `config/timeline.luebeck.json`), „Was war hier?“ aus der OSM-Versionsgeschichte, historische Fotos von Commons
 - [ ] Auf echtem Handy und Tablet testen (bisher nur Desktop-Browser-Engines), auch WebGL
-- [ ] Chrome: feine helle Haarlinien an Kachelgrenzen bei Zwischen-Zoomstufen prüfen
-- [ ] Favicon für die Karte ergänzen (vermeidet eine 404 in Chrome)
+- [ ] Chrome: feine helle Haarlinien an Kachelgrenzen bei Zwischen-Zoomstufen prüfen (notiert vor der WebGL-Ebene; die zeichnet jede Kachel exakt in ihre Zelle, wahrscheinlich erledigt – nur mit `?gl=0` noch möglich)
+- [x] Favicon für Karte und 3D-Seite (wie auf der Startseite)
 
 ## Karte Lübeck
 
