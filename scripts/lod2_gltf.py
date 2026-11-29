@@ -11,9 +11,11 @@ Buildings: ©GeoBasis-DE/LVermGeo SH/CC BY 4.0 (Quelle verändert). Water: © Op
 import json, sys, xml.etree.ElementTree as ET
 from pathlib import Path
 import numpy as np, mapbox_earcut as earcut, trimesh
-from shapely.geometry import shape, Point, Polygon
+from shapely.geometry import shape, Point, Polygon, MultiPoint
 from shapely.strtree import STRtree
 from pyproj import Transformer
+sys.path.insert(0, str(Path(__file__).parent))
+from lod2_match import best_match, priority, landmarks_of
 
 NS = {'gml': 'http://www.opengis.net/gml', 'bldg': 'http://www.opengis.net/citygml/building/1.0'}
 COLOURS = {'RoofSurface': [176, 70, 48], 'WallSurface': [214, 186, 156], 'GroundSurface': [150, 150, 150]}
@@ -24,12 +26,13 @@ osm = json.load(open(osm_path))['elements']
 
 # pixel-map buildings by OSM footprint, for clicks
 recs = {b['osm']: b for b in json.loads((bundle / 'buildings.json').read_text())['buildings']}
-polys, ids = [], []
+curated = landmarks_of(Path(__file__).resolve().parents[1], bundle.name)
+polys, ids, named = [], [], []
 for e in osm:
     k = f"{e['type']}/{e['id']}"
     if k in recs and 'geometry' in e and len(e['geometry']) > 3:
         xs, ys = to_utm.transform([p['lon'] for p in e['geometry']], [p['lat'] for p in e['geometry']])
-        try: polys.append(Polygon(zip(xs, ys)).buffer(0)); ids.append(recs[k]['id'])
+        try: polys.append(Polygon(zip(xs, ys)).buffer(0)); ids.append(recs[k]['id']); named.append(priority(recs[k], curated))
         except Exception: pass
 tree = STRtree(polys)
 
@@ -75,12 +78,11 @@ for path in tiles:
         if not rings: continue
         allp = np.concatenate([r for _, r in rings]); c = Point(allp[:, 0].mean(), allp[:, 1].mean())
         if not clip.contains(c): continue
-        hit = [ids[i] for i in tree.query(c) if polys[i].contains(c)]
         f0 = sum(len(f) for f in F)
         for kind, r in rings:
             t = tri(r)
             if t is not None: add(r, t, roof_colour(r) if kind == 'RoofSurface' else COLOURS[kind])
-        ranges.append([f0, sum(len(f) for f in F), hit[0] if hit else 0, b.get('{http://www.opengis.net/gml}id')]); nb += 1
+        ranges.append([f0, sum(len(f) for f in F), best_match(MultiPoint(allp[:, :2]).convex_hull, polys, ids, named, tree), b.get('{http://www.opengis.net/gml}id')]); nb += 1
 
 # terrain from the bundle ground grid, inside the district (10 m cells)
 g = json.loads((bundle / 'ground.json').read_text()); h = np.array(g['heights_dm'], np.float32).reshape(g['rows'], g['columns']) / 10

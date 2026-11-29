@@ -45,7 +45,7 @@ Offene Punkte für Pixel Map, die Lübeck-Karte und die Spiele. Stand: 22.11.202
 - [x] Innenstadt (Altstadtinsel, OSM-Stadtteilgrenze): 4.300 Gebäude, Gelände (DGM), Wasser, Gebäude anklickbar (3.720 mit Pixelkarten-Infos), Startseite verlinkt
 - [x] Dachfarben aus dem Luftbild (DOP20)
 - [x] Wahrzeichen als Namensschilder (abschaltbar), Klick fliegt hin und öffnet die Infos; Rundgänge in 3D: Station für Station mit ‹ › (Pfeiltasten), Gebäude golden markiert (29.11., im Browser getestet). Daten: `places3d.json` aus `scripts/build.py`
-- [ ] 3D: Löwen-Apotheke und Hoghehus fehlen im Modell (Zuordnung LoD2 ↔ OSM prüfen); Reformierte Kirche, Kaisertor, Wasserkunst liegen außerhalb der Altstadtinsel
+- [x] 3D-Zuordnung LoD2 ↔ Karte nach größter Überlappung, Gebäude mit Wikipedia-Eintrag zuerst (`scripts/lod2_match.py`): 26 von 28 Wahrzeichen (Kaisertor, Wasserkunst liegen außerhalb), anklickbar 3.510 statt 3.346 Gebäude, mit Infos 74 statt 62. Für das Modell auf R2 als Korrekturliste `config/luebeck.lod2-ids.json` (`scripts/lod2_rematch.py`)
 - [ ] 3D: Rundgang-Weg als Linie entlang der Straßen (die Wege liegen bisher nur in Kartenpixeln vor)
 
 ## Website / UX

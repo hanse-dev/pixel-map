@@ -475,14 +475,16 @@ def city_page(name, config, cities, outline=None, tiles=None, fill=None, base=''
     return page
 
 
-def places_3d(data):
-    """Landmarks and walks by building id, for the 3D twin (app/3d.html); groups keep all their parts."""
+def places_3d(data, lod2_ids):
+    """Landmarks and walks by building id, for the 3D twin (app/3d.html); groups keep all their parts.
+    lod2_ids: corrected matches for the published model (config/<city>.lod2-ids.json, scripts/lod2_rematch.py)."""
     parts = {lead: members for lead, members in data['groups']}
     ids = lambda b: parts.get(b, [b]) if b else []
     return {'landmarks': [{'id': l['id'], 'name': l['short_name'], 'wikidata': l['wikidata'], 'buildings': ids(l['building'])} for l in data['landmarks']],
             'tours': [{'id': t['id'], 'title': t['title'], 'intro': t.get('intro'), 'minutes': t['minutes'],
                        'stations': [{'name': st['name'], 'blurb': st.get('blurb'), 'buildings': ids(st.get('building'))} for st in t['stations']]}
-                      for t in data['tours']]}
+                      for t in data['tours']],
+            'lod2_ids': lod2_ids.get('ids', {})}
 
 
 def make_tiles(name, root, out, configs):
@@ -557,7 +559,7 @@ def main(argv=None):
         (out / 'tiles.json').write_text(json.dumps({'base': base}) + '\n')         # for other apps on the same map
         data = {}
         (out / 'index.html').write_text(city_page(name, configs[name], cities, meta['outline'], meta['tiles'], meta['fill'], base, meta['hitmap'], data))
-        (out / 'places3d.json').write_text(json.dumps(places_3d(data), ensure_ascii=False, separators=(',', ':')) + '\n')
+        (out / 'places3d.json').write_text(json.dumps(places_3d(data, json.loads(f.read_text()) if (f := ROOT / 'config' / f'{name}.lod2-ids.json').exists() else {}), ensure_ascii=False, separators=(',', ':')) + '\n')
         (out / 'viewer.html').write_text('<!doctype html><meta charset="utf-8"><meta http-equiv="refresh" content="0;url=./">'
                                          '<script>location.replace("./"+location.hash)</script><a href="./">Karte öffnen</a>')
         print(f'built {name}' + (f' (tiles from {base})' if base else ''))

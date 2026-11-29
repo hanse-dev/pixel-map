@@ -60,6 +60,7 @@ let meta = null, byId = new Map(), info = {}, mesh = null, lit = null, places = 
 const loaded = Promise.all([fetch(BASE + '.json').then(r => r.json()), fetch('../luebeck/buildings.json').then(r => r.json()), fetch('../info/luebeck.de.json').then(r => r.json()).catch(() => ({ items: {} })),
   fetch('../luebeck/places3d.json').then(r => r.json()).catch(() => places)])
   .then(([m, b, i, p]) => { meta = m; for (const x of b.buildings) byId.set(x.id, x); info = i.items || {}; places = p;
+    for (const r of m.buildings) if (r[3] in (p.lod2_ids || {})) r[2] = p.lod2_ids[r[3]];   // corrected matches (scripts/lod2_rematch.py)
     for (const r of m.buildings) if (r[2]) { if (!rangesOf.has(r[2])) rangesOf.set(r[2], []); rangesOf.get(r[2]).push(r) } });
 const ray = new THREE.Raycaster(), ptr = new THREE.Vector2(); let downAt = null;
 canvas.addEventListener('pointerdown', e => { downAt = [e.clientX, e.clientY] });
