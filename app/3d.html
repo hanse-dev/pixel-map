@@ -112,7 +112,38 @@ const boxOf = ids => {                      // world-space box of a building's p
   for (const i of vertsOf(ranges)) box.expandByPoint(v.fromBufferAttribute(pos, i).applyMatrix4(mesh.matrixWorld));
   return { box, ranges, id: ids.find(id => rangesOf.has(id)) };
 };
-let pins = [], fly = null, tour = null;
+let pins = [], fly = null, tour = null, way = null;
+// the walk as a dashed band 1.5 m above the ground; a faint copy shows through houses, like the walks on the map
+function wayBands(stations) {
+  const [ox, oy] = meta.origin_utm, pos = [], W = 1.6, DASH = 7, GAP = 5;
+  for (const st of stations) {
+    const pts = (st.way || []).map(([e, n, h]) => new THREE.Vector3(e - ox, h + 1.5, -(n - oy)));
+    let along = 0;
+    for (let i = 1; i < pts.length; i++) {
+      const a = pts[i - 1], b = pts[i], len = a.distanceTo(b); if (len < .01) continue;
+      const side = new THREE.Vector3(-(b.z - a.z), 0, b.x - a.x).normalize().multiplyScalar(W);
+      for (let t = 0; t < len; ) {
+        const phase = along % (DASH + GAP), on = phase < DASH, step = Math.min(len - t, on ? DASH - phase : DASH + GAP - phase);
+        if (on) {
+          const p = a.clone().lerp(b, t / len), q = a.clone().lerp(b, (t + step) / len);
+          pos.push(...p.clone().add(side).toArray(), ...p.clone().sub(side).toArray(), ...q.clone().add(side).toArray(),
+                   ...q.clone().add(side).toArray(), ...p.clone().sub(side).toArray(), ...q.clone().sub(side).toArray());
+        }
+        t += step; along += step;
+      }
+    }
+  }
+  const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3));
+  const group = new THREE.Group();
+  group.add(new THREE.Mesh(g, new THREE.MeshBasicMaterial({ color: 0xffc24d, side: THREE.DoubleSide, polygonOffset: true, polygonOffsetFactor: -4 })));
+  const ghost = new THREE.Mesh(g, new THREE.MeshBasicMaterial({ color: 0xffc24d, side: THREE.DoubleSide, transparent: true, opacity: .3, depthTest: false }));
+  ghost.renderOrder = 1; group.add(ghost);
+  return group;
+}
+function showWay(stations) {
+  if (way) { scene.remove(way); way.children[0].geometry.dispose(); way.children.forEach(m => m.material.dispose()); way = null }
+  if (stations) { way = wayBands(stations); scene.add(way) }
+}
 function flyTo(b) {                         // keep the viewing direction, come close enough to see the whole building
   const c = b.box.getCenter(new THREE.Vector3()), size = b.box.getSize(new THREE.Vector3()).length();
   const dir = camera.position.clone().sub(controls.target).normalize(), dist = Math.max(220, size * 2.2);
@@ -131,7 +162,7 @@ function landmarkPins() {
 }
 function startTour(t) {
   const stops = t.stations.map(st => ({ ...st, b: boxOf(st.buildings) })).filter(st => st.b);
-  tour = { t, stops, k: 0 }; $('labels').replaceChildren(); pins = [];
+  tour = { t, stops, k: 0 }; $('labels').replaceChildren(); pins = []; showWay(t.stations);
   stops.forEach((st, k) => pin(`${k + 1} ${st.name}`, st.b, 'station', () => step(k - tour.k)));
   $('tour').hidden = false; $('tname').textContent = t.title; step(0);
 }
@@ -143,7 +174,7 @@ function step(d) {
   $('tprev').disabled = tour.k === 0; $('tnext').disabled = tour.k === tour.stops.length - 1;
   flyTo(st.b);
 }
-function endTour() { tour = null; $('tour').hidden = true; $('tours').value = ''; landmarkPins() }
+function endTour() { showWay(null); tour = null; $('tour').hidden = true; $('tours').value = ''; landmarkPins() }
 $('tprev').onclick = () => step(-1); $('tnext').onclick = () => step(1); $('tend').onclick = endTour;
 $('tours').onchange = e => { const t = places.tours.find(t => t.id === e.target.value); if (t) startTour(t); else endTour() };
 $('show-pins').onchange = e => { $('labels').hidden = !e.target.checked };
