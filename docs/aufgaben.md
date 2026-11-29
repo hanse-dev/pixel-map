@@ -44,7 +44,9 @@ Offene Punkte für Pixel Map, die Lübeck-Karte und die Spiele. Stand: 22.11.202
 - [x] Pilot 3D (`app/3d.html`): amtliche LoD2-Gebäudemodelle (LVermGeo SH, CC BY 4.0) der Kachel Altstadt-Mitte, 1.642 Gebäude, drehbar, Sonnenstand mit Schatten
 - [x] Innenstadt (Altstadtinsel, OSM-Stadtteilgrenze): 4.300 Gebäude, Gelände (DGM), Wasser, Gebäude anklickbar (3.720 mit Pixelkarten-Infos), Startseite verlinkt
 - [x] Dachfarben aus dem Luftbild (DOP20)
-- [ ] Wahrzeichen hervorheben, Rundgänge in 3D
+- [x] Wahrzeichen als Namensschilder (abschaltbar), Klick fliegt hin und öffnet die Infos; Rundgänge in 3D: Station für Station mit ‹ › (Pfeiltasten), Gebäude golden markiert (29.11., im Browser noch ansehen). Daten: `places3d.json` aus `scripts/build.py`
+- [ ] 3D: Löwen-Apotheke und Hoghehus fehlen im Modell (Zuordnung LoD2 ↔ OSM prüfen); Reformierte Kirche, Kaisertor, Wasserkunst liegen außerhalb der Altstadtinsel
+- [ ] 3D: Rundgang-Weg als Linie entlang der Straßen (die Wege liegen bisher nur in Kartenpixeln vor)
 
 ## Website / UX
 
