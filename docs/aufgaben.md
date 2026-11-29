@@ -9,7 +9,7 @@ Offene Punkte für Pixel Map, die Lübeck-Karte und die Spiele. Stand: 22.11.202
 2. [ ] **Statistik ohne Tracking** – eingebaut, wartet auf den GoatCounter-Code (`config/analytics.json`) (keine Cookies, keine personenbezogenen Daten): welche Gebäude, Rundgänge, Spiele genutzt werden
 3. [x] **Neue Rundgänge**: „Gänge und Höfe“ (6 zugängliche Gänge/Höfe, Texte aus der Wikipedia-Liste), „Stadtmauer und Tore“ (4,1 km, auch verschwundene Tore), „Rätselrunde für Kinder“ (5 Rätsel mit Quellen; automatisch weiter erst nach gelöstem Rätsel)
 4. [x] **Thema „Geschichte“**: Zeitleiste mit Schieberegler (24 Ereignisse, 26 Baujahre, „Damals schon gebaut“), Karte in Sepia, „Früher“-Galerie mit gemeinfreien Bildern aus Commons für 23 Gebäude. Offen: frühere Läden aus der OSM-Versionsgeschichte, mehr Baujahre auf Wikidata
-5. [x] **Krimi**: Figuren stehen an ihren Orten (mit Hinweis, wenn es Neues gibt), alle Dialoge vorgelesen (männliche/weibliche Stimme je Person), 🔊 an/aus. Weg zum nächsten Ort als gestrichelte Linie wie bei den Rundgängen (pixel-map-game, 29.11., im Browser noch ansehen)
+5. [x] **Krimi**: Figuren stehen an ihren Orten (mit Hinweis, wenn es Neues gibt), alle Dialoge vorgelesen (männliche/weibliche Stimme je Person), 🔊 an/aus. Weg zum nächsten Ort als gestrichelte Linie wie bei den Rundgängen (pixel-map-game, 29.11., im Browser getestet)
 
 **GPU, nacheinander:** dritter Ring → Gleise neu → Uferkacheln → Vorlese-Pilot (Chatterbox) → **Nachtfassung** (beleuchtete Fenster, als Ansicht umschaltbar) → **Drehen**: Pilot-Ausschnitt Marienkirche aus Süden, umschaltbar unter Ansicht → Blickrichtung
 
@@ -44,7 +44,7 @@ Offene Punkte für Pixel Map, die Lübeck-Karte und die Spiele. Stand: 22.11.202
 - [x] Pilot 3D (`app/3d.html`): amtliche LoD2-Gebäudemodelle (LVermGeo SH, CC BY 4.0) der Kachel Altstadt-Mitte, 1.642 Gebäude, drehbar, Sonnenstand mit Schatten
 - [x] Innenstadt (Altstadtinsel, OSM-Stadtteilgrenze): 4.300 Gebäude, Gelände (DGM), Wasser, Gebäude anklickbar (3.720 mit Pixelkarten-Infos), Startseite verlinkt
 - [x] Dachfarben aus dem Luftbild (DOP20)
-- [x] Wahrzeichen als Namensschilder (abschaltbar), Klick fliegt hin und öffnet die Infos; Rundgänge in 3D: Station für Station mit ‹ › (Pfeiltasten), Gebäude golden markiert (29.11., im Browser noch ansehen). Daten: `places3d.json` aus `scripts/build.py`
+- [x] Wahrzeichen als Namensschilder (abschaltbar), Klick fliegt hin und öffnet die Infos; Rundgänge in 3D: Station für Station mit ‹ › (Pfeiltasten), Gebäude golden markiert (29.11., im Browser getestet). Daten: `places3d.json` aus `scripts/build.py`
 - [ ] 3D: Löwen-Apotheke und Hoghehus fehlen im Modell (Zuordnung LoD2 ↔ OSM prüfen); Reformierte Kirche, Kaisertor, Wasserkunst liegen außerhalb der Altstadtinsel
 - [ ] 3D: Rundgang-Weg als Linie entlang der Straßen (die Wege liegen bisher nur in Kartenpixeln vor)
 
@@ -66,7 +66,7 @@ Offene Punkte für Pixel Map, die Lübeck-Karte und die Spiele. Stand: 22.11.202
 - [ ] **Karte drehen**: vier feste Blickrichtungen (N/O/S/W), je eine eigene gemalte Karte, Umschalten in der Ansicht. Erst Pilot: 1024er-Ausschnitt um die Marienkirche aus Süden neben der heutigen Ansicht (startet nach dem dritten Ring, die GPU ist bis dahin belegt)
 - [ ] **Thema „Geschichte“** fertigstellen: Zeitleiste (Daten in `config/timeline.luebeck.json`), „Was war hier?“ aus der OSM-Versionsgeschichte, historische Fotos von Commons
 - [ ] Auf echtem Handy und Tablet testen (bisher nur Desktop-Browser-Engines), auch WebGL
-- [ ] Chrome: feine helle Haarlinien an Kachelgrenzen bei Zwischen-Zoomstufen prüfen (notiert vor der WebGL-Ebene; die zeichnet jede Kachel exakt in ihre Zelle, wahrscheinlich erledigt – nur mit `?gl=0` noch möglich)
+- [x] Chrome: keine Haarlinien an Kachelgrenzen (29.11. gemessen: Headless-Chromium, WebGL und `?gl=0`, Pixeldichte 1 und 2, fünf Zoomstufen). Einzige Quelle waren Kacheln, die nicht laden – Chrome rahmt sie hell ein; sie werden jetzt ausgeblendet. Auf echtem Gerät mit GPU noch einmal ansehen
 - [x] Favicon für Karte und 3D-Seite (wie auf der Startseite)
 
 ## Karte Lübeck
