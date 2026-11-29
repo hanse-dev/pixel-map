@@ -18,6 +18,7 @@ Offene Punkte für Pixel Map, die Lübeck-Karte und die Spiele. Stand: 22.11.202
 - [x] Rundgang offline mitnehmen: „⤓ Offline speichern“ in der Rundgang-Übersicht (Service Worker, Kacheln/Hitmap/Höhen entlang des Wegs, Audio)
 - [x] „Wo bin ich?“ (Ansicht): GPS-Standort als Punkt, mit Genauigkeitskreis; Umrechnung im Browser, nichts wird gesendet
 - [x] Schnitzeljagd vor Ort: „Vor Ort spielen“ in der Rätselrunde – Antworten erst innerhalb 40 m der Station (GPS, im Browser)
+- [ ] Englische Fassung (Texte und Vorlesen) – erst später, nach den anderen Punkten
 
 ## Gerade in Arbeit
 
