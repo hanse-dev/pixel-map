@@ -457,7 +457,8 @@ def city_page(name, config, cities, outline=None, tiles=None, fill=None, base=''
             'camera': camera, 'limitations': config.get('limitations', []), 'landmarks': landmarks,
             'opening_landmark': config.get('opening'), 'navigation': [{'id': c, 'name': t, 'href': f'../{c}/'} for c, t in cities],
             'viewer_tiles': [tiles['map'], tiles['source']], 'art_dir': 'map_files',
-            'palettes': PALETTES + ([{'name': 'Nacht', 'dir': 'night_files', 'f': '', 'poster': base + 'preview-night.webp'}] if 'night' in tiles else []),
+            'palettes': PALETTES + ([{'name': 'Nacht', 'dir': tiles['night'].get('dir', 'night_files'), 'f': '',
+                                      'poster': base + tiles['night'].get('preview', 'preview-night.webp')}] if 'night' in tiles else []),
             'depth_tiles': dict(tiles['depth'], metres_per_level=(camera.get('depth') or {}).get('metres_per_level', .5)),
             'tours': tours, 'stones': stones, 'stones_source': stones_credit, 'hitmap_tiles': hitmap or manifest['tiles']['hitmap'], 'layout': config.get('layout', 'klassisch'), 'timeline': timeline, 'historic': historic, 'voices': [{k: v[k] for k in ('id', 'name', 'label', 'credit')} for v in config.get('voices', [])], 'spoken': spoken_buildings, 'default_voice': config.get('default_voice'), 'report': config.get('report'),
             'tiles_base': base, 'groups': groups_of(name, ROOT / 'cities' / name, {name: config}),
@@ -521,8 +522,10 @@ def make_tiles(name, root, out, configs):
              'depth': pyramid(Image.open(root / 'depth.png').convert('L'), out / 'depth_files', fmt='png', resample=Image.Resampling.NEAREST)}
     previews = [('map', graded), ('source', Image.open(root / 'source.png').convert('RGB'))]
     if (root / 'night.png').exists():                 # the night version, as painted (no grade), offered as a colour level
+        import hashlib                                # named by its content: a touched-up night gets new keys on R2
+        tag = 'night-' + hashlib.sha256((root / 'night.png').read_bytes()).hexdigest()[:8]
         night = Image.open(root / 'night.png').convert('RGB')
-        tiles['night'] = pyramid(night, out / 'night_files'); previews.append(('night', night))
+        tiles['night'] = dict(pyramid(night, out / f'{tag}_files'), dir=f'{tag}_files', preview=f'preview-{tag}.webp'); previews.append((tag, night))
     for kind, src in previews:
         p = src.copy(); p.thumbnail((1600, 1600), Image.Resampling.BOX); p.save(out / f'preview-{kind}.webp', 'WEBP', quality=80)
     wanted, groups = outline_ids(name, root, configs), groups_of(name, root, configs)
