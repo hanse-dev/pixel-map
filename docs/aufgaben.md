@@ -78,7 +78,7 @@ Offene Punkte für Pixel Map, die Lübeck-Karte und die Spiele. Stand: 22.11.202
 - [x] **Bahnhofsgebäude:** Dächer Schiefer statt OSM-Blau (24.11.)
 - [ ] Marienkirche: Hauptdach blass graugrün statt Kupfer
 - [x] „Geistergleise“ am Übergang östlich vom Bahnhof: mit den Gleisbrücken am 24.11. behoben (30.11. geprüft)
-- [ ] **Theater Lübeck**: die Front im Pixelbild entspricht nicht dem Wikipedia-Foto; als Wahrzeichen mit Fotoreferenz nachmalen (wie Rathaus)
+- [x] **Theater Lübeck** mit Fotoreferenz neu gemalt (Steinfassade mit Giebel, rotes Dach; 3 Versuche, `zoom2-ref-2`), Nacht im Theaterbereich nachgezogen; neues Werkzeug `outputs/recipes/landmark_inputs_bundle.py` (Maske aus der Hit-Map, für jeden Ring). Karte de8c4fd894a7 (30.11.)
 - [x] **Dom**: der neben der Geometrie gemalte linke Turmschaft gehört jetzt in der Hit-Map zum Dom (`config/luebeck.hitmap-fixes.json`, `scripts/fix_hitmap.py`; 30.11.) – Klick und Hervorhebung erfassen ihn, Neumalen nicht nötig
 - [x] Wahrzeichen aus mehreren OSM-Gebäuden geprüft: alle Wikidata-Einträge mit mehreren Gebäuden sind in `groups` (Rathaus, Schuppen 10/11, Polizei- und Feuerwache, Hubbrücke)
 - [x] Backups `luebeck-v3` (dritter Ring) und `luebeck-v4` (leere Straßen) im Repo `pixel-map-luebeck`

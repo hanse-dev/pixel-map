@@ -48,6 +48,13 @@
    "note": "",
    "raw_sha256": "6b075def648c64728d84eeb9035032c13e2d679ede6b6d61b47f5d25bb0bc831",
    "mask_sha256": "070b84762fa6b3853fe6f413130a57722e20700cce15a0975b2ee927cb0510b9"
+  },
+  {
+   "name": "Theater L\u00fcbeck",
+   "try": "zoom2-ref-2",
+   "note": "photo reference: Wikimedia Commons file of info/img/luebeck/Q2415873.jpg (CC BY-SA 3.0); mask from the bundle hit map (landmark_inputs_bundle.py); night: one window repainted, kept inside the mask",
+   "raw_sha256": "1beac21dfa3faf5f21b2d4f2e42d514e5118db27c59410faf9c6ed18772a4d8e",
+   "mask_sha256": "d72d9d0ff6806bb3df4e003cbf60cdd198e796362f296fc2b2ed61b9b660080b"
   }
  ],
  "rails": "all rails repainted from OSM tracks: outputs/rail-paint3 (track templates at 2x, bridges excluded)",
