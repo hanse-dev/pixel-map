@@ -11,7 +11,7 @@ Offene Punkte für Pixel Map, die Lübeck-Karte und die Spiele. Stand: 22.11.202
 4. [x] **Thema „Geschichte“**: Zeitleiste mit Schieberegler (24 Ereignisse, 26 Baujahre, „Damals schon gebaut“), Karte in Sepia, „Früher“-Galerie mit gemeinfreien Bildern aus Commons für 23 Gebäude. Offen: frühere Läden aus der OSM-Versionsgeschichte, mehr Baujahre auf Wikidata
 5. [x] **Krimi**: Figuren stehen an ihren Orten (mit Hinweis, wenn es Neues gibt), alle Dialoge vorgelesen (männliche/weibliche Stimme je Person), 🔊 an/aus. Weg zum nächsten Ort als gestrichelte Linie wie bei den Rundgängen (pixel-map-game, 29.11., im Browser getestet)
 
-**GPU, nacheinander:** ~~dritter Ring~~ → ~~Nachtfassung~~ → ~~Uferkacheln~~ → Vorlese-Pilot (Chatterbox) → **Drehen**: Pilot-Ausschnitt Marienkirche aus Süden, umschaltbar unter Ansicht → Blickrichtung
+**GPU, nacheinander:** ~~dritter Ring~~ → ~~Nachtfassung~~ → ~~Uferkacheln~~ → **Drehen**: Pilot-Ausschnitt Marienkirche aus Süden, umschaltbar unter Ansicht → Blickrichtung
 
 **Später:**
 - [x] Teilen-Link für Gebäude (`#gebaeude=way-123`, Teilen-Knopf im Popup)
@@ -57,9 +57,9 @@ Offene Punkte für Pixel Map, die Lübeck-Karte und die Spiele. Stand: 22.11.202
 - [x] **Rundgänge überarbeitet**: 4 neue Rundgänge mit rotem Faden (Hanse · Hauptkirchen · Kaufmannshäuser/Thomas Mann/Willy Brandt · Klöster und Herbergen), Reihenfolge nach echten Fußwegen; Weg als Linie entlang der Straßen mit nummerierten Stationen; Übersicht vor dem Start mit Länge und Gehzeit; Fortsetzen bei der letzten Station; Abschluss mit Vorschlag für den nächsten
 - [x] Rundgang-Wege folgen Straßen statt Gängen; hinter Häusern verdeckte Stücke zart gestrichelt
 - [x] **Vorlesen**: jede Station als Audio (Piper, Stimme Thorsten, lokal erzeugt, in R2); Player mit ⏮ ⏯ ⏭, Timer, Fortschritt, „Automatisch weiter“ mit Countdown; Taste K
-- [ ] **Vorlesen mit Chatterbox Multilingual** (entschieden statt Speechify/Azure/Google): vorbereitet in `~/MyStuff/models/chatterbox` (Umgebung, `speak.py`, Referenzen Kerstin CC0 und Thorsten CC BY 4.0, siehe `refs/SOURCES.md`). Wenn die GPU frei ist: Hörprobe Holstentor, dann alle ~58.000 Zeichen in zwei Stimmen neu, Namensnennung „Thorsten-Voice“ ergänzen
+- [x] Vorlesen bleibt bei Azure (Conrad, Amala) – Chatterbox gestrichen (30.11.)
 - [x] Stimmenauswahl männlich/weiblich (`config/luebeck.json` → `voices`)
-- [ ] Vorlesen: Ausspracheregeln in `scripts/narrate.py` → `pronounce()` (St. → Sankt, Jh. → Jahrhundert, Nr. → Nummer, 1872–84 → 1872 bis 1884, 1908/09 → 1908 und 1909; 30.11.). Wirksam erst nach `narrate.py luebeck tiles` + Upload (Azure, betrifft rund 50 Texte). Offen: „Heinrich I.“ (Fall), Namen anhören
+- [x] Vorlesen: Ausspracheregeln (`narrate.py` → `pronounce()`: Sankt, Jahrhundert, Nummer, Jahresspannen), 94 Aufnahmen neu mit Azure (30.11.). Offen: „Heinrich I.“, Namen anhören
 - [ ] Rundgänge: eigene Überleitungstexte zwischen den Stationen (bisher erster Satz der Wikipedia-Einleitung im Popup); weitere Themen (z. B. Gänge und Höfe, Stadtmauer und Wälle)
 - [x] **Tiefeneffekt**: doppelt so stark, schwenkt von selbst wenn die Maus ruht (und auf dem Handy), Umrisse/Hervorhebung währenddessen aus, Hinweis beim Einschalten
 - [x] Tiefeneffekt: Schlieren hinter hohen Türmen – wo der Strahl einen Turm von der Seite trifft (die Stelle, die der Turm freigibt), zeigt der Shader den Boden dahinter statt den Turm zu verschmieren (30.11.)

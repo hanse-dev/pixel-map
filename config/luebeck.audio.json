@@ -6,14 +6,14 @@
  "texts": "nach Wikipedia (CC BY-SA 4.0)",
  "stations": {
   "hanse-1": {
-   "text": "Station 1: Holstentor. Das Holstentor ist ein Stadttor, das die Altstadt der Hansestadt Lübeck nach Westen begrenzt. Es ist das Wahrzeichen der Stadt und wurde 1478 fertiggestellt. Das spätgotische Gebäude gehört zu den Überresten der Lübecker Stadtbefestigung. Das Holstentor ist neben dem Burgtor das einzige erhaltene Stadttor Lübecks. Mehr als 300 Jahre lang stand es als Mittleres Holstentor in einer Reihe mit drei weiteren Holstentoren, die im 19. Jahrhundert abgerissen wurden. Das Mittlere Holstentor, das heute als Holstentor bekannt ist, wurde hingegen mehrmals restauriert, zuletzt in den Jahren 2005/2006. Nächste Station: Salzspeicher. Bis dorthin sind es etwa eine Minute zu Fuß.",
+   "text": "Station 1: Holstentor. Das Holstentor ist ein Stadttor, das die Altstadt der Hansestadt Lübeck nach Westen begrenzt. Es ist das Wahrzeichen der Stadt und wurde 1478 fertiggestellt. Das spätgotische Gebäude gehört zu den Überresten der Lübecker Stadtbefestigung. Das Holstentor ist neben dem Burgtor das einzige erhaltene Stadttor Lübecks. Mehr als 300 Jahre lang stand es als Mittleres Holstentor in einer Reihe mit drei weiteren Holstentoren, die im 19. Jahrhundert abgerissen wurden. Das Mittlere Holstentor, das heute als Holstentor bekannt ist, wurde hingegen mehrmals restauriert, zuletzt in den Jahren 2005 und 2006. Nächste Station: Salzspeicher. Bis dorthin sind es etwa eine Minute zu Fuß.",
    "conrad": {
-    "file": "audio/luebeck/6c5ecae40162f3b1.mp3",
-    "seconds": 52.2
+    "file": "audio/luebeck/b454e2e653b01de7.mp3",
+    "seconds": 52.3
    },
    "amala": {
-    "file": "audio/luebeck/9f4766abd16b86ad.mp3",
-    "seconds": 59.8
+    "file": "audio/luebeck/eccb8e1c1f19d7bc.mp3",
+    "seconds": 60.0
    }
   },
   "hanse-2": {
@@ -61,13 +61,13 @@
    }
   },
   "hanse-6": {
-   "text": "Station 6: Jakobikirche. St. Jakobi ist eine der fünf evangelisch-lutherischen Hauptpfarrkirchen in der Lübecker Altstadt. Sie wurde im Jahre 1334 als Kirche der Seefahrer und Fischer geweiht, die ihr Schütting noch heute in der gegenüberliegenden Schiffergesellschaft haben. Ihr Patron ist der Heilige Jakobus der Ältere. Die Kirche, das Heiligen-Geist-Hospital und die benachbarte Gertrudenherberge sind Stationen auf einem Zweig des norddeutschen Jakobswegs. Seit September 2007 ist die nördliche Turmkapelle der Kirche als Pamir-Kapelle Nationale Gedenkstätte für die zivile Seefahrt. Nächste Station: Kornspeicher Die Eiche. Bis dorthin sind es etwa sechs Minuten zu Fuß.",
+   "text": "Station 6: Jakobikirche. Sankt Jakobi ist eine der fünf evangelisch-lutherischen Hauptpfarrkirchen in der Lübecker Altstadt. Sie wurde im Jahre 1334 als Kirche der Seefahrer und Fischer geweiht, die ihr Schütting noch heute in der gegenüberliegenden Schiffergesellschaft haben. Ihr Patron ist der Heilige Jakobus der Ältere. Die Kirche, das Heiligen-Geist-Hospital und die benachbarte Gertrudenherberge sind Stationen auf einem Zweig des norddeutschen Jakobswegs. Seit September 2007 ist die nördliche Turmkapelle der Kirche als Pamir-Kapelle Nationale Gedenkstätte für die zivile Seefahrt. Nächste Station: Kornspeicher Die Eiche. Bis dorthin sind es etwa sechs Minuten zu Fuß.",
    "conrad": {
-    "file": "audio/luebeck/247ee3a44ef08afa.mp3",
+    "file": "audio/luebeck/f719da3b88e71a02.mp3",
     "seconds": 47.7
    },
    "amala": {
-    "file": "audio/luebeck/dd5bdb559c6fe44a.mp3",
+    "file": "audio/luebeck/e524a0f12fc1e01f.mp3",
     "seconds": 53.3
    }
   },
@@ -94,57 +94,57 @@
    }
   },
   "kirchen-2": {
-   "text": "Station 2: Aegidienkirche. Die St.-Aegidien-Kirche, auch Aegidienkirche, ist die kleinste und östlichste der Lübecker Innenstadtkirchen und dem heiligen Ägidius geweiht. Sie war das Zentrum des Viertels der Handwerker, das auf dem östlichen Abhang des Innenstadthügels in Richtung Wakenitz angesiedelt war. In diesem Viertel lebten in Umgebung der Kirche seit jeher viele Menschen, die der sozialen Fürsorge bedurften. Die verbliebenen Gebäude der Beginenkonvente werden wie der Aegidienhof heute zum Wohnen genutzt, das St.-Annen-Kloster als Museumsquartier St. Annen. Zusammen machen sie heute das Aegidien-Viertel der Lübecker Altstadt aus. Nächste Station: Petrikirche. Bis dorthin sind es etwa sieben Minuten zu Fuß.",
+   "text": "Station 2: Aegidienkirche. Die Sankt-Aegidien-Kirche, auch Aegidienkirche, ist die kleinste und östlichste der Lübecker Innenstadtkirchen und dem heiligen Ägidius geweiht. Sie war das Zentrum des Viertels der Handwerker, das auf dem östlichen Abhang des Innenstadthügels in Richtung Wakenitz angesiedelt war. In diesem Viertel lebten in Umgebung der Kirche seit jeher viele Menschen, die der sozialen Fürsorge bedurften. Die verbliebenen Gebäude der Beginenkonvente werden wie der Aegidienhof heute zum Wohnen genutzt, das Sankt-Annen-Kloster als Museumsquartier Sankt Annen. Zusammen machen sie heute das Aegidien-Viertel der Lübecker Altstadt aus. Nächste Station: Petrikirche. Bis dorthin sind es etwa sieben Minuten zu Fuß.",
    "conrad": {
-    "file": "audio/luebeck/0e5174de694832fd.mp3",
-    "seconds": 49.0
+    "file": "audio/luebeck/45741c6727c0904e.mp3",
+    "seconds": 48.7
    },
    "amala": {
-    "file": "audio/luebeck/1ba945ab126e071a.mp3",
-    "seconds": 55.5
+    "file": "audio/luebeck/9b2ac84e5123fe9e.mp3",
+    "seconds": 55.2
    }
   },
   "kirchen-3": {
-   "text": "Station 3: Petrikirche. St. Petri zu Lübeck ist die Kultur- und Hochschulkirche der Hansestadt Lübeck. Sie wurde erstmals im Jahr 1170 erwähnt. Ihre heutige architektonische Gestalt als fünfschiffige gotische Hallenkirche hat St. Petri seit dem 15. Jahrhundert. Seit der Reformation in Lübeck im Jahr 1530 ist St. Petri eine evangelische Kirche und seit 1987 ist sie Kirche für die ganze Stadt ohne eigene Gemeinde. Wie auch St. Marien und der Lübecker Dom erlitt St. Petri im März 1942 sehr starke Schäden durch einen britischen Bombenangriff und brannte vollkommen aus. Die Restaurierung wurde erst in den Achtzigerjahren abgeschlossen. Nächste Station: Marienkirche. Bis dorthin sind es etwa vier Minuten zu Fuß.",
+   "text": "Station 3: Petrikirche. Sankt Petri zu Lübeck ist die Kultur- und Hochschulkirche der Hansestadt Lübeck. Sie wurde erstmals im Jahr 1170 erwähnt. Ihre heutige architektonische Gestalt als fünfschiffige gotische Hallenkirche hat Sankt Petri seit dem 15. Jahrhundert. Seit der Reformation in Lübeck im Jahr 1530 ist Sankt Petri eine evangelische Kirche und seit 1987 ist sie Kirche für die ganze Stadt ohne eigene Gemeinde. Wie auch Sankt Marien und der Lübecker Dom erlitt Sankt Petri im März 1942 sehr starke Schäden durch einen britischen Bombenangriff und brannte vollkommen aus. Die Restaurierung wurde erst in den Achtzigerjahren abgeschlossen. Nächste Station: Marienkirche. Bis dorthin sind es etwa vier Minuten zu Fuß.",
    "conrad": {
-    "file": "audio/luebeck/d4861b467986008e.mp3",
+    "file": "audio/luebeck/7bdcd9147c022fca.mp3",
     "seconds": 54.0
    },
    "amala": {
-    "file": "audio/luebeck/b3bdf3f5d4dd028d.mp3",
+    "file": "audio/luebeck/bbe8e6f25a04bd48.mp3",
     "seconds": 60.4
    }
   },
   "kirchen-4": {
-   "text": "Station 4: Marienkirche. Die Lübecker Marienkirche ist die Lübecker Markt- und Hauptpfarrkirche und befindet sich auf dem höchsten Punkt der Lübecker Altstadtinsel. Sie ist Teil des UNESCO-Welterbes Lübecker Altstadt. Als eine der größten Backsteinkirchen wird sie auch als Mutterkirche der Backsteingotik bezeichnet und gilt als ein Hauptwerk des Kirchenbaus im Ostseeraum. Der Bau der gotischen Kirche, die einen romanischen Vorgängerbau ersetzte, begann 1251 und war mit der Fertigstellung der Türme hundert Jahre später, 1351, abgeschlossen. St. Marien gehört zur Evangelisch-Lutherischen Kirche in Norddeutschland. Nächste Station: Katharinenkirche. Bis dorthin sind es etwa fünf Minuten zu Fuß.",
+   "text": "Station 4: Marienkirche. Die Lübecker Marienkirche ist die Lübecker Markt- und Hauptpfarrkirche und befindet sich auf dem höchsten Punkt der Lübecker Altstadtinsel. Sie ist Teil des UNESCO-Welterbes Lübecker Altstadt. Als eine der größten Backsteinkirchen wird sie auch als Mutterkirche der Backsteingotik bezeichnet und gilt als ein Hauptwerk des Kirchenbaus im Ostseeraum. Der Bau der gotischen Kirche, die einen romanischen Vorgängerbau ersetzte, begann 1251 und war mit der Fertigstellung der Türme hundert Jahre später, 1351, abgeschlossen. Sankt Marien gehört zur Evangelisch-Lutherischen Kirche in Norddeutschland. Nächste Station: Katharinenkirche. Bis dorthin sind es etwa fünf Minuten zu Fuß.",
    "conrad": {
-    "file": "audio/luebeck/8a2fe35d2a96d2de.mp3",
+    "file": "audio/luebeck/f402dae733c556ea.mp3",
     "seconds": 51.0
    },
    "amala": {
-    "file": "audio/luebeck/f291dc8cb74b5a42.mp3",
+    "file": "audio/luebeck/ed90e9696450d049.mp3",
     "seconds": 57.7
    }
   },
   "kirchen-5": {
-   "text": "Station 5: Katharinenkirche. Die Katharinenkirche, auch Museumskirche St. Katharinen zu Lübeck, ist die Kirche des ehemaligen Franziskanerklosters und die einzige erhaltene Klosterkirche in Lübeck. Sie trägt das Patrozinium der heiligen Katharina von Alexandrien. Das Katharinenkloster bestand als Konvent der Franziskaner von 1225 bis zur Reformation 1531. Es gehörte zur Sächsischen Franziskanerprovinz und war ab 1274 Sitz einer der zwölf Kustodien der Saxonia, und zwar für die an der Ostsee gelegenen Konvente. Nächste Station: Jakobikirche. Bis dorthin sind es etwa zwei Minuten zu Fuß.",
+   "text": "Station 5: Katharinenkirche. Die Katharinenkirche, auch Museumskirche Sankt Katharinen zu Lübeck, ist die Kirche des ehemaligen Franziskanerklosters und die einzige erhaltene Klosterkirche in Lübeck. Sie trägt das Patrozinium der heiligen Katharina von Alexandrien. Das Katharinenkloster bestand als Konvent der Franziskaner von 1225 bis zur Reformation 1531. Es gehörte zur Sächsischen Franziskanerprovinz und war ab 1274 Sitz einer der zwölf Kustodien der Saxonia, und zwar für die an der Ostsee gelegenen Konvente. Nächste Station: Jakobikirche. Bis dorthin sind es etwa zwei Minuten zu Fuß.",
    "conrad": {
-    "file": "audio/luebeck/00e9826c0c74391e.mp3",
+    "file": "audio/luebeck/cf63702fcd7c62d6.mp3",
     "seconds": 47.5
    },
    "amala": {
-    "file": "audio/luebeck/acaf468861213e88.mp3",
+    "file": "audio/luebeck/212b123262b71283.mp3",
     "seconds": 53.6
    }
   },
   "kirchen-6": {
-   "text": "Station 6: Jakobikirche. St. Jakobi ist eine der fünf evangelisch-lutherischen Hauptpfarrkirchen in der Lübecker Altstadt. Sie wurde im Jahre 1334 als Kirche der Seefahrer und Fischer geweiht, die ihr Schütting noch heute in der gegenüberliegenden Schiffergesellschaft haben. Ihr Patron ist der Heilige Jakobus der Ältere. Die Kirche, das Heiligen-Geist-Hospital und die benachbarte Gertrudenherberge sind Stationen auf einem Zweig des norddeutschen Jakobswegs. Seit September 2007 ist die nördliche Turmkapelle der Kirche als Pamir-Kapelle Nationale Gedenkstätte für die zivile Seefahrt. Das war die letzte Station des Rundgangs Die Hauptkirchen. Danke fürs Mitgehen!",
+   "text": "Station 6: Jakobikirche. Sankt Jakobi ist eine der fünf evangelisch-lutherischen Hauptpfarrkirchen in der Lübecker Altstadt. Sie wurde im Jahre 1334 als Kirche der Seefahrer und Fischer geweiht, die ihr Schütting noch heute in der gegenüberliegenden Schiffergesellschaft haben. Ihr Patron ist der Heilige Jakobus der Ältere. Die Kirche, das Heiligen-Geist-Hospital und die benachbarte Gertrudenherberge sind Stationen auf einem Zweig des norddeutschen Jakobswegs. Seit September 2007 ist die nördliche Turmkapelle der Kirche als Pamir-Kapelle Nationale Gedenkstätte für die zivile Seefahrt. Das war die letzte Station des Rundgangs Die Hauptkirchen. Danke fürs Mitgehen!",
    "conrad": {
-    "file": "audio/luebeck/e8ef1e004a288353.mp3",
+    "file": "audio/luebeck/f96d078fe4d22220.mp3",
     "seconds": 47.0
    },
    "amala": {
-    "file": "audio/luebeck/9c3f34d9b9eeffeb.mp3",
+    "file": "audio/luebeck/8dacf69ee8987e89.mp3",
     "seconds": 51.8
    }
   },
@@ -215,24 +215,24 @@
    }
   },
   "kloester-1": {
-   "text": "Station 1: St.-Johannis-Kloster. Das St.-Johannis-Kloster in Lübeck wurde zur Zeit Heinrichs des Löwen durch Bischof Heinrich I. als Benediktinerkloster gegründet und 1177 dem Evangelisten Johannes geweiht. Es gehörte zur Diözese Lübeck. Nachdem es zwischenzeitlich ein Doppelkloster war, wurde es 1246 in ein Zisterzienserinnenkloster umgewandelt und nach der Reformation bis 1803 als Jungfrauenstift fortgeführt. Nächste Station: Katharinenkirche. Bis dorthin sind es etwa fünf Minuten zu Fuß.",
+   "text": "Station 1: St.-Johannis-Kloster. Das Sankt-Johannis-Kloster in Lübeck wurde zur Zeit Heinrichs des Löwen durch Bischof Heinrich I. als Benediktinerkloster gegründet und 1177 dem Evangelisten Johannes geweiht. Es gehörte zur Diözese Lübeck. Nachdem es zwischenzeitlich ein Doppelkloster war, wurde es 1246 in ein Zisterzienserinnenkloster umgewandelt und nach der Reformation bis 1803 als Jungfrauenstift fortgeführt. Nächste Station: Katharinenkirche. Bis dorthin sind es etwa fünf Minuten zu Fuß.",
    "conrad": {
-    "file": "audio/luebeck/b4c07a8c4bdc92f6.mp3",
-    "seconds": 40.4
+    "file": "audio/luebeck/47ccd852e6d1d455.mp3",
+    "seconds": 40.1
    },
    "amala": {
-    "file": "audio/luebeck/df1194e775fee406.mp3",
-    "seconds": 46.2
+    "file": "audio/luebeck/82102709e1cd40a3.mp3",
+    "seconds": 45.9
    }
   },
   "kloester-2": {
-   "text": "Station 2: Katharinenkirche. Die Katharinenkirche, auch Museumskirche St. Katharinen zu Lübeck, ist die Kirche des ehemaligen Franziskanerklosters und die einzige erhaltene Klosterkirche in Lübeck. Sie trägt das Patrozinium der heiligen Katharina von Alexandrien. Das Katharinenkloster bestand als Konvent der Franziskaner von 1225 bis zur Reformation 1531. Es gehörte zur Sächsischen Franziskanerprovinz und war ab 1274 Sitz einer der zwölf Kustodien der Saxonia, und zwar für die an der Ostsee gelegenen Konvente. Nächste Station: Kranen-Konvent. Bis dorthin sind es etwa fünf Minuten zu Fuß.",
+   "text": "Station 2: Katharinenkirche. Die Katharinenkirche, auch Museumskirche Sankt Katharinen zu Lübeck, ist die Kirche des ehemaligen Franziskanerklosters und die einzige erhaltene Klosterkirche in Lübeck. Sie trägt das Patrozinium der heiligen Katharina von Alexandrien. Das Katharinenkloster bestand als Konvent der Franziskaner von 1225 bis zur Reformation 1531. Es gehörte zur Sächsischen Franziskanerprovinz und war ab 1274 Sitz einer der zwölf Kustodien der Saxonia, und zwar für die an der Ostsee gelegenen Konvente. Nächste Station: Kranen-Konvent. Bis dorthin sind es etwa fünf Minuten zu Fuß.",
    "conrad": {
-    "file": "audio/luebeck/052b8105985c3ced.mp3",
+    "file": "audio/luebeck/919f193dfe1fe622.mp3",
     "seconds": 47.5
    },
    "amala": {
-    "file": "audio/luebeck/228fd775c001d1c8.mp3",
+    "file": "audio/luebeck/f1dd1ab57582a98c.mp3",
     "seconds": 53.7
    }
   },
@@ -259,14 +259,14 @@
    }
   },
   "gaenge-1": {
-   "text": "Station 1: Schiffer Hof. Der 1538 erstmals erwähnte Hof befindet sich noch heute im Besitz der Schiffergesellschaft. Er bestand 1601 erstmals aus drei Giebelhäusern, die von Schifferwitwen als Freiwohnungen genutzt wurden. Die Statue war eine Karikatur Bismarcks. Der jetzige Gebäudekomplex stammt von 1908/09. Das Vorderhaus wurde mit Renaissance-Treppengiebeln und Blendnischen neu gebaut. Nächste Station: Krusenhof. Bis dorthin sind es etwa eine Minute zu Fuß.",
+   "text": "Station 1: Schiffer Hof. Der 1538 erstmals erwähnte Hof befindet sich noch heute im Besitz der Schiffergesellschaft. Er bestand 1601 erstmals aus drei Giebelhäusern, die von Schifferwitwen als Freiwohnungen genutzt wurden. Die Statue war eine Karikatur Bismarcks. Der jetzige Gebäudekomplex stammt von 1908 und 1909. Das Vorderhaus wurde mit Renaissance-Treppengiebeln und Blendnischen neu gebaut. Nächste Station: Krusenhof. Bis dorthin sind es etwa eine Minute zu Fuß.",
    "conrad": {
-    "file": "audio/luebeck/0b404ad3878fbc85.mp3",
-    "seconds": 37.8
+    "file": "audio/luebeck/7359aaae1d8809f9.mp3",
+    "seconds": 38.8
    },
    "amala": {
-    "file": "audio/luebeck/a5d61656982846a8.mp3",
-    "seconds": 43.5
+    "file": "audio/luebeck/e510852c2e7e7bdd.mp3",
+    "seconds": 44.6
    }
   },
   "gaenge-2": {
@@ -281,14 +281,14 @@
    }
   },
   "gaenge-3": {
-   "text": "Station 3: Bäcker-Gang. Mündet an seinem hinteren Ende in den Lüngreens Gang. Vom Anfang des 14. Jh.s Rovereshagen nach den Brüdern Rovere, 1409 fälschlich als Oberer Rolofshagen bezeichnet. 1630, da im Vorderhaus Bäcker ihr Handwerk betrieben, Bäcker Gang. 1707 nach dem Bäcker Detlev Gloy Gloys-Gang und 1732 nach dem Gangeigentümer Martin Nikolaus Thomsen Thomsen Gang. Seit 1812 wieder Bäcker Gang. Nächste Station: Füchtingshof. Bis dorthin sind es etwa sieben Minuten zu Fuß.",
+   "text": "Station 3: Bäcker-Gang. Mündet an seinem hinteren Ende in den Lüngreens Gang. Vom Anfang des 14. Jahrhunderts Rovereshagen nach den Brüdern Rovere, 1409 fälschlich als Oberer Rolofshagen bezeichnet. 1630, da im Vorderhaus Bäcker ihr Handwerk betrieben, Bäcker Gang. 1707 nach dem Bäcker Detlev Gloy Gloys-Gang und 1732 nach dem Gangeigentümer Martin Nikolaus Thomsen Thomsen Gang. Seit 1812 wieder Bäcker Gang. Nächste Station: Füchtingshof. Bis dorthin sind es etwa sieben Minuten zu Fuß.",
    "conrad": {
-    "file": "audio/luebeck/32f0e2be84979b36.mp3",
-    "seconds": 43.0
+    "file": "audio/luebeck/377e90b2ca65259d.mp3",
+    "seconds": 42.9
    },
    "amala": {
-    "file": "audio/luebeck/01cfacdec15bc921.mp3",
-    "seconds": 49.7
+    "file": "audio/luebeck/f03536c34aa2a297.mp3",
+    "seconds": 49.5
    }
   },
   "gaenge-4": {
@@ -303,25 +303,25 @@
    }
   },
   "gaenge-5": {
-   "text": "Station 5: Glandorps Hof. 1612 gestiftet von Johann Glandorp. Ältester der größeren Stiftungshöfe der Stadt. Vorderhaus aus der Gründungszeit als langes Traufenhaus mit getreppten Zwerchgiebeln ausgebildet. Stiftungsinschrift und -wappen über dem Durchgang. Traufenhausflügel im Hof mit Wappen von 1609, 1872–84 teilweise erneuert. 1975/77 zu Wohnzwecken durchgebaut. Nächste Station: Lödings Hof. Bis dorthin sind es etwa eine Minute zu Fuß.",
+   "text": "Station 5: Glandorps Hof. 1612 gestiftet von Johann Glandorp. Ältester der größeren Stiftungshöfe der Stadt. Vorderhaus aus der Gründungszeit als langes Traufenhaus mit getreppten Zwerchgiebeln ausgebildet. Stiftungsinschrift und -wappen über dem Durchgang. Traufenhausflügel im Hof mit Wappen von 1609, 1872 bis 1884 teilweise erneuert. 1975 und 1977 zu Wohnzwecken durchgebaut. Nächste Station: Lödings Hof. Bis dorthin sind es etwa eine Minute zu Fuß.",
    "conrad": {
-    "file": "audio/luebeck/d8afcc13f9a2c421.mp3",
-    "seconds": 40.9
+    "file": "audio/luebeck/47780fd509478166.mp3",
+    "seconds": 43.9
    },
    "amala": {
-    "file": "audio/luebeck/cf3610d578269f6b.mp3",
-    "seconds": 47.2
+    "file": "audio/luebeck/5f2299c1707bf2c9.mp3",
+    "seconds": 51.3
    }
   },
   "gaenge-6": {
-   "text": "Station 6: Lödings Hof. 1538 musste Valentin Schröder das Querhaus an der Straße mit einigen Buden im Hof den Vorstehern des Pockenhofes, da er bei ihnen Schulden hatte, überlassen. 1602–1687 Kruses Hof nach dem Besitzer Hans Kruse, als dieser an die Familie Klodt überging wurde er 1740 in Klodts Hof und als er den Brockmöllers gehörte um 1800 in Brockmöllers Hof umbenannt. Letzte Umbenennung erfolgte nach 1810 in Lödings Hof nach dem Branntweinbrenner Gottlieb Heinrich Löding. Das war die letzte Station des Rundgangs Gänge und Höfe. Danke fürs Mitgehen!",
+   "text": "Station 6: Lödings Hof. 1538 musste Valentin Schröder das Querhaus an der Straße mit einigen Buden im Hof den Vorstehern des Pockenhofes, da er bei ihnen Schulden hatte, überlassen. 1602 bis 1687 Kruses Hof nach dem Besitzer Hans Kruse, als dieser an die Familie Klodt überging wurde er 1740 in Klodts Hof und als er den Brockmöllers gehörte um 1800 in Brockmöllers Hof umbenannt. Letzte Umbenennung erfolgte nach 1810 in Lödings Hof nach dem Branntweinbrenner Gottlieb Heinrich Löding. Das war die letzte Station des Rundgangs Gänge und Höfe. Danke fürs Mitgehen!",
    "conrad": {
-    "file": "audio/luebeck/15363421682f12bc.mp3",
-    "seconds": 45.3
+    "file": "audio/luebeck/fc75eacce08934a8.mp3",
+    "seconds": 46.4
    },
    "amala": {
-    "file": "audio/luebeck/82fbf2ee645cb3d8.mp3",
-    "seconds": 51.3
+    "file": "audio/luebeck/31ee5ffb1c7dc0fb.mp3",
+    "seconds": 52.6
    }
   },
   "befestigung-1": {
@@ -347,14 +347,14 @@
    }
   },
   "befestigung-3": {
-   "text": "Station 3: Mühlentor. Mühlentor ist die zusammenfassende Bezeichnung für die Stadttor-Anlage der Lübecker Stadtbefestigung, welche den Eingang zur Stadt von Süden her sicherte. Daneben findet der Begriff bis in die Gegenwart Verwendung als Bezeichnung für den Teil von Lübeck-St. Jürgen, der das unmittelbare ehemalige Torvorland umfasst. Insgesamt bestand die Mühlentor-Anlage aus vier hintereinander gestaffelten Toren, die in verschiedenen Jahrhunderten errichtet wurden, wobei die jüngeren den älteren vorgelagert wurden. Allerdings existierten zu keinem Zeitpunkt alle vier Torbauten zugleich. Nächste Station: Kaisertor. Bis dorthin sind es etwa sieben Minuten zu Fuß.",
+   "text": "Station 3: Mühlentor. Mühlentor ist die zusammenfassende Bezeichnung für die Stadttor-Anlage der Lübecker Stadtbefestigung, welche den Eingang zur Stadt von Süden her sicherte. Daneben findet der Begriff bis in die Gegenwart Verwendung als Bezeichnung für den Teil von Lübeck-Sankt Jürgen, der das unmittelbare ehemalige Torvorland umfasst. Insgesamt bestand die Mühlentor-Anlage aus vier hintereinander gestaffelten Toren, die in verschiedenen Jahrhunderten errichtet wurden, wobei die jüngeren den älteren vorgelagert wurden. Allerdings existierten zu keinem Zeitpunkt alle vier Torbauten zugleich. Nächste Station: Kaisertor. Bis dorthin sind es etwa sieben Minuten zu Fuß.",
    "conrad": {
-    "file": "audio/luebeck/e64e9d00d645767f.mp3",
-    "seconds": 44.6
+    "file": "audio/luebeck/000b30805e240e9c.mp3",
+    "seconds": 44.3
    },
    "amala": {
-    "file": "audio/luebeck/2e998f854454c7ba.mp3",
-    "seconds": 50.5
+    "file": "audio/luebeck/c852bb3ba22c6645.mp3",
+    "seconds": 50.4
    }
   },
   "befestigung-4": {
@@ -380,25 +380,25 @@
    }
   },
   "befestigung-6": {
-   "text": "Station 6: Holstentor. Das Holstentor ist ein Stadttor, das die Altstadt der Hansestadt Lübeck nach Westen begrenzt. Es ist das Wahrzeichen der Stadt und wurde 1478 fertiggestellt. Das spätgotische Gebäude gehört zu den Überresten der Lübecker Stadtbefestigung. Das Holstentor ist neben dem Burgtor das einzige erhaltene Stadttor Lübecks. Mehr als 300 Jahre lang stand es als Mittleres Holstentor in einer Reihe mit drei weiteren Holstentoren, die im 19. Jahrhundert abgerissen wurden. Das Mittlere Holstentor, das heute als Holstentor bekannt ist, wurde hingegen mehrmals restauriert, zuletzt in den Jahren 2005/2006. Das war die letzte Station des Rundgangs Stadtmauer und Tore. Danke fürs Mitgehen!",
+   "text": "Station 6: Holstentor. Das Holstentor ist ein Stadttor, das die Altstadt der Hansestadt Lübeck nach Westen begrenzt. Es ist das Wahrzeichen der Stadt und wurde 1478 fertiggestellt. Das spätgotische Gebäude gehört zu den Überresten der Lübecker Stadtbefestigung. Das Holstentor ist neben dem Burgtor das einzige erhaltene Stadttor Lübecks. Mehr als 300 Jahre lang stand es als Mittleres Holstentor in einer Reihe mit drei weiteren Holstentoren, die im 19. Jahrhundert abgerissen wurden. Das Mittlere Holstentor, das heute als Holstentor bekannt ist, wurde hingegen mehrmals restauriert, zuletzt in den Jahren 2005 und 2006. Das war die letzte Station des Rundgangs Stadtmauer und Tore. Danke fürs Mitgehen!",
    "conrad": {
-    "file": "audio/luebeck/36dda3c03ca294a0.mp3",
-    "seconds": 52.0
+    "file": "audio/luebeck/5d3d66e83abd4174.mp3",
+    "seconds": 52.2
    },
    "amala": {
-    "file": "audio/luebeck/c966db526e3f2aa5.mp3",
-    "seconds": 59.4
+    "file": "audio/luebeck/81d40754998f8ee7.mp3",
+    "seconds": 59.7
    }
   },
   "kinder-1": {
-   "text": "Station 1: Holstentor. Das Holstentor ist ein Stadttor, das die Altstadt der Hansestadt Lübeck nach Westen begrenzt. Es ist das Wahrzeichen der Stadt und wurde 1478 fertiggestellt. Das spätgotische Gebäude gehört zu den Überresten der Lübecker Stadtbefestigung. Das Holstentor ist neben dem Burgtor das einzige erhaltene Stadttor Lübecks. Mehr als 300 Jahre lang stand es als Mittleres Holstentor in einer Reihe mit drei weiteren Holstentoren, die im 19. Jahrhundert abgerissen wurden. Das Mittlere Holstentor, das heute als Holstentor bekannt ist, wurde hingegen mehrmals restauriert, zuletzt in den Jahren 2005/2006. Und jetzt ein Rätsel: Auf welchem Geldschein war das Holstentor früher abgebildet? A: auf dem 5-Euro-Schein. B: auf dem 50-DM-Schein. C: auf dem 100-Mark-Schein. Tippe deine Antwort an! Nächste Station: Salzspeicher. Bis dorthin sind es etwa eine Minute zu Fuß.",
+   "text": "Station 1: Holstentor. Das Holstentor ist ein Stadttor, das die Altstadt der Hansestadt Lübeck nach Westen begrenzt. Es ist das Wahrzeichen der Stadt und wurde 1478 fertiggestellt. Das spätgotische Gebäude gehört zu den Überresten der Lübecker Stadtbefestigung. Das Holstentor ist neben dem Burgtor das einzige erhaltene Stadttor Lübecks. Mehr als 300 Jahre lang stand es als Mittleres Holstentor in einer Reihe mit drei weiteren Holstentoren, die im 19. Jahrhundert abgerissen wurden. Das Mittlere Holstentor, das heute als Holstentor bekannt ist, wurde hingegen mehrmals restauriert, zuletzt in den Jahren 2005 und 2006. Und jetzt ein Rätsel: Auf welchem Geldschein war das Holstentor früher abgebildet? A: auf dem 5-Euro-Schein. B: auf dem 50-DM-Schein. C: auf dem 100-Mark-Schein. Tippe deine Antwort an! Nächste Station: Salzspeicher. Bis dorthin sind es etwa eine Minute zu Fuß.",
    "conrad": {
-    "file": "audio/luebeck/7b1f83d5c3efbda5.mp3",
-    "seconds": 69.0
+    "file": "audio/luebeck/b6d4347ae6f559b9.mp3",
+    "seconds": 69.2
    },
    "amala": {
-    "file": "audio/luebeck/a14de5b15312421b.mp3",
-    "seconds": 79.4
+    "file": "audio/luebeck/69c6b22b9e93e183.mp3",
+    "seconds": 79.7
    }
   },
   "kinder-2": {
@@ -413,13 +413,13 @@
    }
   },
   "kinder-3": {
-   "text": "Station 3: Petrikirche. St. Petri zu Lübeck ist die Kultur- und Hochschulkirche der Hansestadt Lübeck. Sie wurde erstmals im Jahr 1170 erwähnt. Ihre heutige architektonische Gestalt als fünfschiffige gotische Hallenkirche hat St. Petri seit dem 15. Jahrhundert. Seit der Reformation in Lübeck im Jahr 1530 ist St. Petri eine evangelische Kirche und seit 1987 ist sie Kirche für die ganze Stadt ohne eigene Gemeinde. Wie auch St. Marien und der Lübecker Dom erlitt St. Petri im März 1942 sehr starke Schäden durch einen britischen Bombenangriff und brannte vollkommen aus. Die Restaurierung wurde erst in den Achtzigerjahren abgeschlossen. Und jetzt ein Rätsel: Wie kommt man auf die Aussichtsplattform der Petrikirche in 50 Metern Höhe? A: mit einem Aufzug. B: nur über eine Leiter. C: mit einer Seilbahn. Tippe deine Antwort an! Nächste Station: Lübecker Rathaus. Bis dorthin sind es etwa vier Minuten zu Fuß.",
+   "text": "Station 3: Petrikirche. Sankt Petri zu Lübeck ist die Kultur- und Hochschulkirche der Hansestadt Lübeck. Sie wurde erstmals im Jahr 1170 erwähnt. Ihre heutige architektonische Gestalt als fünfschiffige gotische Hallenkirche hat Sankt Petri seit dem 15. Jahrhundert. Seit der Reformation in Lübeck im Jahr 1530 ist Sankt Petri eine evangelische Kirche und seit 1987 ist sie Kirche für die ganze Stadt ohne eigene Gemeinde. Wie auch Sankt Marien und der Lübecker Dom erlitt Sankt Petri im März 1942 sehr starke Schäden durch einen britischen Bombenangriff und brannte vollkommen aus. Die Restaurierung wurde erst in den Achtzigerjahren abgeschlossen. Und jetzt ein Rätsel: Wie kommt man auf die Aussichtsplattform der Petrikirche in 50 Metern Höhe? A: mit einem Aufzug. B: nur über eine Leiter. C: mit einer Seilbahn. Tippe deine Antwort an! Nächste Station: Lübecker Rathaus. Bis dorthin sind es etwa vier Minuten zu Fuß.",
    "conrad": {
-    "file": "audio/luebeck/9184797baa55d575.mp3",
+    "file": "audio/luebeck/355404d8693b2b5e.mp3",
     "seconds": 71.1
    },
    "amala": {
-    "file": "audio/luebeck/7d8c043ca0868a57.mp3",
+    "file": "audio/luebeck/0243a02f046ccab8.mp3",
     "seconds": 79.5
    }
   },
@@ -435,13 +435,13 @@
    }
   },
   "kinder-5": {
-   "text": "Station 5: Marienkirche. Die Lübecker Marienkirche ist die Lübecker Markt- und Hauptpfarrkirche und befindet sich auf dem höchsten Punkt der Lübecker Altstadtinsel. Sie ist Teil des UNESCO-Welterbes Lübecker Altstadt. Als eine der größten Backsteinkirchen wird sie auch als Mutterkirche der Backsteingotik bezeichnet und gilt als ein Hauptwerk des Kirchenbaus im Ostseeraum. Der Bau der gotischen Kirche, die einen romanischen Vorgängerbau ersetzte, begann 1251 und war mit der Fertigstellung der Türme hundert Jahre später, 1351, abgeschlossen. St. Marien gehört zur Evangelisch-Lutherischen Kirche in Norddeutschland. Und jetzt ein Rätsel: Was dachte der Teufel der Sage nach, als er beim Bau der Marienkirche half? A: dass hier eine Burg entsteht. B: dass hier ein Wirtshaus gebaut wird. C: dass hier ein Schloss für ihn entsteht. Tippe deine Antwort an! Das war die letzte Station des Rundgangs Rätselrunde für Kinder. Danke fürs Mitgehen!",
+   "text": "Station 5: Marienkirche. Die Lübecker Marienkirche ist die Lübecker Markt- und Hauptpfarrkirche und befindet sich auf dem höchsten Punkt der Lübecker Altstadtinsel. Sie ist Teil des UNESCO-Welterbes Lübecker Altstadt. Als eine der größten Backsteinkirchen wird sie auch als Mutterkirche der Backsteingotik bezeichnet und gilt als ein Hauptwerk des Kirchenbaus im Ostseeraum. Der Bau der gotischen Kirche, die einen romanischen Vorgängerbau ersetzte, begann 1251 und war mit der Fertigstellung der Türme hundert Jahre später, 1351, abgeschlossen. Sankt Marien gehört zur Evangelisch-Lutherischen Kirche in Norddeutschland. Und jetzt ein Rätsel: Was dachte der Teufel der Sage nach, als er beim Bau der Marienkirche half? A: dass hier eine Burg entsteht. B: dass hier ein Wirtshaus gebaut wird. C: dass hier ein Schloss für ihn entsteht. Tippe deine Antwort an! Das war die letzte Station des Rundgangs Rätselrunde für Kinder. Danke fürs Mitgehen!",
    "conrad": {
-    "file": "audio/luebeck/4a21492dfb9800a4.mp3",
+    "file": "audio/luebeck/c89d81dd34ac3e47.mp3",
     "seconds": 69.2
    },
    "amala": {
-    "file": "audio/luebeck/3b8d9547f1fb28d9.mp3",
+    "file": "audio/luebeck/ea3d9928de1a3965.mp3",
     "seconds": 77.7
    }
   }
@@ -456,24 +456,24 @@
    "amala": "audio/luebeck/bc747ac53b23de01.mp3"
   },
   "Q106486253": {
-   "conrad": "audio/luebeck/1c587bdb747e981b.mp3",
-   "amala": "audio/luebeck/1ed15da8c1cec778.mp3"
+   "conrad": "audio/luebeck/ee3850a8e4d13cdd.mp3",
+   "amala": "audio/luebeck/1534a456f327a74f.mp3"
   },
   "Q106486388": {
-   "conrad": "audio/luebeck/61ea915517189a2f.mp3",
-   "amala": "audio/luebeck/f98375f40bed1aab.mp3"
+   "conrad": "audio/luebeck/930ee14417aec924.mp3",
+   "amala": "audio/luebeck/170951bb534e2893.mp3"
   },
   "Q107558531": {
    "conrad": "audio/luebeck/1b8503f7beb554fe.mp3",
    "amala": "audio/luebeck/8db0c91ec3483b3d.mp3"
   },
   "Q111012402": {
-   "conrad": "audio/luebeck/5761131eb8d4980a.mp3",
-   "amala": "audio/luebeck/886b28d31a0a8115.mp3"
+   "conrad": "audio/luebeck/b94b54d4e6925b73.mp3",
+   "amala": "audio/luebeck/36cf1cc0764d7a7c.mp3"
   },
   "Q1231989": {
-   "conrad": "audio/luebeck/d9ee46f956f8a9d1.mp3",
-   "amala": "audio/luebeck/b1b8f687a7ee18d6.mp3"
+   "conrad": "audio/luebeck/adcb6b89c83ad661.mp3",
+   "amala": "audio/luebeck/a27db6a888932760.mp3"
   },
   "Q1247773": {
    "conrad": "audio/luebeck/b35bf19644c77885.mp3",
@@ -504,8 +504,8 @@
    "amala": "audio/luebeck/ee9df35d12355242.mp3"
   },
   "Q1427855": {
-   "conrad": "audio/luebeck/c67e4c01fa250511.mp3",
-   "amala": "audio/luebeck/310fd7d7328f9ea7.mp3"
+   "conrad": "audio/luebeck/646c71f7085809fb.mp3",
+   "amala": "audio/luebeck/d018ce4f8880f9d8.mp3"
   },
   "Q1435580": {
    "conrad": "audio/luebeck/25f96b4e143ca675.mp3",
@@ -516,8 +516,8 @@
    "amala": "audio/luebeck/0e840702990ab476.mp3"
   },
   "Q1494883": {
-   "conrad": "audio/luebeck/bc5998b89bad0294.mp3",
-   "amala": "audio/luebeck/d482214a5efacd58.mp3"
+   "conrad": "audio/luebeck/21285bf2b02df4d8.mp3",
+   "amala": "audio/luebeck/c44e3eac890251f3.mp3"
   },
   "Q1515805": {
    "conrad": "audio/luebeck/f558606852551619.mp3",
@@ -532,16 +532,16 @@
    "amala": "audio/luebeck/4d213810a0e07def.mp3"
   },
   "Q1596371": {
-   "conrad": "audio/luebeck/90cc78e235c7ef41.mp3",
-   "amala": "audio/luebeck/b98d3cca609b8b74.mp3"
+   "conrad": "audio/luebeck/3d5fbe764a74a38d.mp3",
+   "amala": "audio/luebeck/b32ca74c45cd0947.mp3"
   },
   "Q1618163": {
    "conrad": "audio/luebeck/f935a9333519a580.mp3",
    "amala": "audio/luebeck/611e7f9db9bf4f81.mp3"
   },
   "Q1618736": {
-   "conrad": "audio/luebeck/c2719152e61e53a1.mp3",
-   "amala": "audio/luebeck/13155dac3f679eec.mp3"
+   "conrad": "audio/luebeck/401af7e325af53a2.mp3",
+   "amala": "audio/luebeck/40f2b0de8ebe0068.mp3"
   },
   "Q1623386": {
    "conrad": "audio/luebeck/f63f7bbcc518d195.mp3",
@@ -552,12 +552,12 @@
    "amala": "audio/luebeck/1b4d0f8a5d05d012.mp3"
   },
   "Q1649884": {
-   "conrad": "audio/luebeck/b7c2765cf84c563b.mp3",
-   "amala": "audio/luebeck/caa29a61045f24d6.mp3"
+   "conrad": "audio/luebeck/2b226a2fcbdf8e14.mp3",
+   "amala": "audio/luebeck/734fe0019e797e69.mp3"
   },
   "Q1712082": {
-   "conrad": "audio/luebeck/61ba620b42876d11.mp3",
-   "amala": "audio/luebeck/518b0ce3b652d576.mp3"
+   "conrad": "audio/luebeck/ddd6cbe4db6cf6be.mp3",
+   "amala": "audio/luebeck/a44d646d36f08f2c.mp3"
   },
   "Q1721769": {
    "conrad": "audio/luebeck/1334614d32181945.mp3",
@@ -568,8 +568,8 @@
    "amala": "audio/luebeck/8ff3c8eb250b916f.mp3"
   },
   "Q17506040": {
-   "conrad": "audio/luebeck/44bc76a0034c43cc.mp3",
-   "amala": "audio/luebeck/d9261ff43f7b8429.mp3"
+   "conrad": "audio/luebeck/758a66ff67eab2a8.mp3",
+   "amala": "audio/luebeck/c8b1a2a341e2cd0b.mp3"
   },
   "Q17577149": {
    "conrad": "audio/luebeck/2e631187b7431965.mp3",
@@ -608,12 +608,12 @@
    "amala": "audio/luebeck/d37a3d792d1c11fe.mp3"
   },
   "Q1880166": {
-   "conrad": "audio/luebeck/8de191ac816eee8a.mp3",
-   "amala": "audio/luebeck/f41690cb121a4c58.mp3"
+   "conrad": "audio/luebeck/c652009bd1f56a42.mp3",
+   "amala": "audio/luebeck/ff25ce391647098d.mp3"
   },
   "Q18922485": {
-   "conrad": "audio/luebeck/7ba5e3194fdf204b.mp3",
-   "amala": "audio/luebeck/23feaacbff646e58.mp3"
+   "conrad": "audio/luebeck/7ed1a3c3d2276d6e.mp3",
+   "amala": "audio/luebeck/647845b11d70fea5.mp3"
   },
   "Q1898021": {
    "conrad": "audio/luebeck/c944e48c94260927.mp3",
@@ -628,8 +628,8 @@
    "amala": "audio/luebeck/f50f08cc031123b0.mp3"
   },
   "Q1958522": {
-   "conrad": "audio/luebeck/e640f182330b16ca.mp3",
-   "amala": "audio/luebeck/4445dfe3b5e6a076.mp3"
+   "conrad": "audio/luebeck/e0a9a007e0d1e193.mp3",
+   "amala": "audio/luebeck/3882fd9c02201d20.mp3"
   },
   "Q196956": {
    "conrad": "audio/luebeck/d87f8aa3c8428b2d.mp3",
@@ -648,28 +648,28 @@
    "amala": "audio/luebeck/ed6eff52a02edb7e.mp3"
   },
   "Q2255232": {
-   "conrad": "audio/luebeck/2f96e024cb8a893a.mp3",
-   "amala": "audio/luebeck/112f0f01371118a9.mp3"
+   "conrad": "audio/luebeck/3e0709ba13b234eb.mp3",
+   "amala": "audio/luebeck/2a5951a723838469.mp3"
   },
   "Q22692207": {
-   "conrad": "audio/luebeck/d426b21d3c6e691f.mp3",
-   "amala": "audio/luebeck/45e127be2627e46d.mp3"
+   "conrad": "audio/luebeck/c37dea1d735653d2.mp3",
+   "amala": "audio/luebeck/3c866c14495ce897.mp3"
   },
   "Q2316268": {
-   "conrad": "audio/luebeck/f588672085d27f44.mp3",
-   "amala": "audio/luebeck/e51e471933fe7209.mp3"
+   "conrad": "audio/luebeck/0e0e9f0867715e88.mp3",
+   "amala": "audio/luebeck/64d22c0139b23c2c.mp3"
   },
   "Q2316312": {
-   "conrad": "audio/luebeck/7eadab760a433d80.mp3",
-   "amala": "audio/luebeck/ea12c8b8683f1259.mp3"
+   "conrad": "audio/luebeck/0ff00b03c69bb447.mp3",
+   "amala": "audio/luebeck/bb3c16f384464517.mp3"
   },
   "Q2415873": {
    "conrad": "audio/luebeck/dea01bee73896c61.mp3",
    "amala": "audio/luebeck/e77ec5f55d95824c.mp3"
   },
   "Q2443638": {
-   "conrad": "audio/luebeck/be8a91bce2b47392.mp3",
-   "amala": "audio/luebeck/9d35bfa357b29fdc.mp3"
+   "conrad": "audio/luebeck/7f6d55e620c947db.mp3",
+   "amala": "audio/luebeck/603a51d096855e81.mp3"
   },
   "Q24669830": {
    "conrad": "audio/luebeck/eb9ed8d75d0ce4a8.mp3",
@@ -688,16 +688,16 @@
    "amala": "audio/luebeck/1bcca3c2e1dd188d.mp3"
   },
   "Q2560411": {
-   "conrad": "audio/luebeck/c180ad120512f830.mp3",
-   "amala": "audio/luebeck/c50561d9188f6163.mp3"
+   "conrad": "audio/luebeck/2e425050fd6816ed.mp3",
+   "amala": "audio/luebeck/cc04da3afaa0b2b1.mp3"
   },
   "Q2581800": {
-   "conrad": "audio/luebeck/a6ae77f3139f563d.mp3",
-   "amala": "audio/luebeck/e81c3d57065379fc.mp3"
+   "conrad": "audio/luebeck/5c7edf4b54acccf7.mp3",
+   "amala": "audio/luebeck/0c0597500c4adc6a.mp3"
   },
   "Q2592800": {
-   "conrad": "audio/luebeck/133b60a5e9f41ce9.mp3",
-   "amala": "audio/luebeck/d788d00766be95b3.mp3"
+   "conrad": "audio/luebeck/1a8c7174652d5375.mp3",
+   "amala": "audio/luebeck/0f5e083bf915223a.mp3"
   },
   "Q2713736": {
    "conrad": "audio/luebeck/1d681e389bcf4d07.mp3",
@@ -708,20 +708,20 @@
    "amala": "audio/luebeck/a3e68f57a81c6772.mp3"
   },
   "Q316973": {
-   "conrad": "audio/luebeck/8b9460229d10e526.mp3",
-   "amala": "audio/luebeck/a654fdeaf662beac.mp3"
+   "conrad": "audio/luebeck/27092a686b1e9343.mp3",
+   "amala": "audio/luebeck/f93780125f9c65bf.mp3"
   },
   "Q317388": {
-   "conrad": "audio/luebeck/65aaca0a1520fbff.mp3",
-   "amala": "audio/luebeck/f07213341db0dd03.mp3"
+   "conrad": "audio/luebeck/9c0e3b74d6261bb8.mp3",
+   "amala": "audio/luebeck/3d39bd490dd81031.mp3"
   },
   "Q321229": {
-   "conrad": "audio/luebeck/2fa3a570db7f8f8d.mp3",
-   "amala": "audio/luebeck/1000198170cd7672.mp3"
+   "conrad": "audio/luebeck/c5454b864915c352.mp3",
+   "amala": "audio/luebeck/305ddcc7750bee18.mp3"
   },
   "Q375042": {
-   "conrad": "audio/luebeck/5bcad1d167563c50.mp3",
-   "amala": "audio/luebeck/cf54453ddccd476e.mp3"
+   "conrad": "audio/luebeck/5fab80720f6abb34.mp3",
+   "amala": "audio/luebeck/8f1db3b8a5aad10d.mp3"
   },
   "Q380609": {
    "conrad": "audio/luebeck/a19fa12c50817a60.mp3",
@@ -760,8 +760,8 @@
    "amala": "audio/luebeck/265c10ba74b40e08.mp3"
   },
   "Q695065": {
-   "conrad": "audio/luebeck/48139ed2a2d726b2.mp3",
-   "amala": "audio/luebeck/0d2df6ba79f75444.mp3"
+   "conrad": "audio/luebeck/2ac39dff4de7ddb8.mp3",
+   "amala": "audio/luebeck/63ca546c6308e341.mp3"
   },
   "Q798435": {
    "conrad": "audio/luebeck/d01678d7404a40d5.mp3",
@@ -780,16 +780,16 @@
    "amala": "audio/luebeck/6f3fc4c9ac30b62f.mp3"
   },
   "Q896458": {
-   "conrad": "audio/luebeck/758cdc55ae15fedc.mp3",
-   "amala": "audio/luebeck/a16573064e0109ca.mp3"
+   "conrad": "audio/luebeck/55218881ecccbad5.mp3",
+   "amala": "audio/luebeck/a370a976a5556365.mp3"
   },
   "Q995760": {
    "conrad": "audio/luebeck/9911b650d3a06382.mp3",
    "amala": "audio/luebeck/7f468078b1986596.mp3"
   },
   "Q99735836": {
-   "conrad": "audio/luebeck/99f57904894aada1.mp3",
-   "amala": "audio/luebeck/8f91219cd8b29a52.mp3"
+   "conrad": "audio/luebeck/2c08ea7c2ce5c59b.mp3",
+   "amala": "audio/luebeck/37ab1919bdc2e135.mp3"
   }
  }
 }
