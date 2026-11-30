@@ -63,7 +63,7 @@ Offene Punkte für Pixel Map, die Lübeck-Karte und die Spiele. Stand: 22.11.202
 - [ ] Rundgänge: eigene Überleitungstexte zwischen den Stationen (bisher erster Satz der Wikipedia-Einleitung im Popup); weitere Themen (z. B. Gänge und Höfe, Stadtmauer und Wälle)
 - [x] **Tiefeneffekt**: doppelt so stark, schwenkt von selbst wenn die Maus ruht (und auf dem Handy), Umrisse/Hervorhebung währenddessen aus, Hinweis beim Einschalten
 - [x] Tiefeneffekt: Schlieren hinter hohen Türmen – wo der Strahl einen Turm von der Seite trifft (die Stelle, die der Turm freigibt), zeigt der Shader den Boden dahinter statt den Turm zu verschmieren (30.11.)
-- [ ] Beim nächsten Kartenwechsel (neue Kachelversion): Schuppen 10/11, Polizei- und Feuerwache St. Lorenz, Hubbrücke in `groups` zusammenfassen (Umriss-Kacheln ändern sich, unter gleicher Version nicht überschreibbar)
+- [x] Schuppen 10/11, Polizei- und Feuerwache St. Lorenz, Hubbrücke in `groups` zusammengefasst (Kacheln 0baa8e75a17b-ba8e60)
 - [ ] **Karte drehen**: vier feste Blickrichtungen (N/O/S/W), je eine eigene gemalte Karte, Umschalten in der Ansicht. Erst Pilot: 1024er-Ausschnitt um die Marienkirche aus Süden neben der heutigen Ansicht (startet nach dem dritten Ring, die GPU ist bis dahin belegt)
 - [ ] **Thema „Geschichte“** fertigstellen: Zeitleiste (Daten in `config/timeline.luebeck.json`), „Was war hier?“ aus der OSM-Versionsgeschichte, historische Fotos von Commons
 - [ ] Auf echtem Handy und Tablet testen (bisher nur Desktop-Browser-Engines), auch WebGL
@@ -79,8 +79,8 @@ Offene Punkte für Pixel Map, die Lübeck-Karte und die Spiele. Stand: 22.11.202
 - [ ] Marienkirche: Hauptdach blass graugrün statt Kupfer
 - [x] „Geistergleise“ am Übergang östlich vom Bahnhof: mit den Gleisbrücken am 24.11. behoben (30.11. geprüft)
 - [ ] **Theater Lübeck**: die Front im Pixelbild entspricht nicht dem Wikipedia-Foto; als Wahrzeichen mit Fotoreferenz nachmalen (wie Rathaus)
-- [ ] **Dom**: linker Turmschaft im Bild neben der Geometrie gemalt (Hervorhebung erfasst ihn nicht) – als Wahrzeichen neu malen
-- [ ] Weitere Wahrzeichen aus mehreren OSM-Gebäuden prüfen und in `config/luebeck.json` → `groups` zusammenfassen (Rathaus erledigt)
+- [x] **Dom**: der neben der Geometrie gemalte linke Turmschaft gehört jetzt in der Hit-Map zum Dom (`config/luebeck.hitmap-fixes.json`, `scripts/fix_hitmap.py`; 30.11.) – Klick und Hervorhebung erfassen ihn, Neumalen nicht nötig
+- [x] Wahrzeichen aus mehreren OSM-Gebäuden geprüft: alle Wikidata-Einträge mit mehreren Gebäuden sind in `groups` (Rathaus, Schuppen 10/11, Polizei- und Feuerwache, Hubbrücke)
 - [x] Backups `luebeck-v3` (dritter Ring) und `luebeck-v4` (leere Straßen) im Repo `pixel-map-luebeck`
 
 ## Spiele (`pixel-map-game`)

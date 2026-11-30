@@ -193,6 +193,34 @@
     "way/146451835"
    ],
    "note": "Hauptbau, Anbauten an der Renaissance-Laube, Neues Gemach und Langes Haus sind in OSM eigene Gebäude"
+  },
+  {
+   "name": "Schuppen 10/11",
+   "wikidata": "Q1435580",
+   "osm": [
+    "way/154737327",
+    "way/154737326",
+    "way/154737328"
+   ],
+   "note": "in OSM mehrere Gebäude mit derselben Wikidata-ID"
+  },
+  {
+   "name": "Polizei- und Feuerwache St. Lorenz",
+   "wikidata": "Q18922485",
+   "osm": [
+    "way/96766389",
+    "way/128374829"
+   ],
+   "note": "in OSM mehrere Gebäude mit derselben Wikidata-ID"
+  },
+  {
+   "name": "Hubbrücke",
+   "wikidata": "Q1632968",
+   "osm": [
+    "way/132885414",
+    "way/174748002"
+   ],
+   "note": "in OSM mehrere Gebäude mit derselben Wikidata-ID"
   }
  ],
  "categories": [
@@ -246,6 +274,9 @@
  ],
  "default_voice": "conrad",
  "layout": "seitenleiste",
- "report": {"github": "hanse-dev/pixel-map", "label": "Kartenfehler"},
+ "report": {
+  "github": "hanse-dev/pixel-map",
+  "label": "Kartenfehler"
+ },
  "layout_note": "\"seitenleiste\" (Leiste links mit Tabs) oder \"klassisch\" (Leiste unten); zum Vergleich in der Adresse ?seite=1 bzw. ?seite=0"
 }

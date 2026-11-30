@@ -1,0 +1,7 @@
+{
+ "note": "Pixels of the bundle's hit map given to another building, where the painting and the geometry disagree. Applied by scripts/fix_hitmap.py.",
+ "fixes": [
+  {"building": 3, "name": "Dom", "box": [2950, 3880, 3000, 4015], "from": [0, 6652],
+   "why": "the painted left tower shaft stands beside its geometry; there the hit map had no building or Mühlendamm 1-3"}
+ ]
+}
