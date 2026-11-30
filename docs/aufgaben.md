@@ -11,7 +11,7 @@ Offene Punkte für Pixel Map, die Lübeck-Karte und die Spiele. Stand: 22.11.202
 4. [x] **Thema „Geschichte“**: Zeitleiste mit Schieberegler (24 Ereignisse, 26 Baujahre, „Damals schon gebaut“), Karte in Sepia, „Früher“-Galerie mit gemeinfreien Bildern aus Commons für 23 Gebäude. Offen: frühere Läden aus der OSM-Versionsgeschichte, mehr Baujahre auf Wikidata
 5. [x] **Krimi**: Figuren stehen an ihren Orten (mit Hinweis, wenn es Neues gibt), alle Dialoge vorgelesen (männliche/weibliche Stimme je Person), 🔊 an/aus. Weg zum nächsten Ort als gestrichelte Linie wie bei den Rundgängen (pixel-map-game, 29.11., im Browser getestet)
 
-**GPU, nacheinander:** ~~dritter Ring~~ → ~~Nachtfassung~~ → Uferkacheln → Vorlese-Pilot (Chatterbox) → **Drehen**: Pilot-Ausschnitt Marienkirche aus Süden, umschaltbar unter Ansicht → Blickrichtung
+**GPU, nacheinander:** ~~dritter Ring~~ → ~~Nachtfassung~~ → ~~Uferkacheln~~ → Vorlese-Pilot (Chatterbox) → **Drehen**: Pilot-Ausschnitt Marienkirche aus Süden, umschaltbar unter Ansicht → Blickrichtung
 
 **Später:**
 - [x] Teilen-Link für Gebäude (`#gebaeude=way-123`, Teilen-Knopf im Popup)
@@ -71,7 +71,7 @@ Offene Punkte für Pixel Map, die Lübeck-Karte und die Spiele. Stand: 22.11.202
 
 ## Karte Lübeck
 
-- [ ] **Uferkacheln neu malen**: der Renderer glättet jetzt Infrarot-Ufer und setzt keine Bäume mehr ins Wasser (isometric-cities `6cfff3f`, `c1840c1`); die schon gemalten Kacheln mit Wasser-Sprenkeln (Wakenitz, Wallanlagen) und dunklen „Bäumen“ an Brücken neu malen
+- [x] **Uferkacheln**: Schaum-Sprenkel und Bäume im Wasser ohne GPU entfernt (`outputs/recipes/day_shore.py`: wo das neue Quellbild Wasser zeigt, die Karte aber nicht, mit dem Wasser daneben gefüllt; 108 Fenster, Teich an der Wallanlage ausgenommen). Neu malen auf der GPU verworfen (fleckiges Wasser, Treppenkanten). Karte 0baa8e75a17b, Nacht nachgezogen (30.11.)
 - [x] Bahnhof in 4-facher Vergrößerung neu gemalt (Gleisfeld, Bahnsteige, Brücke am Bahnhof)
 - [x] **Brücken über die Gleise**: neu gemalt aus OSM bridge=yes-Straßen (24.11.)
 - [x] **Bahnhofsgebäude:** Dächer Schiefer statt OSM-Blau (24.11.)

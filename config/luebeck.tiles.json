@@ -1,6 +1,6 @@
 {
  "base": "https://pub-39c7cc4b830c4985b269c19eacf46b83.r2.dev/",
- "path": "luebeck/859bb2b36ae9-9a507a/",
+ "path": "luebeck/0baa8e75a17b-9a507a/",
  "tiles": {
   "map": {
    "tile_size": 512,
@@ -491,8 +491,8 @@
      "rows": 1
     }
    },
-   "dir": "night-20d5ce48_files",
-   "preview": "preview-night-20d5ce48.webp"
+   "dir": "night-f958a4bb_files",
+   "preview": "preview-night-f958a4bb.webp"
   }
  },
  "outline": {
