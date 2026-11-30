@@ -59,7 +59,7 @@ Offene Punkte für Pixel Map, die Lübeck-Karte und die Spiele. Stand: 22.11.202
 - [x] **Vorlesen**: jede Station als Audio (Piper, Stimme Thorsten, lokal erzeugt, in R2); Player mit ⏮ ⏯ ⏭, Timer, Fortschritt, „Automatisch weiter“ mit Countdown; Taste K
 - [ ] **Vorlesen mit Chatterbox Multilingual** (entschieden statt Speechify/Azure/Google): vorbereitet in `~/MyStuff/models/chatterbox` (Umgebung, `speak.py`, Referenzen Kerstin CC0 und Thorsten CC BY 4.0, siehe `refs/SOURCES.md`). Wenn die GPU frei ist: Hörprobe Holstentor, dann alle ~58.000 Zeichen in zwei Stimmen neu, Namensnennung „Thorsten-Voice“ ergänzen
 - [x] Stimmenauswahl männlich/weiblich (`config/luebeck.json` → `voices`)
-- [ ] Vorlesen: Aussprache prüfen (Namen, Jahreszahlen), ggf. eigene Texte statt Wikipedia-Einleitung
+- [ ] Vorlesen: Ausspracheregeln in `scripts/narrate.py` → `pronounce()` (St. → Sankt, Jh. → Jahrhundert, Nr. → Nummer, 1872–84 → 1872 bis 1884, 1908/09 → 1908 und 1909; 30.11.). Wirksam erst nach `narrate.py luebeck tiles` + Upload (Azure, betrifft rund 50 Texte). Offen: „Heinrich I.“ (Fall), Namen anhören
 - [ ] Rundgänge: eigene Überleitungstexte zwischen den Stationen (bisher erster Satz der Wikipedia-Einleitung im Popup); weitere Themen (z. B. Gänge und Höfe, Stadtmauer und Wälle)
 - [x] **Tiefeneffekt**: doppelt so stark, schwenkt von selbst wenn die Maus ruht (und auf dem Handy), Umrisse/Hervorhebung währenddessen aus, Hinweis beim Einschalten
 - [x] Tiefeneffekt: Schlieren hinter hohen Türmen – wo der Strahl einen Turm von der Seite trifft (die Stelle, die der Turm freigibt), zeigt der Shader den Boden dahinter statt den Turm zu verschmieren (30.11.)
@@ -77,7 +77,7 @@ Offene Punkte für Pixel Map, die Lübeck-Karte und die Spiele. Stand: 22.11.202
 - [x] **Brücken über die Gleise**: neu gemalt aus OSM bridge=yes-Straßen (24.11.)
 - [x] **Bahnhofsgebäude:** Dächer Schiefer statt OSM-Blau (24.11.)
 - [ ] Marienkirche: Hauptdach blass graugrün statt Kupfer
-- [ ] „Geistergleise“: verblasste Gleise am Übergang östlich vom Bahnhof
+- [x] „Geistergleise“ am Übergang östlich vom Bahnhof: mit den Gleisbrücken am 24.11. behoben (30.11. geprüft)
 - [ ] **Theater Lübeck**: die Front im Pixelbild entspricht nicht dem Wikipedia-Foto; als Wahrzeichen mit Fotoreferenz nachmalen (wie Rathaus)
 - [ ] **Dom**: linker Turmschaft im Bild neben der Geometrie gemalt (Hervorhebung erfasst ihn nicht) – als Wahrzeichen neu malen
 - [ ] Weitere Wahrzeichen aus mehreren OSM-Gebäuden prüfen und in `config/luebeck.json` → `groups` zusammenfassen (Rathaus erledigt)

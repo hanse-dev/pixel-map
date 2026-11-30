@@ -18,10 +18,22 @@ info = json.loads((ROOT / 'info' / f'{city}.de.json').read_text())['items']
 by_title = {v.get('title'): v for v in info.values()}
 
 
+def pronounce(text):
+    """Spell out what speech synthesis reads wrongly: Sankt, Jahrhundert, Nummer, year spans."""
+    text = re.sub(r'\bSt\.\s?(?=-?[A-ZÄÖÜ])', 'Sankt ', text).replace('Sankt -', 'Sankt-')
+    text = re.sub(r'\bJh\.s\b', 'Jahrhunderts', text); text = re.sub(r'\bJh\.', 'Jahrhundert', text)
+    text = re.sub(r'\bNr\. ', 'Nummer ', text)
+    for mark, word in (('[–-]', 'bis'), ('/', 'und')):                                     # 1872–84, 1908/09, 2005/2006
+        text = re.sub(rf'\b(1\d|20)(\d{{2}})\s?{mark}\s?(\d{{2}})\b(?!\d)', rf'\1\2 {word} \1\3', text)
+        text = re.sub(rf'\b(1\d{{3}}|20\d{{2}})\s?{mark}\s?(1\d{{3}}|20\d{{2}})\b', rf'\1 {word} \2', text)
+    return text
+
+
 def speakable(text, limit=650):
     """The introduction as it should be spoken: no brackets, at most a few sentences."""
     text = re.sub(r'\s*\([^()]*\)', '', text)                  # pronunciations, alternative names
     text = re.sub(r'\s*\[[^\]]*\]', '', text).replace('„', '').replace('“', '')
+    text = pronounce(text)
     parts, n = [], 0
     for s in re.split(r'(?<!St)(?<!\d)(?<=[.!?])\s+(?=[A-ZÄÖÜ])', re.sub(r'\s+', ' ', text).strip()):
         if parts and n + len(s) > limit: break
