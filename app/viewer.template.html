@@ -355,9 +355,12 @@ const depth={on:false,gl:null,tilt:[0,0],goal:[0,0],tex:new Map(),loading:new Ma
     const quadVS='attribute vec2 p;attribute vec2 t;varying vec2 v;void main(){v=t;gl_Position=vec4(p,0.,1.);}';
     this.copy=program(quadVS,'precision mediump float;uniform sampler2D img;varying vec2 v;void main(){gl_FragColor=texture2D(img,v);}');
     this.parallax=program(quadVS,`precision highp float;uniform sampler2D art,hgt;uniform vec2 shift;varying vec2 v;
-      const float CAP=40.;const int N=40;
-      void main(){vec2 q=v;for(int i=0;i<=N;i++){float hc=CAP*(1.-float(i)/float(N));vec2 c=v-shift*hc;
-        if(min(texture2D(hgt,c).r*255.*${DATA.depth_tiles.metres_per_level||.5},CAP)>=hc){q=c;break;}}
+      const float CAP=40.;const int N=40;const float M=${DATA.depth_tiles.metres_per_level||.5};
+      void main(){vec2 q=v;float hit=0.,top=0.;for(int i=0;i<=N;i++){float hc=CAP*(1.-float(i)/float(N));vec2 c=v-shift*hc;
+        float h=min(texture2D(hgt,c).r*255.*M,CAP);if(h>=hc){q=c;hit=hc;top=h;break;}}
+        // the ray met a tall building from the side: that is the place the building moved away from, where nothing is
+        // painted; show the ground beyond it instead of smearing the building (Schlieren behind towers)
+        if(top-hit>4.){for(int j=1;j<=N;j++){vec2 c=v+shift*(CAP*float(j)/float(N));if(texture2D(hgt,c).r*255.*M<2.){q=c;break;}}}
       gl_FragColor=texture2D(art,clamp(q,0.,1.));}`);
     if(!this.copy||!this.parallax)return false;
     this.buf=gl.createBuffer();this.gl=gl;this.targets=[0,1].map(()=>({tex:gl.createTexture(),fb:gl.createFramebuffer(),w:0,h:0}));

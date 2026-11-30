@@ -62,7 +62,8 @@ Offene Punkte für Pixel Map, die Lübeck-Karte und die Spiele. Stand: 22.11.202
 - [ ] Vorlesen: Aussprache prüfen (Namen, Jahreszahlen), ggf. eigene Texte statt Wikipedia-Einleitung
 - [ ] Rundgänge: eigene Überleitungstexte zwischen den Stationen (bisher erster Satz der Wikipedia-Einleitung im Popup); weitere Themen (z. B. Gänge und Höfe, Stadtmauer und Wälle)
 - [x] **Tiefeneffekt**: doppelt so stark, schwenkt von selbst wenn die Maus ruht (und auf dem Handy), Umrisse/Hervorhebung währenddessen aus, Hinweis beim Einschalten
-- [ ] Tiefeneffekt: Schlieren hinter hohen Türmen (dort ist nichts gemalt); evtl. Hintergrund aus Nachbarpixeln auffüllen
+- [x] Tiefeneffekt: Schlieren hinter hohen Türmen – wo der Strahl einen Turm von der Seite trifft (die Stelle, die der Turm freigibt), zeigt der Shader den Boden dahinter statt den Turm zu verschmieren (30.11.)
+- [ ] Beim nächsten Kartenwechsel (neue Kachelversion): Schuppen 10/11, Polizei- und Feuerwache St. Lorenz, Hubbrücke in `groups` zusammenfassen (Umriss-Kacheln ändern sich, unter gleicher Version nicht überschreibbar)
 - [ ] **Karte drehen**: vier feste Blickrichtungen (N/O/S/W), je eine eigene gemalte Karte, Umschalten in der Ansicht. Erst Pilot: 1024er-Ausschnitt um die Marienkirche aus Süden neben der heutigen Ansicht (startet nach dem dritten Ring, die GPU ist bis dahin belegt)
 - [ ] **Thema „Geschichte“** fertigstellen: Zeitleiste (Daten in `config/timeline.luebeck.json`), „Was war hier?“ aus der OSM-Versionsgeschichte, historische Fotos von Commons
 - [ ] Auf echtem Handy und Tablet testen (bisher nur Desktop-Browser-Engines), auch WebGL
