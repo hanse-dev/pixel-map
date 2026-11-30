@@ -11,7 +11,7 @@ Offene Punkte für Pixel Map, die Lübeck-Karte und die Spiele. Stand: 22.11.202
 4. [x] **Thema „Geschichte“**: Zeitleiste mit Schieberegler (24 Ereignisse, 26 Baujahre, „Damals schon gebaut“), Karte in Sepia, „Früher“-Galerie mit gemeinfreien Bildern aus Commons für 23 Gebäude. Offen: frühere Läden aus der OSM-Versionsgeschichte, mehr Baujahre auf Wikidata
 5. [x] **Krimi**: Figuren stehen an ihren Orten (mit Hinweis, wenn es Neues gibt), alle Dialoge vorgelesen (männliche/weibliche Stimme je Person), 🔊 an/aus. Weg zum nächsten Ort als gestrichelte Linie wie bei den Rundgängen (pixel-map-game, 29.11., im Browser getestet)
 
-**GPU, nacheinander:** dritter Ring → Gleise neu → Uferkacheln → Vorlese-Pilot (Chatterbox) → **Nachtfassung** (beleuchtete Fenster, als Ansicht umschaltbar) → **Drehen**: Pilot-Ausschnitt Marienkirche aus Süden, umschaltbar unter Ansicht → Blickrichtung
+**GPU, nacheinander:** ~~dritter Ring~~ → ~~Nachtfassung~~ → Uferkacheln → Vorlese-Pilot (Chatterbox) → **Drehen**: Pilot-Ausschnitt Marienkirche aus Süden, umschaltbar unter Ansicht → Blickrichtung
 
 **Später:**
 - [x] Teilen-Link für Gebäude (`#gebaeude=way-123`, Teilen-Knopf im Popup)
@@ -22,7 +22,7 @@ Offene Punkte für Pixel Map, die Lübeck-Karte und die Spiele. Stand: 22.11.202
 
 ## Gerade in Arbeit
 
-- [ ] **Dritter Kachelring** malen (80 von 108 Kacheln), prüfen, als neue Kartenversion nach R2 laden und veröffentlichen
+- [x] **Dritter Kachelring** gemalt und veröffentlicht (23.11.), Backup `luebeck-v3`
 - [x] **Seitenleiste** ist Standard (`config/luebeck.json` → `"layout": "seitenleiste"` oder `"klassisch"`; `?seite=0/1` zum Vergleich); Aufklappen schließt die anderen Gruppen; Gedenken: Liste aller Stolpersteine nach Straßen mit Suche
   - [x] Thema, Rundgänge, Orte, Ansicht, Hilfe und Quellen links in einer Leiste; auf dem Handy als Schublade
   - [x] Gebäude-Infos als größeres Popup neben dem angeklickten Gebäude (folgt beim Verschieben, Pfeil zum Gebäude); auf dem Handy als Blatt von unten
@@ -36,7 +36,7 @@ Offene Punkte für Pixel Map, die Lübeck-Karte und die Spiele. Stand: 22.11.202
 - Nachtfassung (outputs/night-pilot): sehr gut – ganze Karte ≈ 400 Fenster, mehrere Nächte
 - Drehen, Blick von Süden (outputs/south-pilot): stimmig – pro Richtung eine ganze Karte
 - Leere Straßen: ganze Karte fertig und online (26.11.)
-- Nachtfassung ganze Karte: läuft seit 26.11. 07:13 (391 Fenster), Basis ist die Karte mit leeren Straßen; 29.11. abends 303/391, tagsüber durch Speichermangel ~50 Min. pro Fenster statt 5–12
+- Nachtfassung ganze Karte: fertig 30.11. (391 Fenster + 41 Randfenster unten/rechts, die das Rezept ausgelassen hatte; 6 helle Flecken auf Wasser/Flächen neu mit angeglichenem Ton). Online als Farbstufe „Nacht“ (Taste F, eigene Kacheln `night_files`); Wasser rechnerisch geglättet (`outputs/recipes/night_water.py`: einheitlicher Nachtton, keine Monde, keine erfundene Stadt auf der Wakenitz). Offen: drei hellere Landflecken (unten rechts, Streifen bei x≈7350, oben Mitte)
 - Hörprobe Chatterbox: ~Desktop/stimmen-vergleich (je ~5 Min. Rechenzeit pro 40 s Audio)
 
 ## Digitaler Zwilling
@@ -73,14 +73,14 @@ Offene Punkte für Pixel Map, die Lübeck-Karte und die Spiele. Stand: 22.11.202
 
 - [ ] **Uferkacheln neu malen**: der Renderer glättet jetzt Infrarot-Ufer und setzt keine Bäume mehr ins Wasser (isometric-cities `6cfff3f`, `c1840c1`); die schon gemalten Kacheln mit Wasser-Sprenkeln (Wakenitz, Wallanlagen) und dunklen „Bäumen“ an Brücken neu malen
 - [x] Bahnhof in 4-facher Vergrößerung neu gemalt (Gleisfeld, Bahnsteige, Brücke am Bahnhof)
-- [ ] **Brücken über die Gleise** (Schienen in Straßenrichtung): erster Lauf verworfen, die Maske traf bewaldete Bahndämme; neue Maske aus OSM bridge=yes-Straßen statt Höhe
-- [ ] **Bahnhofsgebäude:** die knallblaue Fassade stammt aus einer OSM-Farbangabe; prüfen und gedämpft korrigieren
+- [x] **Brücken über die Gleise**: neu gemalt aus OSM bridge=yes-Straßen (24.11.)
+- [x] **Bahnhofsgebäude:** Dächer Schiefer statt OSM-Blau (24.11.)
 - [ ] Marienkirche: Hauptdach blass graugrün statt Kupfer
 - [ ] „Geistergleise“: verblasste Gleise am Übergang östlich vom Bahnhof
 - [ ] **Theater Lübeck**: die Front im Pixelbild entspricht nicht dem Wikipedia-Foto; als Wahrzeichen mit Fotoreferenz nachmalen (wie Rathaus)
 - [ ] **Dom**: linker Turmschaft im Bild neben der Geometrie gemalt (Hervorhebung erfasst ihn nicht) – als Wahrzeichen neu malen
 - [ ] Weitere Wahrzeichen aus mehreren OSM-Gebäuden prüfen und in `config/luebeck.json` → `groups` zusammenfassen (Rathaus erledigt)
-- [ ] Backup `luebeck-v3` (dritter Ring) im Repo `pixel-map-luebeck`
+- [x] Backups `luebeck-v3` (dritter Ring) und `luebeck-v4` (leere Straßen) im Repo `pixel-map-luebeck`
 
 ## Spiele (`pixel-map-game`)
 

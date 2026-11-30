@@ -412,6 +412,7 @@ const PALETTES=DATA.palettes||[{name:'Gedeckt',dir:'map_files',f:''}];
 let palette=0;try{const v=Number(localStorage.getItem('pixel-map-palette'));if(v>=0&&v<PALETTES.length)palette=v}catch{}
 // The default level is baked into its own tiles; others reuse the painted tiles with a CSS filter.
 function setPalette(i,announce=true){palette=(i+PALETTES.length)%PALETTES.length;const p=PALETTES[palette];
+  const poster=p.poster||ART;if($('picture').getAttribute('src')!==poster){$('picture').src=poster;$('mini-picture').src=poster;if(gl2d.poster&&gl2d.gl){gl2d.gl.deleteTexture(gl2d.poster);gl2d.poster=null}}   // the night has its own preview under loading tiles
   if(p.dir&&p.dir!==artDir){artDir=p.dir;for(const image of tileMaps[0].values()){image.remove();gl2d.forget(image)}tileMaps[0].clear();for(const [k,t] of depth.tex)if(k.startsWith('art')){if(depth.gl)depth.gl.deleteTexture(t);depth.tex.delete(k)}refreshTiles()}
   for(const id of ['art-world','art-canvas','source-world','depth-canvas'])$(id).style.filter=p.f||'';
   $('palette').setAttribute('aria-label','Farbstufe: '+p.name);$('palette-name').textContent=p.name+' · F';try{localStorage.setItem('pixel-map-palette',String(palette))}catch{}
