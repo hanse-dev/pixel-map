@@ -36,7 +36,7 @@ Offene Punkte für Pixel Map, die Lübeck-Karte und die Spiele. Stand: 22.11.202
 - Nachtfassung (outputs/night-pilot): sehr gut – ganze Karte ≈ 400 Fenster, mehrere Nächte
 - Drehen, Blick von Süden (outputs/south-pilot): stimmig – pro Richtung eine ganze Karte
 - Leere Straßen: ganze Karte fertig und online (26.11.)
-- Nachtfassung ganze Karte: fertig 30.11. (391 Fenster + 41 Randfenster unten/rechts, die das Rezept ausgelassen hatte; 6 helle Flecken auf Wasser/Flächen neu mit angeglichenem Ton). Online als Farbstufe „Nacht“ (Taste F, eigene Kacheln `night_files`); Wasser rechnerisch geglättet (`outputs/recipes/night_water.py`: einheitlicher Nachtton, keine Monde, keine erfundene Stadt auf der Wakenitz). Offen: drei hellere Landflecken (unten rechts, Streifen bei x≈7350, oben Mitte)
+- Nachtfassung ganze Karte: fertig 30.11. (391 Fenster + 41 Randfenster unten/rechts, die das Rezept ausgelassen hatte; 6 helle Flecken auf Wasser/Flächen neu mit angeglichenem Ton). Online als Farbstufe „Nacht“ (Taste F, eigene Kacheln `night_files`); Wasser rechnerisch geglättet (`outputs/recipes/night_water.py`: einheitlicher Nachtton, keine Monde, keine erfundene Stadt auf der Wakenitz). Landflecken: oben Mitte auf der GPU neu (besser), Streifen bei x≈7350 rechnerisch angeglichen; unten rechts (x≈9000–9332, y≈6400) bleibt – Neumalen machte es schlechter
 - Hörprobe Chatterbox: ~Desktop/stimmen-vergleich (je ~5 Min. Rechenzeit pro 40 s Audio)
 
 ## Digitaler Zwilling
@@ -76,7 +76,8 @@ Offene Punkte für Pixel Map, die Lübeck-Karte und die Spiele. Stand: 22.11.202
 - [x] Bahnhof in 4-facher Vergrößerung neu gemalt (Gleisfeld, Bahnsteige, Brücke am Bahnhof)
 - [x] **Brücken über die Gleise**: neu gemalt aus OSM bridge=yes-Straßen (24.11.)
 - [x] **Bahnhofsgebäude:** Dächer Schiefer statt OSM-Blau (24.11.)
-- [ ] Marienkirche: Hauptdach blass graugrün statt Kupfer
+- [x] Marienkirche neu gemalt mit Luftbild als Referenz: grüne Kupferhelme statt Backsteinspitzen, grüne Dächer, Kapellenkranz; Nacht nachgezogen (30.11., Karte abde6bc878c4)
+- [ ] Marienkirche: goldener Umriss folgt der Geometrie, an der linken Turmspitze leicht neben dem neuen Bild (Hit-Map-Korrektur wie beim Dom)
 - [x] „Geistergleise“ am Übergang östlich vom Bahnhof: mit den Gleisbrücken am 24.11. behoben (30.11. geprüft)
 - [x] **Theater Lübeck** mit Fotoreferenz neu gemalt (Steinfassade mit Giebel, rotes Dach; 3 Versuche, `zoom2-ref-2`), Nacht im Theaterbereich nachgezogen; neues Werkzeug `outputs/recipes/landmark_inputs_bundle.py` (Maske aus der Hit-Map, für jeden Ring). Karte de8c4fd894a7 (30.11.)
 - [x] **Dom**: der neben der Geometrie gemalte linke Turmschaft gehört jetzt in der Hit-Map zum Dom (`config/luebeck.hitmap-fixes.json`, `scripts/fix_hitmap.py`; 30.11.) – Klick und Hervorhebung erfassen ihn, Neumalen nicht nötig

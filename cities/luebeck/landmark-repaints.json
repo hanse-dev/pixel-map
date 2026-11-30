@@ -55,6 +55,13 @@
    "note": "photo reference: Wikimedia Commons file of info/img/luebeck/Q2415873.jpg (CC BY-SA 3.0); mask from the bundle hit map (landmark_inputs_bundle.py); night: one window repainted, kept inside the mask",
    "raw_sha256": "1beac21dfa3faf5f21b2d4f2e42d514e5118db27c59410faf9c6ed18772a4d8e",
    "mask_sha256": "d72d9d0ff6806bb3df4e003cbf60cdd198e796362f296fc2b2ed61b9b660080b"
+  },
+  {
+   "name": "Marienkirche",
+   "try": "zoom2-ref-2",
+   "note": "photo reference: aerial image from the west (Carsten Steger, CC BY-SA 4.0, info/img/luebeck/Q695065.jpg); green copper spires and roofs instead of brick spires; night: one window, kept where the day map changed",
+   "raw_sha256": "848dcc04050873e745680acb04d092fc7fe7d4c86cf8e5ece913887e9139b0d6",
+   "mask_sha256": "4e1b788b5e4a5790ffdff78edd3aa8bffeb47160e9780a93b3fefad1d55ca7ae"
   }
  ],
  "rails": "all rails repainted from OSM tracks: outputs/rail-paint3 (track templates at 2x, bridges excluded)",
