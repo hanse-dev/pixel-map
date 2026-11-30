@@ -29,7 +29,7 @@ html,body{margin:0;height:100%;background:#cfd8de;font:15px/1.4 system-ui,sans-s
     <select id="tours" aria-label="Rundgang in 3D"><option value="">Rundgang wählen …</option></select></div>
   <div id="tour" hidden aria-live="polite"><b id="tname"></b><span class="small" id="tstep"></span><div id="tblurb"></div>
     <div class="row"><button id="tprev" aria-label="Vorige Station">‹</button><button id="tnext" aria-label="Nächste Station">›</button><button id="tend">Beenden</button></div></div>
-  <div class="row"><label class="small"><input type="checkbox" id="pixel" checked> Pixel-Stil</label>
+  <div class="row"><label class="small"><input type="checkbox" id="pixel"> Pixel-Stil</label>
     <label class="small">Pixelgröße <input id="pixel-size" type="range" min="2" max="6" step="1" value="3" aria-label="Pixelgröße"></label></div>
   <label class="small">Sonnenstand <input id="sun" type="range" min="0" max="360" value="200"></label>
   <div class="small"><a href="../luebeck/">← zur Pixelkarte</a> · Gebäudemodelle (LoD2): ©GeoBasis-DE/LVermGeo SH/CC BY 4.0 (Quelle verändert) · Dachfarben: Luftbild DOP20 ©GeoBasis-DE/LVermGeo SH/CC BY 4.0 · Wasser: © OpenStreetMap-Mitwirkende</div>
@@ -216,10 +216,10 @@ const palette = new ShaderPass({ uniforms: { tDiffuse: { value: null } }, vertex
       c=floor(c*14.+.5)/14.;gl_FragColor=vec4(clamp(c,0.,1.),1.);}` });   // a limited palette: 14 steps per channel
 pixelPass.normalMaterial.side = THREE.DoubleSide;        // the LoD2 faces are not all wound outwards
 composer.addPass(pixelPass); composer.addPass(new OutputPass()); composer.addPass(palette);
-let pixelOn = true;
-try { const v = JSON.parse(localStorage.getItem('pixel-map-3d-pixel') || 'null'); if (v) { pixelOn = v.on; pixelPass.setPixelSize(v.size) } } catch {}
+let pixelOn = false;                                     // off by default until it looks right
+try { const v = JSON.parse(localStorage.getItem('pixel-map-3d-pixel-v2') || 'null'); if (v) { pixelOn = v.on; pixelPass.setPixelSize(v.size) } } catch {}
 $('pixel').checked = pixelOn; $('pixel-size').value = pixelPass.pixelSize; $('pixel-size').disabled = !pixelOn;
-const keepPixel = () => { try { localStorage.setItem('pixel-map-3d-pixel', JSON.stringify({ on: pixelOn, size: pixelPass.pixelSize })) } catch {} };
+const keepPixel = () => { try { localStorage.setItem('pixel-map-3d-pixel-v2', JSON.stringify({ on: pixelOn, size: pixelPass.pixelSize })) } catch {} };
 $('pixel').onchange = e => { pixelOn = e.target.checked; $('pixel-size').disabled = !pixelOn; keepPixel() };
 $('pixel-size').oninput = e => { pixelPass.setPixelSize(+e.target.value); keepPixel() };
 function resize() { const w = innerWidth, h = innerHeight; renderer.setSize(w, h, false); composer.setSize(w, h); camera.aspect = w / h; camera.updateProjectionMatrix() }
