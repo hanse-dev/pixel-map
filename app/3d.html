@@ -130,7 +130,6 @@ function cityMaterial() {
         vec3 brick=mix(vec3(.36,.13,.08),vec3(.55,.27,.17),tone);
         vec2 cell=vec2(fract(along/2.4),fract(vWorld.y/3.1));
         float win=step(.3,cell.x)*step(cell.x,.7)*step(.3,cell.y)*step(cell.y,.8);
-        win*=step(vWorld.y,30.);                                  /* houses reach about 30 m above sea level here; towers and church walls above stay brick */
         diffuseColor.rgb=mix(brick,vec3(.10,.12,.15),win*.85);
       }
       if(lit>.5)diffuseColor.rgb=mix(diffuseColor.rgb,vec3(1.,.78,.25),.55);   // the chosen building`);
