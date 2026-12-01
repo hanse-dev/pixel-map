@@ -85,7 +85,7 @@ const vertsOf = ranges => { const idx = mesh.geometry.index, vs = new Set(); for
 function mark(ranges) {                     // tint the chosen building (all its parts) gold, restore the previous one
   const col = mesh.geometry.attributes.color;
   if (lit) { for (const [v, c] of lit) col.setXYZW(v, ...c); lit = null }
-  if (ranges) { lit = new Map(); for (const v of vertsOf(ranges)) { lit.set(v, [col.getX(v), col.getY(v), col.getZ(v), col.getW(v)]); col.setXYZW(v, Math.min(1, col.getX(v) * .6 + .45), Math.min(1, col.getY(v) * .6 + .35), col.getZ(v) * .5, .5) } }
+  if (ranges) { lit = new Map(); for (const v of vertsOf(ranges)) { lit.set(v, [col.getX(v), col.getY(v), col.getZ(v), col.getW(v)]); col.setXYZ(v, Math.min(1, col.getX(v) * .6 + .45), Math.min(1, col.getY(v) * .6 + .35), col.getZ(v) * .5) } }
   col.needsUpdate = true;
 }
 function show(id, ranges) {
@@ -102,42 +102,8 @@ function show(id, ranges) {
   links.append(i && i.attribution ? `Text: ${i.attribution}` : '');
   $('info').hidden = false;
 }
-// the look: aerial photo on ground and roofs, brick façades with rows of windows on the walls
-const DOP = BASE + '-dop';
-const dopInfo = fetch(DOP + '.json').then(r => r.json()).catch(() => null);
-function cityMaterial() {
-  const m = new THREE.MeshStandardMaterial({ vertexColors: true, roughness: .9, side: THREE.DoubleSide });
-  const u = { dop: { value: null }, dopBox: { value: new THREE.Vector4(0, 0, 1, 1) }, origin: { value: new THREE.Vector2() }, hasDop: { value: 0 } };
-  Promise.all([dopInfo, loaded]).then(([info]) => { if (!info || !meta) return;
-    new THREE.TextureLoader().load(DOP + '.jpg', t => { t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = renderer.capabilities.getMaxAnisotropy();
-      u.dop.value = t; u.dopBox.value.set(...info.bounds_utm); u.origin.value.set(...meta.origin_utm); u.hasDop.value = 1 }) });
-  m.onBeforeCompile = sh => {
-    Object.assign(sh.uniforms, u);
-    sh.vertexShader = sh.vertexShader.replace('#include <common>', '#include <common>\nvarying vec3 vWorld;')
-      .replace('#include <worldpos_vertex>', '#include <worldpos_vertex>\nvWorld=(modelMatrix*vec4(transformed,1.)).xyz;');
-    sh.fragmentShader = sh.fragmentShader.replace('#include <common>', `#include <common>
-      varying vec3 vWorld;uniform sampler2D dop;uniform vec4 dopBox;uniform vec2 origin;uniform float hasDop;
-      float hash(vec2 p){return fract(sin(dot(p,vec2(127.1,311.7)))*43758.5453);}`)
-      .replace('#include <color_fragment>', `#include <color_fragment>
-      vec3 n=normalize(cross(dFdx(vWorld),dFdy(vWorld)));  /* face direction from the surface itself: the model has no normals */float lit=step(vColor.a,.9);
-      if(abs(n.y)>.35&&hasDop>.5){                                   // ground and roofs: the aerial photo at this spot
-        vec2 utm=vec2(vWorld.x+origin.x,origin.y-vWorld.z);
-        vec2 uv=vec2((utm.x-dopBox.x)/(dopBox.z-dopBox.x),(utm.y-dopBox.y)/(dopBox.w-dopBox.y));
-        if(all(greaterThan(uv,vec2(0.)))&&all(lessThan(uv,vec2(1.))))diffuseColor.rgb=texture2D(dop,uv).rgb;
-      }else if(abs(n.y)<=.35&&vColor.r>.45&&vColor.g>.35&&vColor.b>.25&&vColor.r-vColor.b<.35){           // walls (the model's plain wall colour): brick with windows
-        vec2 side=normalize(vec2(-n.z,n.x));float along=dot(vWorld.xz,side);
-        float house=floor(along/7.);float tone=hash(vec2(house,floor(vWorld.y/40.)));
-        vec3 brick=mix(vec3(.36,.13,.08),vec3(.55,.27,.17),tone);
-        vec2 cell=vec2(fract(along/2.4),fract(vWorld.y/3.1));
-        float win=step(.3,cell.x)*step(cell.x,.7)*step(.3,cell.y)*step(cell.y,.8);
-        diffuseColor.rgb=mix(brick,vec3(.10,.12,.15),win*.85);
-      }
-      if(lit>.5)diffuseColor.rgb=mix(diffuseColor.rgb,vec3(1.,.78,.25),.55);   // the chosen building`);
-  };
-  return m;
-}
 new GLTFLoader().load(MODEL, g => {
-  const m = g.scene; m.traverse(o => { if (o.isMesh) { mesh = o; o.castShadow = o.receiveShadow = true; o.material = cityMaterial() } });
+  const m = g.scene; m.traverse(o => { if (o.isMesh) { mesh = o; o.castShadow = o.receiveShadow = true; o.material = new THREE.MeshStandardMaterial({ vertexColors: true, roughness: .9, side: THREE.DoubleSide }) } });
   scene.add(m);
   const box = new THREE.Box3().setFromObject(m), c = box.getCenter(new THREE.Vector3());
   ground.position.y = box.min.y - .2; controls.target.set(c.x, box.min.y + 10, c.z);
