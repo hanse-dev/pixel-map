@@ -328,7 +328,7 @@ def outline_tiles(bundle, out, wanted, groups=()):
     return {'tile_size': 256, 'overlap': 1, 'format': 'png', 'max_level': maximum, 'levels': levels}
 
 
-def city_page(name, config, cities, outline=None, tiles=None, fill=None, base='', hitmap=None, keep=None):
+def city_page(name, config, cities, outline=None, tiles=None, fill=None, base='', hitmap=None):
     bundle = ROOT / 'cities' / name
     manifest = json.loads((bundle / 'manifest.json').read_text())
     camera = json.loads((bundle / 'camera.json').read_text())
@@ -465,7 +465,6 @@ def city_page(name, config, cities, outline=None, tiles=None, fill=None, base=''
             'places_extra': extra_places(config, bundle, info, groups_of(name, ROOT / 'cities' / name, {name: config})), 'categories': [c['name'] for c in config.get('categories', [])], 'buildings_url': 'buildings.json', 'outline_tiles': outline, 'fill_tiles': fill,
             'info_url': f'../info/{name}.{lang}.json' if info_file.exists() else None,
             'bundle': {'format': manifest['format'], 'files_sha256': manifest['files']}}
-    if keep is not None: keep.update(data)
     values = {'ART': script_json(base + 'preview-map.webp'), 'SOURCE': script_json(base + 'preview-source.webp'),
               'DATA': script_json(data), 'TITLE': html.escape(config['title'] + ' · Pixel Map')}
     import hashlib
@@ -475,40 +474,6 @@ def city_page(name, config, cities, outline=None, tiles=None, fill=None, base=''
         version = hashlib.sha256((ROOT / f'app/{js}.js').read_bytes()).hexdigest()[:10]
         page = page.replace(f'src="../app/{js}.js"', f'src="../app/{js}.js?v={version}"')
     return page
-
-
-def ground_points(bundle):
-    """Map pixel -> [easting, northing, height] on the ground, from the bundle's camera (pixel = M·[E, N, h, 1])
-    and terrain grid; for drawing the walks in the 3D twin."""
-    cam, g = json.loads((bundle / 'camera.json').read_text()), json.loads((bundle / 'ground.json').read_text())
-    (a, b, c, d), (e, f, k, l) = cam['pixel_matrix']
-    def height(east, north):
-        col, row = int((east - g['west']) / g['step_m']), int((g['north'] - north) / g['step_m'])
-        return g['heights_dm'][min(max(row, 0), g['rows'] - 1) * g['columns'] + min(max(col, 0), g['columns'] - 1)] / 10
-    def point(u, v):
-        h = 0.0
-        for _ in range(4):                               # the height moves the pixel; settle it on the terrain
-            det = a * f - b * e
-            east = ((u - d - c * h) * f - b * (v - l - k * h)) / det
-            north = (a * (v - l - k * h) - e * (u - d - c * h)) / det
-            h = height(east, north)
-        return [round(east, 1), round(north, 1), round(h, 1)]
-    return point
-
-
-def places_3d(data, lod2_ids, bundle):
-    """Landmarks and walks by building id, for the 3D twin (app/3d.html); groups keep all their parts.
-    lod2_ids: corrected matches for the published model (config/<city>.lod2-ids.json, scripts/lod2_rematch.py).
-    Each station carries the way from the one before as ground points in UTM."""
-    point = ground_points(bundle)
-    parts = {lead: members for lead, members in data['groups']}
-    ids = lambda b: parts.get(b, [b]) if b else []
-    return {'landmarks': [{'id': l['id'], 'name': l['short_name'], 'wikidata': l['wikidata'], 'buildings': ids(l['building'])} for l in data['landmarks']],
-            'tours': [{'id': t['id'], 'title': t['title'], 'intro': t.get('intro'), 'minutes': t['minutes'],
-                       'stations': [{'name': st['name'], 'blurb': st.get('blurb'), 'buildings': ids(st.get('building')),
-                                     'way': [point(u, v) for _, run in (st.get('leg') or {}).get('path', []) for u, v in run]} for st in t['stations']]}
-                      for t in data['tours']],
-            'lod2_ids': lod2_ids.get('ids', {})}
 
 
 def make_tiles(name, root, out, configs):
@@ -587,9 +552,7 @@ def main(argv=None):
         else:                                       # tiles are made into the site
             meta = make_tiles(name, root, out, configs); base = ''
         (out / 'tiles.json').write_text(json.dumps({'base': base}) + '\n')         # for other apps on the same map
-        data = {}
-        (out / 'index.html').write_text(city_page(name, configs[name], cities, meta['outline'], meta['tiles'], meta['fill'], base, meta['hitmap'], data))
-        (out / 'places3d.json').write_text(json.dumps(places_3d(data, json.loads(f.read_text()) if (f := ROOT / 'config' / f'{name}.lod2-ids.json').exists() else {}, root), ensure_ascii=False, separators=(',', ':')) + '\n')
+        (out / 'index.html').write_text(city_page(name, configs[name], cities, meta['outline'], meta['tiles'], meta['fill'], base, meta['hitmap']))
         (out / 'viewer.html').write_text('<!doctype html><meta charset="utf-8"><meta http-equiv="refresh" content="0;url=./">'
                                          '<script>location.replace("./"+location.hash)</script><a href="./">Karte öffnen</a>')
         print(f'built {name}' + (f' (tiles from {base})' if base else ''))
