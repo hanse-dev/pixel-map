@@ -60,8 +60,7 @@ const sun = new THREE.DirectionalLight(0xfff1dd, 2.8); sun.castShadow = true; su
 Object.assign(sun.shadow.camera, { left: -1400, right: 1400, top: 1400, bottom: -1400, near: 10, far: 4000 }); scene.add(sun, sun.target);
 const ground = new THREE.Mesh(new THREE.PlaneGeometry(4000, 4000), new THREE.MeshStandardMaterial({ color: 0xd8d2c4, roughness: 1 }));
 ground.rotation.x = -Math.PI / 2; ground.receiveShadow = true; scene.add(ground); ground.visible = false;   // the model brings its own terrain
-const sunDir = { value: new THREE.Vector3(0, 1, 1) };
-function placeSun(deg) { const a = deg * Math.PI / 180; sun.position.set(controls.target.x + Math.sin(a) * 900, 700, controls.target.z + Math.cos(a) * 900); sun.target.position.copy(controls.target); sunDir.value.copy(sun.position).sub(controls.target).normalize() }
+function placeSun(deg) { const a = deg * Math.PI / 180; sun.position.set(controls.target.x + Math.sin(a) * 900, 700, controls.target.z + Math.cos(a) * 900); sun.target.position.copy(controls.target) }
 // clicks: triangle -> building (ranges from the model JSON) -> the pixel map's data
 let meta = null, byId = new Map(), info = {}, mesh = null, lit = null, places = { landmarks: [], tours: [] }, rangesOf = new Map();
 const loaded = Promise.all([fetch(BASE + '.json').then(r => r.json()), fetch('../luebeck/buildings.json').then(r => r.json()), fetch('../info/luebeck.de.json').then(r => r.json()).catch(() => ({ items: {} })),
@@ -108,30 +107,31 @@ const DOP = BASE + '-dop';
 const dopInfo = fetch(DOP + '.json').then(r => r.json()).catch(() => null);
 function cityMaterial() {
   const m = new THREE.MeshStandardMaterial({ vertexColors: true, roughness: .9, side: THREE.DoubleSide });
-  const u = { sunDir, dop: { value: null }, dopBox: { value: new THREE.Vector4(0, 0, 1, 1) }, origin: { value: new THREE.Vector2() }, hasDop: { value: 0 } };
+  const u = { dop: { value: null }, dopBox: { value: new THREE.Vector4(0, 0, 1, 1) }, origin: { value: new THREE.Vector2() }, hasDop: { value: 0 } };
   Promise.all([dopInfo, loaded]).then(([info]) => { if (!info || !meta) return;
     new THREE.TextureLoader().load(DOP + '.jpg', t => { t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = renderer.capabilities.getMaxAnisotropy();
       u.dop.value = t; u.dopBox.value.set(...info.bounds_utm); u.origin.value.set(...meta.origin_utm); u.hasDop.value = 1 }) });
   m.onBeforeCompile = sh => {
     Object.assign(sh.uniforms, u);
-    sh.vertexShader = sh.vertexShader.replace('#include <common>', '#include <common>\nvarying vec3 vWorld;attribute float tone;varying float vTone;')
-      .replace('#include <worldpos_vertex>', '#include <worldpos_vertex>\nvWorld=(modelMatrix*vec4(transformed,1.)).xyz;vTone=tone;');
+    sh.vertexShader = sh.vertexShader.replace('#include <common>', '#include <common>\nvarying vec3 vWorld;')
+      .replace('#include <worldpos_vertex>', '#include <worldpos_vertex>\nvWorld=(modelMatrix*vec4(transformed,1.)).xyz;');
     sh.fragmentShader = sh.fragmentShader.replace('#include <common>', `#include <common>
-      varying vec3 vWorld;varying float vTone;uniform vec3 sunDir;uniform sampler2D dop;uniform vec4 dopBox;uniform vec2 origin;uniform float hasDop;
+      varying vec3 vWorld;uniform sampler2D dop;uniform vec4 dopBox;uniform vec2 origin;uniform float hasDop;
       float hash(vec2 p){return fract(sin(dot(p,vec2(127.1,311.7)))*43758.5453);}`)
       .replace('#include <color_fragment>', `#include <color_fragment>
       vec3 n=normalize(cross(dFdx(vWorld),dFdy(vWorld)));  /* face direction from the surface itself: the model has no normals */float lit=step(vColor.a,.9);
       if(abs(n.y)>.35&&hasDop>.5){                                   // ground and roofs: the aerial photo at this spot
         vec2 utm=vec2(vWorld.x+origin.x,origin.y-vWorld.z);
         vec2 uv=vec2((utm.x-dopBox.x)/(dopBox.z-dopBox.x),(utm.y-dopBox.y)/(dopBox.w-dopBox.y));
-        vec2 px=1./vec2(3180.,5340.)*1.5;
-        if(all(greaterThan(uv,vec2(0.)))&&all(lessThan(uv,vec2(1.))))diffuseColor.rgb=(texture2D(dop,uv).rgb*2.+texture2D(dop,uv+px).rgb+texture2D(dop,uv-px).rgb+texture2D(dop,uv+vec2(px.x,-px.y)).rgb+texture2D(dop,uv+vec2(-px.x,px.y)).rgb)/6.;
+        if(all(greaterThan(uv,vec2(0.)))&&all(lessThan(uv,vec2(1.))))diffuseColor.rgb=texture2D(dop,uv).rgb;
       }else if(abs(n.y)<=.35&&vColor.r>.45&&vColor.g>.35&&vColor.b>.25&&vColor.r-vColor.b<.35){           // walls (the model's plain wall colour): brick with windows
-        float t=vTone<0.?.5:vTone;                                 /* one tone per building: mostly brick, some plaster */
-        vec3 wall=t<.28?mix(vec3(.55,.24,.15),vec3(.47,.19,.12),t/.28):t<.62?mix(vec3(.62,.32,.20),vec3(.50,.27,.18),(t-.28)/.34)
-          :t<.80?mix(vec3(.80,.74,.63),vec3(.86,.82,.74),(t-.62)/.18):mix(vec3(.74,.60,.47),vec3(.66,.52,.40),(t-.8)/.2);
-        float sunlit=max(dot(normalize(vec3(n.x,0.,n.z)),normalize(vec3(sunDir.x,0.,sunDir.z))),0.);   /* walls facing the sun are lighter */
-        diffuseColor.rgb=wall*(.92+.08*fract(vWorld.y/3.1))*(.62+.5*sunlit);
+        vec2 side=normalize(vec2(-n.z,n.x));float along=dot(vWorld.xz,side);
+        float house=floor(along/7.);float tone=hash(vec2(house,floor(vWorld.y/40.)));
+        vec3 brick=mix(vec3(.36,.13,.08),vec3(.55,.27,.17),tone);
+        vec2 cell=vec2(fract(along/2.4),fract(vWorld.y/3.1));
+        float win=step(.3,cell.x)*step(cell.x,.7)*step(.3,cell.y)*step(cell.y,.8);
+        win*=step(vWorld.y,30.);                                  /* houses reach about 30 m above sea level here; towers and church walls above stay brick */
+        diffuseColor.rgb=mix(brick,vec3(.10,.12,.15),win*.85);
       }
       if(lit>.5)diffuseColor.rgb=mix(diffuseColor.rgb,vec3(1.,.78,.25),.55);   // the chosen building`);
   };
@@ -145,11 +145,6 @@ new GLTFLoader().load(MODEL, g => {
   camera.position.set(c.x - 700, box.min.y + 650, c.z + 900); placeSun(200);
   document.getElementById('status').textContent = 'Innenstadt (Altstadtinsel), 4.300 Gebäude';
   m.updateMatrixWorld(true); modelLoaded();
-  loaded.then(() => {                            // one tone per building, so neighbours differ like real houses
-    const g = mesh.geometry, idx = g.index, tone = new Float32Array(g.attributes.position.count).fill(-1);
-    meta.buildings.forEach((r, k) => { const t = ((k * 2654435761) % 1000) / 1000; for (let i = r[0] * 3; i < r[1] * 3; i++) tone[idx.getX(i)] = t });
-    g.setAttribute('tone', new THREE.BufferAttribute(tone, 1));
-  });
 }, undefined, e => { document.getElementById('status').textContent = 'Modell nicht ladbar: ' + e.message });
 // landmarks and walks (places3d.json from scripts/build.py): a name above each, a click flies there
 const boxOf = ids => {                      // world-space box of a building's parts, null outside the model
