@@ -1,0 +1,47 @@
+{
+  "type": "orthographic surface",
+  "crs": "EPSG:25832",
+  "bearing_deg": 133.63870852897122,
+  "elevation_deg": 35.264389682754654,
+  "px_per_m": 2.449489742783178,
+  "width": 9332,
+  "height": 7099,
+  "pixel_matrix": [
+    [
+      -1.6904140118485804,
+      -1.772709922278878,
+      0,
+      11620791.836390479
+    ],
+    [
+      -1.023474550822831,
+      0.9759609847826931,
+      -1.9999999999999998,
+      -5197589.83953782
+    ]
+  ],
+  "pixel_matrix_coordinates": [
+    "projected_easting_m",
+    "projected_northing_m",
+    "elevation_m"
+  ],
+  "centre_projected_m": [
+    610815.769,
+    5970118.52
+  ],
+  "u_range_m": [
+    -2029.7958971132712,
+    1779.7958971132712
+  ],
+  "y_range_screen_m": [
+    -1562.9523288580303,
+    1335.3998960719134
+  ],
+  "z0_m": 15.04,
+  "depth": {
+    "file": "depth.png",
+    "sha256": "2ea06781e2402162ab0b86603e50a368629a47f89744ad0bb51d3c598f2f08cd",
+    "metres_per_level": 0.5,
+    "meaning": "height of the visible surface above the measured ground (DGM), per pixel"
+  }
+}

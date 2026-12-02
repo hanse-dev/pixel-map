@@ -334,7 +334,8 @@ def city_page(name, config, cities, outline=None, tiles=None, fill=None, base=''
     camera = json.loads((bundle / 'camera.json').read_text())
     buildings = {b['wikidata']: b for b in json.loads((bundle / 'buildings.json').read_text())['buildings'] if b.get('wikidata')}
     lang = config.get('lang', 'de')
-    info_file = ROOT / 'info' / f'{name}.{lang}.json'
+    src = config.get('view_of') or name              # another viewing direction shares the main map's texts and data
+    info_file = ROOT / 'info' / f'{src}.{lang}.json'
     info = json.loads(info_file.read_text())['items'] if info_file.exists() else {}
     landmarks = []
     for item in config['landmarks']:
@@ -398,7 +399,7 @@ def city_page(name, config, cities, outline=None, tiles=None, fill=None, base=''
                                   'minutes': round(length / 75), 'stations': stations})
             if ids is not None:
                 cache.write_text(json.dumps({'key': key, 'tours': tours}, ensure_ascii=False, separators=(',', ':')) + '\n')
-    audio_file = ROOT / 'config' / f'{name}.audio.json'
+    audio_file = ROOT / 'config' / f'{src}.audio.json'
     if audio_file.exists() and (ROOT / 'config' / f'{name}.tiles.json').exists():
         spoken = json.loads(audio_file.read_text())['stations']; root_url = json.loads((ROOT / 'config' / f'{name}.tiles.json').read_text())['base']
         for t in tours:
@@ -411,7 +412,7 @@ def city_page(name, config, cities, outline=None, tiles=None, fill=None, base=''
         root_url = json.loads((ROOT / 'config' / f'{name}.tiles.json').read_text())['base']
         spoken_buildings = {q: {v: root_url + f for v, f in d.items()} for q, d in json.loads(audio_file.read_text()).get('buildings', {}).items()}
     timeline, historic = None, {}
-    tl_file = ROOT / 'config' / f'timeline.{name}.json'
+    tl_file = ROOT / 'config' / f'timeline.{src}.json'
     if tl_file.exists():
         tl = json.loads(tl_file.read_text()); by_wd = {}
         for b in json.loads((bundle / 'buildings.json').read_text())['buildings']:
@@ -422,11 +423,11 @@ def city_page(name, config, cities, outline=None, tiles=None, fill=None, base=''
                  for x in tl['buildings'] if x['wikidata'] in by_wd]
         timeline = {'events': [{k: e.get(k) for k in ('year', 'until', 'text', 'source')} for e in tl['events']], 'built': built,
                     'credit': 'Ereignisse und Baujahre: Wikipedia (CC BY-SA 4.0), Baujahre einzeln am Artikel geprüft'}
-    h_file = ROOT / 'info' / f'{name}.historic.json'
+    h_file = ROOT / 'info' / f'{src}.historic.json'
     if h_file.exists():
         historic = json.loads(h_file.read_text())['items']
     stones, stones_credit = [], None
-    stone_file = ROOT / 'info' / f'{name}.stolpersteine.json'
+    stone_file = ROOT / 'info' / f'{src}.stolpersteine.json'
     if stone_file.exists() and (bundle / 'ground.json').exists():
         import numpy as np
         from pyproj import Transformer
@@ -456,6 +457,7 @@ def city_page(name, config, cities, outline=None, tiles=None, fill=None, base=''
             'licence': 'Map art: non-commercial use only. Geodata: CC BY 4.0. OSM: ODbL. Wikipedia: CC BY-SA 4.0.',
             'camera': camera, 'limitations': config.get('limitations', []), 'landmarks': landmarks,
             'opening_landmark': config.get('opening'), 'navigation': [{'id': c, 'name': t, 'href': f'../{c}/'} for c, t in cities],
+            'views': views_of(name, config),
             'viewer_tiles': [tiles['map'], tiles['source']], 'art_dir': 'map_files',
             'palettes': PALETTES + ([{'name': 'Nacht', 'dir': tiles['night'].get('dir', 'night_files'), 'f': '',
                                       'poster': base + tiles['night'].get('preview', 'preview-night.webp')}] if 'night' in tiles else []),
@@ -463,17 +465,31 @@ def city_page(name, config, cities, outline=None, tiles=None, fill=None, base=''
             'tours': tours, 'stones': stones, 'stones_source': stones_credit, 'hitmap_tiles': hitmap or manifest['tiles']['hitmap'], 'layout': config.get('layout', 'klassisch'), 'timeline': timeline, 'historic': historic, 'voices': [{k: v[k] for k in ('id', 'name', 'label', 'credit')} for v in config.get('voices', [])], 'spoken': spoken_buildings, 'default_voice': config.get('default_voice'), 'report': config.get('report'),
             'tiles_base': base, 'groups': groups_of(name, ROOT / 'cities' / name, {name: config}),
             'places_extra': extra_places(config, bundle, info, groups_of(name, ROOT / 'cities' / name, {name: config})), 'categories': [c['name'] for c in config.get('categories', [])], 'buildings_url': 'buildings.json', 'outline_tiles': outline, 'fill_tiles': fill,
-            'info_url': f'../info/{name}.{lang}.json' if info_file.exists() else None,
+            'info_url': f'../info/{src}.{lang}.json' if info_file.exists() else None,
             'bundle': {'format': manifest['format'], 'files_sha256': manifest['files']}}
     values = {'ART': script_json(base + 'preview-map.webp'), 'SOURCE': script_json(base + 'preview-source.webp'),
               'DATA': script_json(data), 'TITLE': html.escape(config['title'] + ' · Pixel Map')}
     import hashlib
     page = re.sub(r'__(ART|SOURCE|DATA|TITLE)__', lambda m: values[m[1]], TEMPLATE)
     page = page.replace('</head>', analytics_tag() + '</head>', 1)
-    for js in ('info', 'memorial', 'sidebar', 'tours', 'count', 'history', 'life', 'locate', 'streets', 'report'):                                    # new code is never served from cache
+    for js in ('info', 'memorial', 'sidebar', 'tours', 'count', 'history', 'life', 'locate', 'streets', 'report', 'views'):                                    # new code is never served from cache
         version = hashlib.sha256((ROOT / f'app/{js}.js').read_bytes()).hexdigest()[:10]
         page = page.replace(f'src="../app/{js}.js"', f'src="../app/{js}.js?v={version}"')
     return page
+
+
+def views_of(name, config):
+    """The same city seen from other directions (config "views": [{"id", "label"}]): each one's camera, so the viewer can
+    keep the spot when switching. A view's own config names its main map in "view_of" and shares its "views"."""
+    main = config.get('view_of') or name
+    main_config = json.loads((ROOT / 'config' / f'{main}.json').read_text()) if main != name else config
+    out = []
+    for v in main_config.get('views', []):
+        cam = ROOT / 'cities' / v['id'] / 'camera.json'
+        if cam.exists():
+            c = json.loads(cam.read_text())
+            out.append({'id': v['id'], 'label': v['label'], 'href': f"../{v['id']}/", 'matrix': c['pixel_matrix'], 'z0': c.get('z0_m', 15)})
+    return out if len(out) > 1 else []
 
 
 def make_tiles(name, root, out, configs):
@@ -501,7 +517,7 @@ def make_tiles(name, root, out, configs):
 
 def outline_ids(name, root, configs):
     """Buildings that open an info panel: those whose Wikidata id has an info entry."""
-    lang = configs[name].get('lang', 'de'); info_file = ROOT / 'info' / f'{name}.{lang}.json'
+    lang = configs[name].get('lang', 'de'); info_file = ROOT / 'info' / f"{configs[name].get('view_of') or name}.{lang}.json"
     info = json.loads(info_file.read_text())['items'] if info_file.exists() else {}
     return {b['id'] for b in json.loads((root / 'buildings.json').read_text())['buildings'] if b.get('wikidata') in info}
 
@@ -516,13 +532,16 @@ def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument('--tiles-out', type=Path, help='make the tiles of every city here instead of building pages')
     ap.add_argument('--tiles-base', help='public URL the tiles directory will be served from (with --tiles-out)')
+    ap.add_argument('--only', help='with --tiles-out: make the tiles of this city or view only')
     a = ap.parse_args(argv)
     configs = {p.stem: json.loads(p.read_text()) for p in sorted((ROOT / 'config').glob('*.json')) if '.' not in p.stem}
-    cities = [(n, c['title']) for n, c in configs.items() if (ROOT / 'cities' / n / 'manifest.json').exists()]
+    built = [(n, c['title']) for n, c in configs.items() if (ROOT / 'cities' / n / 'manifest.json').exists()]
+    cities = [(n, t) for n, t in built if not configs[n].get('view_of')]          # other viewing directions are no cities of their own
     if a.tiles_out:
         if not a.tiles_base:
             raise SystemExit('--tiles-out needs --tiles-base')
-        for name, _ in cities:
+        for name, _ in built:
+            if a.only and name != a.only: continue
             root = ROOT / 'cities' / name
             tiles_meta = json.loads((root / 'manifest.json').read_text())['tiles']
             version = tiles_meta['map']['image_sha256'][:12] + '-' + tiles_meta['hitmap']['image_sha256'][:6]
@@ -538,7 +557,7 @@ def main(argv=None):
     shutil.copyfile(ROOT / 'app/sw.js', SITE / 'sw.js')            # a service worker controls only pages below its own folder
     if (ROOT / 'info').exists():
         shutil.copytree(ROOT / 'info', SITE / 'info')
-    for name, title in cities:
+    for name, title in built:
         out = SITE / name
         root = ROOT / 'cities' / name
         out.mkdir()

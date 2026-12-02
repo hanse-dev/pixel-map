@@ -222,6 +222,7 @@ body.reporting #view{cursor:crosshair}#report-banner{position:fixed;left:50%;top
   <button role="menuitemradio" data-theme="memorial"><b>Gedenken</b><small>Stolpersteine</small></button>
 </section>
 <section id="view-menu" class="menu" role="menu" hidden aria-label="Ansicht">
+  <button id="view-dir" role="menuitem" hidden>🧭 <span>Blickrichtung</span><small id="view-dir-name"></small></button>
   <button id="palette" role="menuitem">🎨 <span>Farbe</span><small id="palette-name"></small></button>
   <button id="outlines" role="menuitem" hidden>◎ <span>Anklickbare Gebäude</span><small id="outlines-name"></small></button>
   <button id="depth" role="menuitem" aria-pressed="false" hidden>⛰ <span>Tiefeneffekt</span><small>D</small></button>
@@ -502,6 +503,7 @@ reduced.addEventListener('change',preference);document.addEventListener('wheel',
 <script src="../app/life.js"></script>
 <script src="../app/streets.js"></script>
 <script src="../app/report.js"></script>
+<script src="../app/views.js"></script>
 <script src="../app/locate.js"></script>
 </body>
 </html>

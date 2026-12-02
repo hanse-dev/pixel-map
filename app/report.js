@@ -66,6 +66,8 @@
     const tag = document.createElement('script'); tag.src = 'https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit'; tag.async = true; tag.onload = render;
     document.head.append(tag);
   }
+  // which painted direction the spot is on (DATA.views); the main map has none or the first
+  const viewName = () => { const v = (DATA.views || []).find(v => v.id === DATA.city_id); return v && DATA.views[0].id !== v.id ? v.label : '' };
   const version = () => ((DATA.tiles_base || '').match(/([0-9a-f]{12}-[0-9a-f]{6})\/?$/) || [])[1] || '';
   function tileImage(h) {                                          // the art tile one level up, about 512 map px around the spot
     const spec = DATA.viewer_tiles || {}, L = (spec.max_level || 14) - 1, T = (spec.tile_size || 256) * 2;
@@ -80,7 +82,7 @@
       try {
         const token = window.turnstile && widget !== null ? turnstile.getResponse(widget) : '';
         const q = await fetch(cfg.worker, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({
-          kind, text, where, x: h.x, y: h.y, osm: h.building ? h.building.osm : '', link: linkTo(h), image: tileImage(h), version: version(), token }) });
+          kind, text, where, x: h.x, y: h.y, osm: h.building ? h.building.osm : '', link: linkTo(h), image: tileImage(h), version: version(), view: viewName(), token }) });
         const r = await q.json().catch(() => ({}));
         if (!q.ok || !r.ok) throw new Error(r.error || 'Senden fehlgeschlagen.');
         $('report-form').hidden = true; $('report-done').hidden = false;
@@ -93,7 +95,7 @@
     }
     const title = `${kind}: ${place(h)}`.slice(0, 120);
     const body = [`**Was:** ${kind}`, `**Wo:** ${where}`, h.building ? `**Gebäude:** ${h.building.osm}` : null,
-      `**Kartenpunkt:** ${h.x}, ${h.y} (Karte ${version()})`, `**Auf der Karte:** ${linkTo(h)}`, '', text || '(ohne Beschreibung)'].filter(v => v !== null).join('\n');
+      viewName() ? `**Ansicht:** ${viewName()}` : null, `**Kartenpunkt:** ${h.x}, ${h.y} (Karte ${version()})`, `**Auf der Karte:** ${linkTo(h)}`, '', text || '(ohne Beschreibung)'].filter(v => v !== null).join('\n');
     window.open(`https://github.com/${cfg.github}/issues/new?` + new URLSearchParams({ title, body, ...(cfg.label ? { labels: cfg.label } : {}) }), '_blank', 'noopener');
     if (window.pixelMapCount) pixelMapCount('fehler-gemeldet', 'Fehler gemeldet');
     dialog.close();

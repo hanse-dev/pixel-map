@@ -43,7 +43,7 @@ def main():
         return
     areas = defaultdict(list)
     for i in found:
-        area = next((l['name'] for l in i['labels'] if l['name'].startswith('Bereich ')), 'ohne Bereich')
+        area = next((l['name'] for l in i['labels'] if 'Bereich ' in l['name']), 'ohne Bereich')   # 'Süden · Bereich 3_4' for other directions
         point = re.search(r'<!-- stelle:(\d+),(\d+)', i['body'] or '')
         areas[area].append((i, point.groups() if point else None))
     for area in sorted(areas):

@@ -32,13 +32,14 @@ export default {
     const kind = clean(r.kind, 60) || 'Meldung', where = clean(r.where, 200), text = clean(r.text, 2000);
     const osm = /^(way|relation|node)\/\d+$/.test(r.osm || '') ? r.osm : '';
     const http = v => /^https:\/\/[^\s<>"]+$/.test(v || '') ? v : '';
-    const link = http(r.link), image = http(r.image), version = clean(r.version, 40), area = `Bereich ${Math.floor(x / STRIDE)}_${Math.floor(y / STRIDE)}`;
+    const view = clean(r.view, 40), tag = view ? view.replace(/^Blick von /, '') : '';   // painted direction; empty = main map
+    const link = http(r.link), image = http(r.image), version = clean(r.version, 40), area = `${tag ? tag + ' · ' : ''}Bereich ${Math.floor(x / STRIDE)}_${Math.floor(y / STRIDE)}`;
 
     const gh = (path, init = {}) => fetch(`https://api.github.com/repos/${env.GITHUB_REPO}${path}`, { ...init,
       headers: { 'Authorization': `Bearer ${env.GITHUB_TOKEN}`, 'Accept': 'application/vnd.github+json', 'User-Agent': 'pixel-map-meldung', 'X-GitHub-Api-Version': '2022-11-28', ...(init.body ? { 'Content-Type': 'application/json' } : {}) } });
 
     const entry = [
-      `**Was:** ${kind}`, `**Wo:** ${where || `Kartenpunkt ${x}, ${y}`}`,
+      `**Was:** ${kind}`, `**Wo:** ${where || `Kartenpunkt ${x}, ${y}`}`, view ? `**Ansicht:** ${view}` : null,
       osm ? `**Gebäude:** https://www.openstreetmap.org/${osm}` : null,
       `**Kartenpunkt:** ${x}, ${y} · ${area}${version ? ` · Karte ${version}` : ''}`,
       link ? `**Auf der Karte:** ${link}` : null, image ? `**Bild der Stelle:** ${image}` : null,
@@ -49,8 +50,9 @@ export default {
     let same = null;
     const open = await gh(`/issues?state=open&labels=${encodeURIComponent(LABEL)}&per_page=100`).then(q => q.ok ? q.json() : []).catch(() => []);
     for (const issue of open) {
-      const m = /<!-- stelle:(\d+),(\d+) osm:(\S*) -->/.exec(issue.body || ''); if (!m) continue;
-      if ((osm && m[3] === osm) || Math.hypot(+m[1] - x, +m[2] - y) <= NEAR) { same = issue; break }
+      const m = /<!-- stelle:(\d+),(\d+) osm:(\S*)(?: ansicht:(\S*))? -->/.exec(issue.body || ''); if (!m) continue;
+      const sameView = (m[4] || '') === tag.replace(/\s/g, '_');           // pixel spots only compare within one direction
+      if ((osm && m[3] === osm) || (sameView && Math.hypot(+m[1] - x, +m[2] - y) <= NEAR)) { same = issue; break }
     }
     if (same) {
       const q = await gh(`/issues/${same.number}/comments`, { method: 'POST', body: JSON.stringify({ body: `### Weitere Meldung\n${entry}` }) });
@@ -58,7 +60,7 @@ export default {
       return reply(200, { ok: true, number: same.number, merged: true });
     }
     const title = `${kind}: ${where || `Kartenpunkt ${x}, ${y}`}`.slice(0, 120);
-    const q = await gh('/issues', { method: 'POST', body: JSON.stringify({ title, labels: [LABEL, area], body: `${entry}\n\n<!-- stelle:${x},${y} osm:${osm} -->` }) });
+    const q = await gh('/issues', { method: 'POST', body: JSON.stringify({ title, labels: [LABEL, area, ...(tag ? [`Ansicht: ${tag}`] : [])], body: `${entry}\n\n<!-- stelle:${x},${y} osm:${osm}${tag ? ` ansicht:${tag.replace(/\s/g, '_')}` : ''} -->` }) });
     if (!q.ok) return reply(502, { error: 'Meldung konnte nicht gespeichert werden.' });
     return reply(200, { ok: true, number: (await q.json()).number, merged: false });
   }
