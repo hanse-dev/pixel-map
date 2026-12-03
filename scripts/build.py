@@ -572,6 +572,10 @@ def main(argv=None):
             meta = make_tiles(name, root, out, configs); base = ''
         (out / 'tiles.json').write_text(json.dumps({'base': base}) + '\n')         # for other apps on the same map
         (out / 'index.html').write_text(city_page(name, configs[name], cities, meta['outline'], meta['tiles'], meta['fill'], base, meta['hitmap']))
+        for old in configs[name].get('aliases', []):    # an earlier address of this page keeps working
+            (SITE / old).mkdir(exist_ok=True)
+            (SITE / old / 'index.html').write_text(f'<!doctype html><meta charset="utf-8"><meta http-equiv="refresh" content="0;url=../{name}/">'
+                                                   f'<script>location.replace("../{name}/"+location.hash)</script><a href="../{name}/">Karte öffnen</a>')
         (out / 'viewer.html').write_text('<!doctype html><meta charset="utf-8"><meta http-equiv="refresh" content="0;url=./">'
                                          '<script>location.replace("./"+location.hash)</script><a href="./">Karte öffnen</a>')
         print(f'built {name}' + (f' (tiles from {base})' if base else ''))

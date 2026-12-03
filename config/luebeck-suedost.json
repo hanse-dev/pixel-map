@@ -1,8 +1,8 @@
 {
- "title": "Lübeck – Blick von Süden",
+ "title": "Lübeck – Blick nach Südosten",
  "lang": "de",
  "opening": "marienkirche",
- "status": "Die Karte von Süden gesehen, gemalt wie die Hauptkarte. Rundgänge, Nacht und neu gemalte Wahrzeichen gibt es in dieser Ansicht noch nicht.",
+ "status": "Die Karte mit Blick nach Südosten, gemalt wie die Hauptkarte. Rundgänge, Nacht und neu gemalte Wahrzeichen gibt es in dieser Ansicht noch nicht.",
  "landmarks": [
   {
    "id": "marienkirche",
@@ -279,5 +279,8 @@
   "label": "Kartenfehler"
  },
  "layout_note": "\"seitenleiste\" (Leiste links mit Tabs) oder \"klassisch\" (Leiste unten); zum Vergleich in der Adresse ?seite=1 bzw. ?seite=0",
- "view_of": "luebeck"
+ "view_of": "luebeck",
+ "aliases": [
+  "luebeck-sued"
+ ]
 }

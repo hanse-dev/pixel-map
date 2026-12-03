@@ -32,7 +32,7 @@ export default {
     const kind = clean(r.kind, 60) || 'Meldung', where = clean(r.where, 200), text = clean(r.text, 2000);
     const osm = /^(way|relation|node)\/\d+$/.test(r.osm || '') ? r.osm : '';
     const http = v => /^https:\/\/[^\s<>"]+$/.test(v || '') ? v : '';
-    const view = clean(r.view, 40), tag = view ? view.replace(/^Blick von /, '') : '';   // painted direction; empty = main map
+    const view = clean(r.view, 60), tag = view ? view.replace(/^(Altstadt, )?Blick nach /, '') : '';   // painted direction; empty = main map
     const link = http(r.link), image = http(r.image), version = clean(r.version, 40), area = `${tag ? tag + ' · ' : ''}Bereich ${Math.floor(x / STRIDE)}_${Math.floor(y / STRIDE)}`;
 
     const gh = (path, init = {}) => fetch(`https://api.github.com/repos/${env.GITHUB_REPO}${path}`, { ...init,
