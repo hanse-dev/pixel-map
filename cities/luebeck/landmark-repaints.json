@@ -58,9 +58,9 @@
   },
   {
    "name": "Marienkirche",
-   "try": "zoom2-ref-2",
-   "note": "photo reference: aerial image from the west (Carsten Steger, CC BY-SA 4.0, info/img/luebeck/Q695065.jpg); green copper spires and roofs instead of brick spires; night: one window, kept where the day map changed",
-   "raw_sha256": "848dcc04050873e745680acb04d092fc7fe7d4c86cf8e5ece913887e9139b0d6",
+   "try": "zoom2-0",
+   "note": "from geometry only (no photo: with the aerial photo the model copied its view and put the towers in front); west towers at the left, nave to the lower right, green copper spires and roofs; night: one window kept where the day map changed",
+   "raw_sha256": "a09635fb239efc4367d3ca1565969de412f98552f1f66ce20057466bb103cb9f",
    "mask_sha256": "4e1b788b5e4a5790ffdff78edd3aa8bffeb47160e9780a93b3fefad1d55ca7ae"
   }
  ],
