@@ -289,6 +289,10 @@
    "label": "Altstadt, Blick nach Norden"
   },
   {
+   "id": "luebeck-nordost",
+   "label": "Altstadt, Blick nach Nordosten"
+  },
+  {
    "id": "luebeck-ost",
    "label": "Altstadt, Blick nach Osten"
   }
