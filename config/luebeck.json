@@ -308,6 +308,10 @@
   {
    "id": "luebeck-suedwest",
    "label": "Altstadt, Blick nach Südwesten"
+  },
+  {
+   "id": "luebeck-west",
+   "label": "Altstadt, Blick nach Westen"
   }
  ],
  "spires": [
