@@ -26,7 +26,7 @@ main = json.loads((ROOT / 'config' / f"{cfg.get('view_of') or a.view}.json").rea
 spires = main.get('spires', [])
 if not cfg.get('view_of') and 'spires_main' in cfg:            # the main map: only churches not repainted by hand
     spires = [x for x in spires if x['wikidata'] in cfg['spires_main']]
-src = bundle / ('map-before-spires.png' if (bundle / 'map-before-spires.png').exists() else 'map.png')
+src = bundle / 'map.png'                                      # repainted landmarks stay; only brick-red spire pixels change
 art = np.asarray(Image.open(src).convert('RGB')).astype(np.float32) / 255
 hm = np.asarray(Image.open(bundle / 'hitmap.png').convert('RGB')).astype(np.uint32)
 ids = hm[..., 0] | (hm[..., 1] << 8) | (hm[..., 2] << 16)
