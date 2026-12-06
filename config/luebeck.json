@@ -298,7 +298,8 @@
   },
   {
    "id": "luebeck-suedost",
-   "label": "Blick nach Südosten"
+   "label": "Blick nach Südosten",
+   "whole": true
   },
   {
    "id": "luebeck-sued",

@@ -35,17 +35,19 @@
   const bySector = new Map(views.map(v => [sector(v.bearing), v]));
   for (let i = 0; i < 8; i++) {
     const a = (i * 45 - bearing) * Math.PI / 180, r = 31, view = bySector.get(i), now = i === sector(bearing);
-    const g = el('g', { class: `dir${view ? ' has' : ''}${now ? ' now' : ''}`, transform: `translate(${(Math.sin(a) * r).toFixed(1)},${(-Math.cos(a) * r).toFixed(1)})` });
+    const g = el('g', { class: `dir${view ? ' has' : ''}${now ? ' now' : ''}${view && view.whole ? ' whole' : ''}`, transform: `translate(${(Math.sin(a) * r).toFixed(1)},${(-Math.cos(a) * r).toFixed(1)})` });
     el('circle', { r: 8.5 }, g); el('text', {}, g).textContent = SHORT[i];
     if (view && !now) {
       g.setAttribute('tabindex', '0'); g.setAttribute('role', 'button'); g.setAttribute('aria-label', `Zur Ansicht: ${view.label}`);
-      const title = el('title', {}, g); title.textContent = view.label;
+      const title = el('title', {}, g); title.textContent = `${view.label} – ${view.whole ? 'ganze Karte' : 'nur Altstadt'}`;
       g.addEventListener('click', () => go(view));
       g.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); go(view) } });
     }
   }
   const label = document.createElement('span');
-  label.textContent = `Blick nach ${NAMES[sector(bearing)]}`;
+  const scope = here ? (here.whole ? 'ganze Karte' : 'nur Altstadt') : '';
+  label.textContent = `Blick nach ${NAMES[sector(bearing)]}${scope ? ' · ' + scope : ''}`;
+  label.title = 'Die ganze Karte gibt es mit Blick nach ' + views.filter(v => v.whole).map(v => NAMES[sector(v.bearing)]).join(' und ') + ' (gelber Ring); die anderen Richtungen zeigen die Altstadt.';
   box.replaceChildren(svg, label); box.hidden = false;
   const place = () => { const mini = document.getElementById('mini'); box.style.right = mini && mini.getBoundingClientRect().width > 0 ? '' : '12px' };   // no overview map (phones): to the edge
   place(); addEventListener('resize', place);
@@ -58,6 +60,10 @@
   button.onclick = () => go(next);
   addEventListener('keydown', e => { if ((e.key === 'v' || e.key === 'V') && !e.target.closest('input,textarea,select')) go(next) });
   const m = /#blick=(\d+),(\d+),([\d.]+)/.exec(location.hash);   // arriving from another direction
+  if (m && here && !here.whole) setTimeout(() => {          // arriving in an Altstadt view: say so once
+    const pill = document.getElementById('pill'); if (!pill) return;
+    pill.textContent = 'Diese Richtung zeigt nur die Altstadt. Die ganze Karte gibt es nach ' + views.filter(v => v.whole).map(v => NAMES[sector(v.bearing)]).join(' und ') + '.';
+    pill.classList.add('visible'); setTimeout(() => pill.classList.remove('visible'), 4500) }, 900);
   if (m) setTimeout(() => { const zs = +m[3]; setPose({ s: zs, x: vw / 2 - +m[1] * zs, y: vh / 2 - +m[2] * zs });
     try { history.replaceState(null, '', location.pathname + location.search) } catch {} }, 650);
 })();

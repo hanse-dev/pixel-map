@@ -489,7 +489,7 @@ def views_of(name, config):
         if cam.exists():
             c = json.loads(cam.read_text())
             out.append({'id': v['id'], 'label': v['label'], 'href': f"../{v['id']}/", 'matrix': c['pixel_matrix'], 'z0': c.get('z0_m', 15),
-                        'bearing': c.get('bearing_deg')})
+                        'bearing': c.get('bearing_deg'), 'whole': not v['id'].startswith(main + '-') or v.get('whole', False)})
     return out if len(out) > 1 else []
 
 
