@@ -1,0 +1,413 @@
+{
+  "format": "pixel-map-bundle/1",
+  "city": "luebeck-innenstadt-270",
+  "title": "L\u00fcbeck Innenstadt, gedreht um 270\u00b0",
+  "size": [
+    7486,
+    4716
+  ],
+  "tiles": {
+    "map": {
+      "tile_size": 256,
+      "overlap": 1,
+      "format": "png",
+      "max_level": 13,
+      "tile_count": 785,
+      "levels": {
+        "13": {
+          "width": 7486,
+          "height": 4716,
+          "columns": 30,
+          "rows": 19
+        },
+        "12": {
+          "width": 3743,
+          "height": 2358,
+          "columns": 15,
+          "rows": 10
+        },
+        "11": {
+          "width": 1872,
+          "height": 1179,
+          "columns": 8,
+          "rows": 5
+        },
+        "10": {
+          "width": 936,
+          "height": 590,
+          "columns": 4,
+          "rows": 3
+        },
+        "9": {
+          "width": 468,
+          "height": 295,
+          "columns": 2,
+          "rows": 2
+        },
+        "8": {
+          "width": 234,
+          "height": 148,
+          "columns": 1,
+          "rows": 1
+        },
+        "7": {
+          "width": 117,
+          "height": 74,
+          "columns": 1,
+          "rows": 1
+        },
+        "6": {
+          "width": 59,
+          "height": 37,
+          "columns": 1,
+          "rows": 1
+        },
+        "5": {
+          "width": 30,
+          "height": 19,
+          "columns": 1,
+          "rows": 1
+        },
+        "4": {
+          "width": 15,
+          "height": 10,
+          "columns": 1,
+          "rows": 1
+        },
+        "3": {
+          "width": 8,
+          "height": 5,
+          "columns": 1,
+          "rows": 1
+        },
+        "2": {
+          "width": 4,
+          "height": 3,
+          "columns": 1,
+          "rows": 1
+        },
+        "1": {
+          "width": 2,
+          "height": 2,
+          "columns": 1,
+          "rows": 1
+        },
+        "0": {
+          "width": 1,
+          "height": 1,
+          "columns": 1,
+          "rows": 1
+        }
+      },
+      "resampling": "box",
+      "image_sha256": "48fc6aad804c56ce2b7368190225e28b9ce3e19e41860cd99f5564c64336de60"
+    },
+    "source": {
+      "tile_size": 256,
+      "overlap": 1,
+      "format": "png",
+      "max_level": 13,
+      "tile_count": 785,
+      "levels": {
+        "13": {
+          "width": 7486,
+          "height": 4716,
+          "columns": 30,
+          "rows": 19
+        },
+        "12": {
+          "width": 3743,
+          "height": 2358,
+          "columns": 15,
+          "rows": 10
+        },
+        "11": {
+          "width": 1872,
+          "height": 1179,
+          "columns": 8,
+          "rows": 5
+        },
+        "10": {
+          "width": 936,
+          "height": 590,
+          "columns": 4,
+          "rows": 3
+        },
+        "9": {
+          "width": 468,
+          "height": 295,
+          "columns": 2,
+          "rows": 2
+        },
+        "8": {
+          "width": 234,
+          "height": 148,
+          "columns": 1,
+          "rows": 1
+        },
+        "7": {
+          "width": 117,
+          "height": 74,
+          "columns": 1,
+          "rows": 1
+        },
+        "6": {
+          "width": 59,
+          "height": 37,
+          "columns": 1,
+          "rows": 1
+        },
+        "5": {
+          "width": 30,
+          "height": 19,
+          "columns": 1,
+          "rows": 1
+        },
+        "4": {
+          "width": 15,
+          "height": 10,
+          "columns": 1,
+          "rows": 1
+        },
+        "3": {
+          "width": 8,
+          "height": 5,
+          "columns": 1,
+          "rows": 1
+        },
+        "2": {
+          "width": 4,
+          "height": 3,
+          "columns": 1,
+          "rows": 1
+        },
+        "1": {
+          "width": 2,
+          "height": 2,
+          "columns": 1,
+          "rows": 1
+        },
+        "0": {
+          "width": 1,
+          "height": 1,
+          "columns": 1,
+          "rows": 1
+        }
+      },
+      "resampling": "box",
+      "image_sha256": "ada9083ec14fb60ab655a7bbc8fbaa15eb989b2ddde25f29f0d61401fcc9ce64"
+    },
+    "depth": {
+      "tile_size": 256,
+      "overlap": 1,
+      "format": "png",
+      "max_level": 13,
+      "tile_count": 785,
+      "levels": {
+        "13": {
+          "width": 7486,
+          "height": 4716,
+          "columns": 30,
+          "rows": 19
+        },
+        "12": {
+          "width": 3743,
+          "height": 2358,
+          "columns": 15,
+          "rows": 10
+        },
+        "11": {
+          "width": 1872,
+          "height": 1179,
+          "columns": 8,
+          "rows": 5
+        },
+        "10": {
+          "width": 936,
+          "height": 590,
+          "columns": 4,
+          "rows": 3
+        },
+        "9": {
+          "width": 468,
+          "height": 295,
+          "columns": 2,
+          "rows": 2
+        },
+        "8": {
+          "width": 234,
+          "height": 148,
+          "columns": 1,
+          "rows": 1
+        },
+        "7": {
+          "width": 117,
+          "height": 74,
+          "columns": 1,
+          "rows": 1
+        },
+        "6": {
+          "width": 59,
+          "height": 37,
+          "columns": 1,
+          "rows": 1
+        },
+        "5": {
+          "width": 30,
+          "height": 19,
+          "columns": 1,
+          "rows": 1
+        },
+        "4": {
+          "width": 15,
+          "height": 10,
+          "columns": 1,
+          "rows": 1
+        },
+        "3": {
+          "width": 8,
+          "height": 5,
+          "columns": 1,
+          "rows": 1
+        },
+        "2": {
+          "width": 4,
+          "height": 3,
+          "columns": 1,
+          "rows": 1
+        },
+        "1": {
+          "width": 2,
+          "height": 2,
+          "columns": 1,
+          "rows": 1
+        },
+        "0": {
+          "width": 1,
+          "height": 1,
+          "columns": 1,
+          "rows": 1
+        }
+      },
+      "resampling": "box",
+      "image_sha256": "184290a21c6b3561db4e9aa6c09fed98a441c6d47095a09b90e6cbb80ece10be"
+    },
+    "hitmap": {
+      "tile_size": 256,
+      "overlap": 1,
+      "format": "png",
+      "max_level": 13,
+      "tile_count": 785,
+      "levels": {
+        "13": {
+          "width": 7486,
+          "height": 4716,
+          "columns": 30,
+          "rows": 19
+        },
+        "12": {
+          "width": 3743,
+          "height": 2358,
+          "columns": 15,
+          "rows": 10
+        },
+        "11": {
+          "width": 1872,
+          "height": 1179,
+          "columns": 8,
+          "rows": 5
+        },
+        "10": {
+          "width": 936,
+          "height": 590,
+          "columns": 4,
+          "rows": 3
+        },
+        "9": {
+          "width": 468,
+          "height": 295,
+          "columns": 2,
+          "rows": 2
+        },
+        "8": {
+          "width": 234,
+          "height": 148,
+          "columns": 1,
+          "rows": 1
+        },
+        "7": {
+          "width": 117,
+          "height": 74,
+          "columns": 1,
+          "rows": 1
+        },
+        "6": {
+          "width": 59,
+          "height": 37,
+          "columns": 1,
+          "rows": 1
+        },
+        "5": {
+          "width": 30,
+          "height": 19,
+          "columns": 1,
+          "rows": 1
+        },
+        "4": {
+          "width": 15,
+          "height": 10,
+          "columns": 1,
+          "rows": 1
+        },
+        "3": {
+          "width": 8,
+          "height": 5,
+          "columns": 1,
+          "rows": 1
+        },
+        "2": {
+          "width": 4,
+          "height": 3,
+          "columns": 1,
+          "rows": 1
+        },
+        "1": {
+          "width": 2,
+          "height": 2,
+          "columns": 1,
+          "rows": 1
+        },
+        "0": {
+          "width": 1,
+          "height": 1,
+          "columns": 1,
+          "rows": 1
+        }
+      },
+      "resampling": "nearest",
+      "image_sha256": "73574ec4b1d13420be67d46164596982ab6eec6d310a09219ae4599dae39065c"
+    }
+  },
+  "credits": {
+    "attribution": [
+      "GeoBasis-DE/LVermGeo SH, CC BY 4.0 (bDOM20, DGM1, DOP20)",
+      "(c) OpenStreetMap contributors, ODbL"
+    ],
+    "art": "FLUX.2 Klein 9B (FLUX Non-Commercial) with Pixel Art Redmond (Apache-2.0); non-commercial use only",
+    "osm": "\u00a9 OpenStreetMap contributors, ODbL 1.0"
+  },
+  "files": {
+    "buildings.json": "9abf23671571d4a10d70f9178c9c49ef13128ea6314d96c8d2175c76e1eedf86",
+    "camera.json": "881d122e3a44cd7542a8a7be42bd3032298817881e5ade750fd30c9309f91a4d",
+    "depth.dzi": "6929cb7efe41eac62496e337e6c0cbf261a04585adfe8e3112e38475281c01d0",
+    "depth.png": "184290a21c6b3561db4e9aa6c09fed98a441c6d47095a09b90e6cbb80ece10be",
+    "ground.json": "a0bedf939af863a013e06c0e9b615bf15685d2f6da4a018ec730a1acf9b4f839",
+    "hitmap.dzi": "6929cb7efe41eac62496e337e6c0cbf261a04585adfe8e3112e38475281c01d0",
+    "hitmap.png": "73574ec4b1d13420be67d46164596982ab6eec6d310a09219ae4599dae39065c",
+    "map.dzi": "6929cb7efe41eac62496e337e6c0cbf261a04585adfe8e3112e38475281c01d0",
+    "map.png": "48fc6aad804c56ce2b7368190225e28b9ce3e19e41860cd99f5564c64336de60",
+    "source.dzi": "6929cb7efe41eac62496e337e6c0cbf261a04585adfe8e3112e38475281c01d0",
+    "source.png": "ada9083ec14fb60ab655a7bbc8fbaa15eb989b2ddde25f29f0d61401fcc9ce64",
+    "walkable.json": "b2528b8d22d47eeac292c722826a84023249d76ed84ee06a212f699b85b983af"
+  }
+}
