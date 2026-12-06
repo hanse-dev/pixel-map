@@ -50,7 +50,7 @@
    "mask_sha256": "070b84762fa6b3853fe6f413130a57722e20700cce15a0975b2ee927cb0510b9"
   },
   {
-   "name": "Theater L\u00fcbeck",
+   "name": "Theater Lübeck",
    "try": "zoom2-ref-2",
    "note": "photo reference: Wikimedia Commons file of info/img/luebeck/Q2415873.jpg (CC BY-SA 3.0); mask from the bundle hit map (landmark_inputs_bundle.py); night: one window repainted, kept inside the mask",
    "raw_sha256": "1beac21dfa3faf5f21b2d4f2e42d514e5118db27c59410faf9c6ed18772a4d8e",
@@ -71,5 +71,28 @@
    "how": "rail_paint.py with landmarks2/allot.txt over allot-mask3-fix.npy",
    "out": "outputs/allot-paint3"
   }
- ]
+ ],
+ "spires": {
+  "method": "upper part of each church (depth ≥ share of its top) recoloured to copper patina, lightness kept",
+  "churches": [
+   {
+    "name": "Petrikirche",
+    "wikidata": "Q896458",
+    "pixels": 1945,
+    "from_height_m": 46.2
+   },
+   {
+    "name": "Jakobikirche",
+    "wikidata": "Q375042",
+    "pixels": 1369,
+    "from_height_m": 53.1
+   },
+   {
+    "name": "Aegidienkirche",
+    "wikidata": "Q316973",
+    "pixels": 1705,
+    "from_height_m": 44.5
+   }
+  ]
+ }
 }
