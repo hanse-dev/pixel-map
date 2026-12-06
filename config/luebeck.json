@@ -299,6 +299,10 @@
   {
    "id": "luebeck-suedost",
    "label": "Blick nach Südosten"
+  },
+  {
+   "id": "luebeck-sued",
+   "label": "Altstadt, Blick nach Süden"
   }
  ]
 }
