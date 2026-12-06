@@ -309,5 +309,27 @@
    "id": "luebeck-suedwest",
    "label": "Altstadt, Blick nach Südwesten"
   }
+ ],
+ "spires": [
+  {
+   "name": "Marienkirche",
+   "wikidata": "Q695065"
+  },
+  {
+   "name": "Dom",
+   "wikidata": "Q3916007"
+  },
+  {
+   "name": "Petrikirche",
+   "wikidata": "Q896458"
+  },
+  {
+   "name": "Jakobikirche",
+   "wikidata": "Q375042"
+  },
+  {
+   "name": "Aegidienkirche",
+   "wikidata": "Q316973"
+  }
  ]
 }

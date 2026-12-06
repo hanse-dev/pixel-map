@@ -1,0 +1,38 @@
+{
+ "landmarks": [],
+ "spires": {
+  "method": "upper part of each church (depth ≥ share of its top) recoloured to copper patina, lightness kept",
+  "churches": [
+   {
+    "name": "Marienkirche",
+    "wikidata": "Q695065",
+    "pixels": 4542,
+    "from_height_m": 61.6
+   },
+   {
+    "name": "Dom",
+    "wikidata": "Q3916007",
+    "pixels": 1713,
+    "from_height_m": 54.7
+   },
+   {
+    "name": "Petrikirche",
+    "wikidata": "Q896458",
+    "pixels": 1733,
+    "from_height_m": 45.9
+   },
+   {
+    "name": "Jakobikirche",
+    "wikidata": "Q375042",
+    "pixels": 1171,
+    "from_height_m": 53.1
+   },
+   {
+    "name": "Aegidienkirche",
+    "wikidata": "Q316973",
+    "pixels": 1613,
+    "from_height_m": 44.5
+   }
+  ]
+ }
+}
