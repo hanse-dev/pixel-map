@@ -16,7 +16,7 @@ Prüfblätter mit Foto + Ansichten, Fehler in die Warteschlange (`pixel-map-lueb
 | Salzspeicher | Nord, Süd, Ost, West | flacher Block oder verwaschene Giebel statt sechs Giebelhäuser | Nord **erledigt** im zweiten Anlauf (niedriger Block, parallele Dächer); Süd **erledigt** im dritten Anlauf (feinere Auflösung, parallele Dächer); Ost, West neu gemalt (Giebelreihe am Fluss) |
 | Dom | Ost | Kuppelbau statt zwei Westtürme und langes Schiff | **erledigt** (7.12.) |
 | St. Matthäi | alle | hoher neugotischer Turmhelm (dunkler Schiefer, Ecktürmchen) fehlt, Turm wie ein Schornstein | **alle 8 erledigt** (hoher Helm über der Maske: Einsetzen mit `BLEND_UP=150 BLEND_TOWER=30`, breiter Turm zusätzlich `BLEND_GROW=14`) |
-| Propsteikirche Herz Jesu | alle | Turmhelm (schlanker Schieferhelm, Uhrengiebel) fehlt oder zu klein | in Warteschlange |
+| Propsteikirche Herz Jesu | alle | Turmhelm (schlanker Schieferhelm, Uhrengiebel) fehlt oder zu klein | Nord, Nordost **erledigt**; übrige in Warteschlange |
 
 ## A2. Fehlende Details – wird auf der GPU nachgemalt (Hinweis vom 7.12.)
 
