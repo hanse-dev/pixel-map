@@ -13,7 +13,7 @@ Prüfblätter mit Foto + Ansichten, Fehler in die Warteschlange (`pixel-map-lueb
 | Holstentor | Nord, Nordost, Ost, Süd, Südwest, West | Rundturm, Herrenhaus oder Doppelkegel statt Tor mit zwei Rundtürmen und Kegeldächern | Nord, Nordost, Ost, Südwest **erledigt**; Süd **erledigt** im zweiten Anlauf (Seitenansicht: zwei Rundtürme hintereinander, Schieferkegel); West **erledigt** |
 | Burgtor | alle außer Nordwest | Backsteinklotz statt Torturm mit grünem Barockhelm | **alle 7 erledigt** (7.12.) |
 | Rathaus | alle außer Nordwest | Innenhofblock ohne schwarze Schaufassade mit Windlöchern | **alle 7 erledigt** (7.12.) |
-| Salzspeicher | Nord, Süd, Ost, West | flacher Block oder verwaschene Giebel statt sechs Giebelhäuser | Nord **erledigt** im zweiten Anlauf (niedriger Block, parallele Dächer); Süd: auch zweiter Anlauf zu groß, überdeckt das Holstentor – verworfen, dritter Anlauf in feinerer Auflösung (zoom4) in Warteschlange; Ost, West neu gemalt (Giebelreihe am Fluss) |
+| Salzspeicher | Nord, Süd, Ost, West | flacher Block oder verwaschene Giebel statt sechs Giebelhäuser | Nord **erledigt** im zweiten Anlauf (niedriger Block, parallele Dächer); Süd **erledigt** im dritten Anlauf (feinere Auflösung, parallele Dächer); Ost, West neu gemalt (Giebelreihe am Fluss) |
 | Dom | Ost | Kuppelbau statt zwei Westtürme und langes Schiff | **erledigt** (7.12.) |
 | St. Matthäi | alle | hoher neugotischer Turmhelm fehlt | später |
 | Propsteikirche Herz Jesu | Nord, Ost, Südost | Turmhelm fehlt oder zu klein | später |
