@@ -62,6 +62,18 @@
    "note": "from geometry only (no photo: with the aerial photo the model copied its view and put the towers in front); west towers at the left, nave to the lower right, green copper spires and roofs; night: one window kept where the day map changed",
    "raw_sha256": "a09635fb239efc4367d3ca1565969de412f98552f1f66ce20057466bb103cb9f",
    "mask_sha256": "4e1b788b5e4a5790ffdff78edd3aa8bffeb47160e9780a93b3fefad1d55ca7ae"
+  },
+  {
+   "wikidata": "Q316973",
+   "try": "zoom2-1",
+   "note": "repainted from geometry and a description of the building",
+   "raw_sha256": "d0eab5b07e9f3719c3c6a1bd930272bf6936cf180f9a6cef5bc652b93bfa6db9"
+  },
+  {
+   "wikidata": "Q896458",
+   "try": "zoom2-2",
+   "note": "repainted from geometry and a description of the building",
+   "raw_sha256": "d2463157e86294b9ccaf330ca049c958d0fb027e274fb9ee62d63c01a35eacd2"
   }
  ],
  "rails": "all rails repainted from OSM tracks: outputs/rail-paint3 (track templates at 2x, bridges excluded)",

@@ -31,7 +31,7 @@ jetzt diese Merkmale ausdrücklich (`captions.json`).
 | Aegidienkirche | alle 7 Ansichten | Turm rund mit Kegel statt quadratisch mit achteckigem Helm; Dach mit türkisen Glitzerflecken | **alle 7 erledigt** (quadratischer Turm, achteckiger Helm, sauberes Dach) |
 | Petrikirche | alle 7 Ansichten | Turm ohne Fenster und Ecktürmchen, Schiff ohne Fenster | **alle 7 erledigt** (Südost: untere Schiffswand liegt außerhalb der Maske, dort noch grüne Flecken) |
 | Jakobikirche | Ost, Südost, Süd, West | Turm ohne Fenster, West: grelles türkises Dach | **alle 4 erledigt** (Turm mit Fenstern, Helm mit Ecktürmchen; West: Dach wieder kupfergrün statt grell) |
-| Aegidienkirche, Petrikirche | Nordwest (Hauptkarte) | wie oben | in Warteschlange (7.12., 14:54) |
+| Aegidienkirche, Petrikirche | Nordwest (Hauptkarte) | wie oben | **erledigt** (7.12.) |
 
 ## B. Falsche Farbe – Putzbauten als Backstein gemalt (alle Ansichten, auch Hauptkarte)
 
