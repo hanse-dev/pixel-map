@@ -48,7 +48,7 @@ Jedes Wahrzeichen in allen 8 Ansichten nebeneinander und neben dem Wikipedia-Fot
 | Gebäude | Ansichten | Abweichung | Stand |
 |---|---|---|---|
 | Marienkirche | Südost, Süd, Südwest, West | Helme mit Ecktürmchen und Laterne, Uhren – sonst schlichte Helme ohne Uhren | **alle 4 erledigt** – schlichte Helme ohne Uhren in jeder Ansicht |
-| Dom | Nord, Süd | Turm als runder Schornstein ohne Fenster | in Warteschlange |
+| Dom | Nord, Süd | Turm als runder Schornstein ohne Fenster | **erledigt** (quadratischer Turm mit Fenstern und Kupferhelm) |
 | Petrikirche | Nord, Nordost | Nord ohne Uhr, Nordost Uhr unten an der Tür | in Warteschlange |
 | Jakobikirche | Nord, Nordost, Südwest | Nord/Nordost noch alter Schornsteinturm ohne Fenster; Südwest türkises Glitzerdach | in Warteschlange |
 | Katharinenkirche | alle 8 (auch Hauptkarte) | Hauptkarte: rotes Ziegeldach statt Kupfer; übrige: zerfaserte Dächer mit türkisen Kanten, kein Dachreiter | in Warteschlange |
