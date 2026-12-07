@@ -33,6 +33,31 @@ jetzt diese Merkmale ausdrücklich (`captions.json`).
 | Jakobikirche | Ost, Südost, Süd, West | Turm ohne Fenster, West: grelles türkises Dach | **alle 4 erledigt** (Turm mit Fenstern, Helm mit Ecktürmchen; West: Dach wieder kupfergrün statt grell) |
 | Aegidienkirche, Petrikirche | Nordwest (Hauptkarte) | wie oben | **erledigt** (7.12.) |
 
+## A3. Einheitlichkeit über alle Ansichten (Hinweis vom 7.12.)
+
+Jedes Wahrzeichen in allen 8 Ansichten nebeneinander und neben dem Wikipedia-Foto. Festgelegte Merkmale (so in
+`captions.json`), die in jeder Ansicht gleich sein sollen:
+
+- **Marienkirche:** zwei quadratische Türme, schlichte schlanke Kupferhelme über vier kleinen Giebeln, keine Ecktürmchen, keine Laterne, keine Uhren; grünes Kupferdach, Kapellenkranz.
+- **Dom:** zwei quadratische Westtürme mit Fenstern und schlichten Kupferhelmen; aus Nord und Süd stehen sie hintereinander.
+- **Petrikirche:** quadratischer Turm, Kupferhelm mit vier Ecktürmchen, je eine Uhr oben unter dem Helm.
+- **Jakobikirche:** quadratischer Turm mit Fenstern, Kupferhelm mit Ecktürmchen, keine Uhren; grünes Dach.
+- **Katharinenkirche:** kein Turm, steiles grünes Kupferdach mit einem schlanken Dachreiter, hoher Westgiebel.
+- **Salzspeicher:** sechs Giebelhäuser, jedes mit eigenem roten Ziegeldach.
+
+| Gebäude | Ansichten | Abweichung | Stand |
+|---|---|---|---|
+| Marienkirche | Südost, Süd, Südwest, West | Helme mit Ecktürmchen und Laterne, Uhren – sonst schlichte Helme ohne Uhren | in Warteschlange |
+| Dom | Nord, Süd | Turm als runder Schornstein ohne Fenster | in Warteschlange |
+| Petrikirche | Nord, Nordost | Nord ohne Uhr, Nordost Uhr unten an der Tür | in Warteschlange |
+| Jakobikirche | Nord, Nordost, Südwest | Nord/Nordost noch alter Schornsteinturm ohne Fenster; Südwest türkises Glitzerdach | in Warteschlange |
+| Katharinenkirche | alle 8 (auch Hauptkarte) | Hauptkarte: rotes Ziegeldach statt Kupfer; übrige: zerfaserte Dächer mit türkisen Kanten, kein Dachreiter | in Warteschlange |
+| Holstentor | Südost | rote Kegel mit weißen Flecken statt Schiefer – war übersehen | in Warteschlange |
+| Burgtor | Ost | Kuppel ohne Laterne, Turm ohne Fenster | in Warteschlange |
+| Salzspeicher | Nordost, Südost, Südwest | verwaschene Ruinenoptik bzw. ein Block mit Gauben | in Warteschlange |
+| Salzspeicher | Ost, West | Dächer grau statt rot | klein, später umfärben |
+| Aegidienkirche, Rathaus | alle | passen zueinander | – |
+
 ## B. Falsche Farbe – Putzbauten als Backstein gemalt (alle Ansichten, auch Hauptkarte)
 
 Das Modell malt fast jedes Haus in rotem Backstein. Weiß, gelb oder ocker verputzt sind in Wirklichkeit unter anderem:
