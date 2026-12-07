@@ -51,7 +51,7 @@ Jedes Wahrzeichen in allen 8 Ansichten nebeneinander und neben dem Wikipedia-Fot
 | Dom | Nord, Süd | Turm als runder Schornstein ohne Fenster | **erledigt** (quadratischer Turm mit Fenstern und Kupferhelm) |
 | Petrikirche | Nord, Nordost | Nord ohne Uhr, Nordost Uhr unten an der Tür | **erledigt** (Uhr oben unter dem Helm) |
 | Jakobikirche | Nord, Nordost, Südwest | Nord/Nordost noch alter Schornsteinturm ohne Fenster; Südwest türkises Glitzerdach | **alle 3 erledigt** (ohne Uhren, sauberes Kupferdach) |
-| Katharinenkirche | alle 8 (auch Hauptkarte) | Hauptkarte: rotes Ziegeldach statt Kupfer; übrige: zerfaserte Dächer mit türkisen Kanten, kein Dachreiter | in Warteschlange |
+| Katharinenkirche | alle 8 (auch Hauptkarte) | Hauptkarte: rotes Ziegeldach statt Kupfer; übrige: zerfaserte Dächer mit türkisen Kanten, kein Dachreiter | Hauptkarte, Nord **erledigt** (Kupferdach, Dachreiter; Hauptkarte mit kleinem zweiten Reiter am Westgiebel); übrige in Warteschlange |
 | Holstentor | Südost | rote Kegel mit weißen Flecken statt Schiefer – war übersehen | in Warteschlange |
 | Burgtor | Ost | Kuppel ohne Laterne, Turm ohne Fenster | in Warteschlange |
 | Salzspeicher | Nordost, Südost, Südwest | verwaschene Ruinenoptik bzw. ein Block mit Gauben | in Warteschlange |
