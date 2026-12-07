@@ -28,7 +28,7 @@ jetzt diese Merkmale ausdrücklich (`captions.json`).
 | Marienkirche | Südost, West, Südwest | Türme als glatte Klötze ohne Fenster; West: Chor als Giebelfassade statt Kapellenkranz | **alle drei erledigt** (Fenster, Uhren, Strebepfeiler, Kapellenkranz) |
 | Dom | Nordost, Südost, Südwest | Türme ohne Fenster, Schiffdach fleckig/zerfasert | **alle drei erledigt** |
 | Dom | Nordwest (Hauptkarte) | eine Turmspitze rot statt Kupfergrün | **erledigt** (grün, `spires.py`) |
-| Aegidienkirche | alle 7 Ansichten | Turm rund mit Kegel statt quadratisch mit achteckigem Helm; Dach mit türkisen Glitzerflecken | Nord **erledigt** (quadratischer Turm, achteckiger Helm); übrige in Warteschlange |
+| Aegidienkirche | alle 7 Ansichten | Turm rund mit Kegel statt quadratisch mit achteckigem Helm; Dach mit türkisen Glitzerflecken | Nord, Nordost, Ost **erledigt** (quadratischer Turm, achteckiger Helm); übrige in Warteschlange |
 | Petrikirche | alle 7 Ansichten | Turm ohne Fenster und Ecktürmchen, Schiff ohne Fenster | in Warteschlange |
 | Jakobikirche | Ost, Südost, Süd, West | Turm ohne Fenster, West: grelles türkises Dach | in Warteschlange |
 | Aegidienkirche, Petrikirche | Nordwest (Hauptkarte) | wie oben | nach den Ansichten, wenn das Rezept trägt |
