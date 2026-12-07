@@ -8,3 +8,4 @@ cities/*/*.dzi
 cities/*/*_files/
 worker/.dev.vars
 __pycache__/
+cities/*/map-before-*.png

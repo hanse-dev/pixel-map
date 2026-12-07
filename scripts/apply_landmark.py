@@ -12,6 +12,7 @@ ROOT = Path(__file__).resolve().parents[1]
 view, folder, run = sys.argv[1], Path(sys.argv[2]), sys.argv[3]
 bundle = ROOT / 'cities' / view; m = bundle / 'map.png'
 old = hashlib.sha256(m.read_bytes()).hexdigest()
+import shutil; shutil.copyfile(m, bundle / 'map-before-last-landmark.png')       # one step back, if the blend looks wrong in place
 IC = Path.home() / 'MyStuff/repos/isometric-cities'
 subprocess.run([str(IC / '.venv/bin/python'), str(IC / 'outputs/recipes/landmark_blend.py'), str(m), str(folder), run, str(m)], check=True)
 new = hashlib.sha256(m.read_bytes()).hexdigest()

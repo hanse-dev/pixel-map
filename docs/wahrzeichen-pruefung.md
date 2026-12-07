@@ -10,7 +10,7 @@ Prüfblätter mit Foto + Ansichten, Fehler in die Warteschlange (`pixel-map-lueb
 | Gebäude | Ansichten | Befund | Stand |
 |---|---|---|---|
 | Marienkirche | Nord, Nordost, Ost | runde/kegelförmige Türme statt quadratischer | **erledigt** (7.12.) |
-| Holstentor | Nord, Nordost, Ost, Süd, Südwest, West | Rundturm, Herrenhaus oder Doppelkegel statt Tor mit zwei Rundtürmen und Kegeldächern | Nord, Nordost, Ost **erledigt**, Rest in Warteschlange |
+| Holstentor | Nord, Nordost, Ost, Süd, Südwest, West | Rundturm, Herrenhaus oder Doppelkegel statt Tor mit zwei Rundtürmen und Kegeldächern | Nord, Nordost, Ost, Südwest **erledigt**; Süd: alle 3 Versuche zeigen das Tor frontal, aus Süden sieht man es von der Seite – beim Einsetzen abgeschnitten, verworfen, neuer Anlauf mit Seitenansicht nötig; West in Warteschlange |
 | Burgtor | alle außer Nordwest | Backsteinklotz statt Torturm mit grünem Barockhelm | in Warteschlange |
 | Rathaus | alle außer Nordwest | Innenhofblock ohne schwarze Schaufassade mit Windlöchern | in Warteschlange |
 | Salzspeicher | Nord, Süd, Ost, West | flacher Block oder verwaschene Giebel statt sechs Giebelhäuser | in Warteschlange |
