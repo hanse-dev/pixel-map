@@ -9,10 +9,10 @@ Prüfblätter mit Foto + Ansichten, Fehler in die Warteschlange (`pixel-map-lueb
 
 | Gebäude | Ansichten | Befund | Stand |
 |---|---|---|---|
-| Marienkirche | Nord, Nordost, Ost | runde/kegelförmige Türme statt quadratischer | **erledigt** (7.12.) |
+| Marienkirche | Nord, Nordost, Ost, Süd | runde/kegelförmige Türme statt quadratischer | Nord, Nordost, Ost **erledigt** (7.12.); Süd (beim Rathaus aufgefallen) in Warteschlange |
 | Holstentor | Nord, Nordost, Ost, Süd, Südwest, West | Rundturm, Herrenhaus oder Doppelkegel statt Tor mit zwei Rundtürmen und Kegeldächern | Nord, Nordost, Ost, Südwest **erledigt**; Süd: alle 3 Versuche zeigen das Tor frontal, aus Süden sieht man es von der Seite – beim Einsetzen abgeschnitten, verworfen, neuer Anlauf mit Seitenansicht nötig; West **erledigt** |
 | Burgtor | alle außer Nordwest | Backsteinklotz statt Torturm mit grünem Barockhelm | Nord, Nordost, Ost, Süd, Südwest, West **erledigt**; Südost in Warteschlange |
-| Rathaus | alle außer Nordwest | Innenhofblock ohne schwarze Schaufassade mit Windlöchern | Nord, Nordost, Ost **erledigt**, Rest in Warteschlange |
+| Rathaus | alle außer Nordwest | Innenhofblock ohne schwarze Schaufassade mit Windlöchern | Nord, Nordost, Ost, Süd, Südost **erledigt**, Rest in Warteschlange |
 | Salzspeicher | Nord, Süd, Ost, West | flacher Block oder verwaschene Giebel statt sechs Giebelhäuser | in Warteschlange |
 | Dom | Ost | Kuppelbau statt zwei Westtürme und langes Schiff | in Warteschlange |
 | St. Matthäi | alle | hoher neugotischer Turmhelm fehlt | später |
