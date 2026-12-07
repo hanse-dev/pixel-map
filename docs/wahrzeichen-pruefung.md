@@ -10,10 +10,10 @@ Prüfblätter mit Foto + Ansichten, Fehler in die Warteschlange (`pixel-map-lueb
 | Gebäude | Ansichten | Befund | Stand |
 |---|---|---|---|
 | Marienkirche | Nord, Nordost, Ost, Süd | runde/kegelförmige Türme statt quadratischer | **erledigt** (7.12.) |
-| Holstentor | Nord, Nordost, Ost, Süd, Südwest, West | Rundturm, Herrenhaus oder Doppelkegel statt Tor mit zwei Rundtürmen und Kegeldächern | Nord, Nordost, Ost, Südwest **erledigt**; Süd: alle 3 Versuche zeigen das Tor frontal, aus Süden sieht man es von der Seite – beim Einsetzen abgeschnitten, verworfen, zweiter Anlauf mit Seitenansicht in Warteschlange (7.12.); West **erledigt** |
+| Holstentor | Nord, Nordost, Ost, Süd, Südwest, West | Rundturm, Herrenhaus oder Doppelkegel statt Tor mit zwei Rundtürmen und Kegeldächern | Nord, Nordost, Ost, Südwest **erledigt**; Süd **erledigt** im zweiten Anlauf (Seitenansicht: zwei Rundtürme hintereinander, Schieferkegel); West **erledigt** |
 | Burgtor | alle außer Nordwest | Backsteinklotz statt Torturm mit grünem Barockhelm | **alle 7 erledigt** (7.12.) |
 | Rathaus | alle außer Nordwest | Innenhofblock ohne schwarze Schaufassade mit Windlöchern | **alle 7 erledigt** (7.12.) |
-| Salzspeicher | Nord, Süd, Ost, West | flacher Block oder verwaschene Giebel statt sechs Giebelhäuser | Nord, Süd: alle Versuche als ein hohes Haus statt sechs niedriger Speicher – verworfen, zweiter Anlauf (sechs Sägezahn-Dächer, niedrig) läuft (7.12.); Ost, West neu gemalt (Giebelreihe am Fluss) |
+| Salzspeicher | Nord, Süd, Ost, West | flacher Block oder verwaschene Giebel statt sechs Giebelhäuser | Nord **erledigt** im zweiten Anlauf (niedriger Block, parallele Dächer); Süd: auch zweiter Anlauf zu groß, überdeckt das Holstentor – verworfen, dritter Anlauf in feinerer Auflösung (zoom4) in Warteschlange; Ost, West neu gemalt (Giebelreihe am Fluss) |
 | Dom | Ost | Kuppelbau statt zwei Westtürme und langes Schiff | **erledigt** (7.12.) |
 | St. Matthäi | alle | hoher neugotischer Turmhelm fehlt | später |
 | Propsteikirche Herz Jesu | Nord, Ost, Südost | Turmhelm fehlt oder zu klein | später |
@@ -25,7 +25,7 @@ jetzt diese Merkmale ausdrücklich (`captions.json`).
 
 | Gebäude | Ansichten | Befund | Stand |
 |---|---|---|---|
-| Marienkirche | Südost, West, Südwest | Türme als glatte Klötze ohne Fenster; West: Chor als Giebelfassade statt Kapellenkranz | in Warteschlange |
+| Marienkirche | Südost, West, Südwest | Türme als glatte Klötze ohne Fenster; West: Chor als Giebelfassade statt Kapellenkranz | Südost **erledigt** (Fenster, Uhren, Strebepfeiler); West, Südwest in Warteschlange |
 | Dom | Nordost, Südost, Südwest | Türme ohne Fenster, Schiffdach fleckig/zerfasert | in Warteschlange |
 | Dom | Nordwest (Hauptkarte) | eine Turmspitze rot statt Kupfergrün | **erledigt** (grün, `spires.py`) |
 | Aegidienkirche | alle 7 Ansichten | Turm rund mit Kegel statt quadratisch mit achteckigem Helm; Dach mit türkisen Glitzerflecken | in Warteschlange |
