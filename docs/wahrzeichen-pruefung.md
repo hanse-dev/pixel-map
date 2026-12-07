@@ -18,6 +18,21 @@ Prüfblätter mit Foto + Ansichten, Fehler in die Warteschlange (`pixel-map-lueb
 | St. Matthäi | alle | hoher neugotischer Turmhelm fehlt | später |
 | Propsteikirche Herz Jesu | Nord, Ost, Südost | Turmhelm fehlt oder zu klein | später |
 
+## A2. Fehlende Details – wird auf der GPU nachgemalt (Hinweis vom 7.12.)
+
+Zweiter Durchgang mit Blick auf Einzelheiten: Fenster, Strebepfeiler, Kapellen, Turmform. Die Beschreibungen nennen
+jetzt diese Merkmale ausdrücklich (`captions.json`).
+
+| Gebäude | Ansichten | Befund | Stand |
+|---|---|---|---|
+| Marienkirche | Südost, West, Südwest | Türme als glatte Klötze ohne Fenster; West: Chor als Giebelfassade statt Kapellenkranz | in Warteschlange |
+| Dom | Nordost, Südost, Südwest | Türme ohne Fenster, Schiffdach fleckig/zerfasert | in Warteschlange |
+| Dom | Nordwest (Hauptkarte) | eine Turmspitze rot statt Kupfergrün | **erledigt** (grün, `spires.py`) |
+| Aegidienkirche | alle 7 Ansichten | Turm rund mit Kegel statt quadratisch mit achteckigem Helm; Dach mit türkisen Glitzerflecken | in Warteschlange |
+| Petrikirche | alle 7 Ansichten | Turm ohne Fenster und Ecktürmchen, Schiff ohne Fenster | in Warteschlange |
+| Jakobikirche | Ost, Südost, Süd, West | Turm ohne Fenster, West: grelles türkises Dach | in Warteschlange |
+| Aegidienkirche, Petrikirche | Nordwest (Hauptkarte) | wie oben | nach den Ansichten, wenn das Rezept trägt |
+
 ## B. Falsche Farbe – Putzbauten als Backstein gemalt (alle Ansichten, auch Hauptkarte)
 
 Das Modell malt fast jedes Haus in rotem Backstein. Weiß, gelb oder ocker verputzt sind in Wirklichkeit unter anderem:
@@ -29,7 +44,7 @@ Wand und Dach getrennt über die Flächenart des Renderers – ohne GPU.
 
 ## C. Passt
 
-Marienkirche (Nordwest, Südost, Süd, Südwest, West), Dom (außer Ost), Petri-, Jakobi-, Aegidien-, Katharinenkirche,
+Marienkirche (Nordwest), Jakobikirche (Nordwest, Nord, Nordost, Südwest), Katharinenkirche,
 Musik- und Kongresshalle, Theater, Hansehalle, Schuppen 6/9/10/11, Buniamshof, Hubbrücke, Wasserkunst, Kaisertor,
 Zeughaus, Tor der Hoffnung, Kanzleigebäude, Zöllnerhaus und die Giebel- und Bürgerhäuser (im Kartenmaßstab nur als
 Dach und Giebel zu erkennen, Lage und Form stimmen). Grüne Turmhelme: in allen Ansichten per `scripts/spires.py`.
