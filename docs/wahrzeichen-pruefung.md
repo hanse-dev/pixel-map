@@ -29,8 +29,8 @@ jetzt diese Merkmale ausdrücklich (`captions.json`).
 | Dom | Nordost, Südost, Südwest | Türme ohne Fenster, Schiffdach fleckig/zerfasert | **alle drei erledigt** |
 | Dom | Nordwest (Hauptkarte) | eine Turmspitze rot statt Kupfergrün | **erledigt** (grün, `spires.py`) |
 | Aegidienkirche | alle 7 Ansichten | Turm rund mit Kegel statt quadratisch mit achteckigem Helm; Dach mit türkisen Glitzerflecken | **alle 7 erledigt** (quadratischer Turm, achteckiger Helm, sauberes Dach) |
-| Petrikirche | alle 7 Ansichten | Turm ohne Fenster und Ecktürmchen, Schiff ohne Fenster | Nord, Nordost, Ost, Südost, Süd, Südwest **erledigt** (Südost: untere Schiffswand liegt außerhalb der Maske, dort noch grüne Flecken); West in Warteschlange |
-| Jakobikirche | Ost, Südost, Süd, West | Turm ohne Fenster, West: grelles türkises Dach | in Warteschlange |
+| Petrikirche | alle 7 Ansichten | Turm ohne Fenster und Ecktürmchen, Schiff ohne Fenster | **alle 7 erledigt** (Südost: untere Schiffswand liegt außerhalb der Maske, dort noch grüne Flecken) |
+| Jakobikirche | Ost, Südost, Süd, West | Turm ohne Fenster, West: grelles türkises Dach | Ost, Südost **erledigt**; Süd, West in Warteschlange |
 | Aegidienkirche, Petrikirche | Nordwest (Hauptkarte) | wie oben | nach den Ansichten, wenn das Rezept trägt |
 
 ## B. Falsche Farbe – Putzbauten als Backstein gemalt (alle Ansichten, auch Hauptkarte)
