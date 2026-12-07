@@ -1,5 +1,12 @@
 {
- "landmarks": [],
+ "landmarks": [
+  {
+   "wikidata": "Q321229",
+   "try": "zoom4-1",
+   "note": "repainted from geometry and a description of the building",
+   "raw_sha256": "585e98ac16e66bd3988fd4cdefa2931c7e96b27c48ead048d3d1f6a544163b84"
+  }
+ ],
  "spires": {
   "method": "upper part of each church (depth ≥ share of its top) recoloured to copper patina, lightness kept",
   "churches": [
