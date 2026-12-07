@@ -29,7 +29,7 @@ jetzt diese Merkmale ausdrücklich (`captions.json`).
 | Dom | Nordost, Südost, Südwest | Türme ohne Fenster, Schiffdach fleckig/zerfasert | **alle drei erledigt** |
 | Dom | Nordwest (Hauptkarte) | eine Turmspitze rot statt Kupfergrün | **erledigt** (grün, `spires.py`) |
 | Aegidienkirche | alle 7 Ansichten | Turm rund mit Kegel statt quadratisch mit achteckigem Helm; Dach mit türkisen Glitzerflecken | **alle 7 erledigt** (quadratischer Turm, achteckiger Helm, sauberes Dach) |
-| Petrikirche | alle 7 Ansichten | Turm ohne Fenster und Ecktürmchen, Schiff ohne Fenster | in Warteschlange |
+| Petrikirche | alle 7 Ansichten | Turm ohne Fenster und Ecktürmchen, Schiff ohne Fenster | Nord, Nordost **erledigt**; übrige in Warteschlange |
 | Jakobikirche | Ost, Südost, Süd, West | Turm ohne Fenster, West: grelles türkises Dach | in Warteschlange |
 | Aegidienkirche, Petrikirche | Nordwest (Hauptkarte) | wie oben | nach den Ansichten, wenn das Rezept trägt |
 
