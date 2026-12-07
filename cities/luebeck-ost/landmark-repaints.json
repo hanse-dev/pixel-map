@@ -65,6 +65,12 @@
    "try": "zoom2-2",
    "note": "repainted from geometry and a description of the building",
    "raw_sha256": "5bdc2df624dd27b992b7cb40105b85f7cf92ca5b8b4fbd641e48d9149e0bea56"
+  },
+  {
+   "wikidata": "Q317388",
+   "try": "zoom2-0",
+   "note": "repainted from geometry and a description of the building",
+   "raw_sha256": "1dd042069caf26fbd8688fac741e9159664f5c435c00e8f770a59b99d9fe5870"
   }
  ],
  "spires": {
