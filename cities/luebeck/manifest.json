@@ -106,7 +106,7 @@
         }
       },
       "resampling": "box",
-      "image_sha256": "84fce885e15cb82f18b3c04580021b5e1b77a7067bdede8e9ba86f4a7be80ff3"
+      "image_sha256": "0a3b7bb6bf1aaa3a6010df5629b60ea470b34f1c4ce3417d2efe552ca64fec07"
     },
     "source": {
       "tile_size": 256,
@@ -430,7 +430,7 @@
     "hitmap.dzi": "dc016a93f4580d9affdfa8e22cc9c4d110d0f1a04cf7ef04bf512bee9456a8b6",
     "hitmap.png": "ba8e6096d06f5d21f84673569e8077321a89126b4e8fe11ea5e963ed8278f601",
     "map.dzi": "dc016a93f4580d9affdfa8e22cc9c4d110d0f1a04cf7ef04bf512bee9456a8b6",
-    "map.png": "84fce885e15cb82f18b3c04580021b5e1b77a7067bdede8e9ba86f4a7be80ff3",
+    "map.png": "0a3b7bb6bf1aaa3a6010df5629b60ea470b34f1c4ce3417d2efe552ca64fec07",
     "source.dzi": "dc016a93f4580d9affdfa8e22cc9c4d110d0f1a04cf7ef04bf512bee9456a8b6",
     "source.png": "fcab7a6e7d921503cc426321115dabc2147485eb74337ca992614111f1436dd4",
     "walkable.json": "d890f9a38cbd0c50e3f2d7969557ae94b1719d5ec1fbc846d6baa775b53a4b07"
