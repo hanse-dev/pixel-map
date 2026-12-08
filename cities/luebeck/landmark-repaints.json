@@ -98,6 +98,24 @@
    "try": "zoom2-1",
    "note": "repainted from geometry and a description of the building",
    "raw_sha256": "cc32d3745386f64701043574f83ad3397e2d2ae822cc97601cba9df36169a59c"
+  },
+  {
+   "wikidata": "Q2243060",
+   "try": "zoom4-1",
+   "note": "repainted from geometry and a description of the building",
+   "raw_sha256": "d9edfef7ea910d3baac6a3aeca019bcfd21c8c817a3be87354b2ce65e7b0a9d2"
+  },
+  {
+   "wikidata": "Q2245253",
+   "try": "zoom4-1",
+   "note": "repainted from geometry and a description of the building",
+   "raw_sha256": "216a379dffdf3a717b44eae6fd4286c5867c545195f25fbd1c807339fd036c14"
+  },
+  {
+   "wikidata": "Q24669830",
+   "try": "zoom4-0",
+   "note": "repainted from geometry and a description of the building",
+   "raw_sha256": "88b50eee433ea240812b4e49b035de582a3c83f4be2f2c2b671cf40cc995fac4"
   }
  ],
  "rails": "all rails repainted from OSM tracks: outputs/rail-paint3 (track templates at 2x, bridges excluded)",

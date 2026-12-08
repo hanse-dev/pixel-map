@@ -73,7 +73,7 @@ Schullehrerseminarhaus auf der Hauptkarte erledigt**. Sonst trifft es halbe Wän
 „weiß bzw. hellgelb verputzt“ neu gemalt, 2 Versuche je Auftrag, Hauptkarte zuerst. Kleinere sind im Kartenmaßstab
 nur ein paar Pixel und bleiben.
 
-Übernommen: Logenhaus (Hauptkarte).
+Übernommen: Logenhaus, Schloss Rantzau, Schlösschen Bellevue, Mengstraße 38 (Hauptkarte).
 
 ## C. Passt
 
