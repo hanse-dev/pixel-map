@@ -52,8 +52,8 @@ Jedes Wahrzeichen in allen 8 Ansichten nebeneinander und neben dem Wikipedia-Fot
 | Petrikirche | Nord, Nordost | Nord ohne Uhr, Nordost Uhr unten an der Tür | **erledigt** (Uhr oben unter dem Helm) |
 | Jakobikirche | Nord, Nordost, Südwest | Nord/Nordost noch alter Schornsteinturm ohne Fenster; Südwest türkises Glitzerdach | **alle 3 erledigt** (ohne Uhren, sauberes Kupferdach) |
 | Katharinenkirche | alle 8 (auch Hauptkarte) | Hauptkarte: rotes Ziegeldach statt Kupfer; übrige: zerfaserte Dächer mit türkisen Kanten, kein Dachreiter | Hauptkarte, Nord, Nordost, Ost, Süd, Südwest, West **erledigt**; Südost verworfen: das Kupferdach endet mitten auf dem Schiff an der Grenze der Gebäudefläche, Rest bleibt Ziegel – braucht größere Fläche (Kupferdach, Dachreiter; Hauptkarte mit kleinem zweiten Reiter am Westgiebel); übrige in Warteschlange |
-| Holstentor | Südost | rote Kegel mit weißen Flecken statt Schiefer – war übersehen | in Warteschlange |
-| Burgtor | Ost | Kuppel ohne Laterne, Turm ohne Fenster | in Warteschlange |
+| Holstentor | Südost | rote Kegel mit weißen Flecken statt Schiefer – war übersehen | **erledigt** (Schieferkegel, schwarze Ziegelbänder) |
+| Burgtor | Ost | Kuppel ohne Laterne, Turm ohne Fenster | verworfen: in der Kartenauflösung verschwinden die Fenster des Versuchs wieder, kein Gewinn – bleibt wie bisher |
 | Salzspeicher | Nordost, Südost, Südwest | verwaschene Ruinenoptik bzw. ein Block mit Gauben | in Warteschlange |
 | Salzspeicher | Ost, West | Dächer grau statt rot | klein, später umfärben |
 | Aegidienkirche, Rathaus | alle | passen zueinander | – |
