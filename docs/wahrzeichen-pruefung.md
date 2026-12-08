@@ -54,7 +54,7 @@ Jedes Wahrzeichen in allen 8 Ansichten nebeneinander und neben dem Wikipedia-Fot
 | Katharinenkirche | alle 8 (auch Hauptkarte) | Hauptkarte: rotes Ziegeldach statt Kupfer; übrige: zerfaserte Dächer mit türkisen Kanten, kein Dachreiter | Hauptkarte, Nord, Nordost, Ost, Süd, Südwest, West **erledigt**; Südost verworfen: das Kupferdach endet mitten auf dem Schiff an der Grenze der Gebäudefläche, Rest bleibt Ziegel – braucht größere Fläche (Kupferdach, Dachreiter; Hauptkarte mit kleinem zweiten Reiter am Westgiebel); übrige in Warteschlange |
 | Holstentor | Südost | rote Kegel mit weißen Flecken statt Schiefer – war übersehen | **erledigt** (Schieferkegel, schwarze Ziegelbänder) |
 | Burgtor | Ost | Kuppel ohne Laterne, Turm ohne Fenster | verworfen: in der Kartenauflösung verschwinden die Fenster des Versuchs wieder, kein Gewinn – bleibt wie bisher |
-| Salzspeicher | Nordost, Südost, Südwest | verwaschene Ruinenoptik bzw. ein Block mit Gauben | in Warteschlange |
+| Salzspeicher | Nordost, Südost, Südwest | verwaschene Ruinenoptik bzw. ein Block mit Gauben | Nordost, Südost **erledigt** (Giebelreihe mit roten Ziegeldächern); Südwest in Warteschlange |
 | Salzspeicher | Ost, West | Dächer grau statt rot | klein, später umfärben |
 | Aegidienkirche, Rathaus | alle | passen zueinander | – |
 
