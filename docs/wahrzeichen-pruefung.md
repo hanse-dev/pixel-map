@@ -29,7 +29,7 @@ jetzt diese Merkmale ausdrücklich (`captions.json`).
 | Dom | Nordost, Südost, Südwest | Türme ohne Fenster, Schiffdach fleckig/zerfasert | **alle drei erledigt** |
 | Dom | Nordwest (Hauptkarte) | eine Turmspitze rot statt Kupfergrün | **erledigt** (grün, `spires.py`) |
 | Aegidienkirche | alle 7 Ansichten | Turm rund mit Kegel statt quadratisch mit achteckigem Helm; Dach mit türkisen Glitzerflecken | **alle 7 erledigt** (quadratischer Turm, achteckiger Helm, sauberes Dach) |
-| Petrikirche | alle 7 Ansichten | Turm ohne Fenster und Ecktürmchen, Schiff ohne Fenster | **alle 7 erledigt** (Südost: grüner Fleck an der Schiffswand ist Teil des Versuchs selbst – größere Fläche hilft nicht, bräuchte neuen GPU-Versuch) |
+| Petrikirche | alle 7 Ansichten | Turm ohne Fenster und Ecktürmchen, Schiff ohne Fenster | **alle 7 erledigt** (Südost neu mit Uhr oben unter dem Helm; die grüne Fläche an der Schiffswand sind Bäume vor der Kirche, sie stehen so auch in der Vorlage) |
 | Jakobikirche | Ost, Südost, Süd, West | Turm ohne Fenster, West: grelles türkises Dach | **alle 4 erledigt** (Turm mit Fenstern, Helm mit Ecktürmchen; West: Dach wieder kupfergrün statt grell) |
 | Aegidienkirche, Petrikirche | Nordwest (Hauptkarte) | wie oben | **erledigt** (7.12.) |
 
@@ -55,7 +55,7 @@ Jedes Wahrzeichen in allen 8 Ansichten nebeneinander und neben dem Wikipedia-Fot
 | Holstentor | Südost | rote Kegel mit weißen Flecken statt Schiefer – war übersehen | **erledigt** (Schieferkegel, schwarze Ziegelbänder) |
 | Burgtor | Ost | Kuppel ohne Laterne, Turm ohne Fenster | verworfen: in der Kartenauflösung verschwinden die Fenster des Versuchs wieder, kein Gewinn – bleibt wie bisher |
 | Salzspeicher | Nordost, Südost, Südwest | verwaschene Ruinenoptik bzw. ein Block mit Gauben | **alle 3 erledigt** (Giebelreihe mit roten Ziegeldächern) |
-| Salzspeicher | Ost, West | Dächer grau statt rot | rechnerisches Umfärben verworfen (trifft Wasserkante statt Dächer); bei Bedarf auf der GPU neu malen |
+| Salzspeicher | Ost, West | Dächer grau statt rot | Umfärben verworfen (trifft Wasserkante); GPU-Versuch Ost verworfen (grelle Orangedächer verdecken die Treppengiebel, der jetzige Stand ist besser); West läuft |
 | Aegidienkirche, Rathaus | alle | passen zueinander | – |
 
 ## B. Falsche Farbe – Putzbauten als Backstein gemalt (alle Ansichten, auch Hauptkarte)
