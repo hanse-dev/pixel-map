@@ -64,8 +64,14 @@ Das Modell malt fast jedes Haus in rotem Backstein. Weiß, gelb oder ocker verpu
 Reformierte Kirche, Logenhaus, Schloss Rantzau, Behnhaus, Buddenbrookhaus (Fassade), Willy-Brandt-Haus, Hoghehus,
 Wolpmann'sches Haus, Gertrudenherberge, Lindesche Villa, Schlösschen Bellevue, Aegidienstraße 22, Mengstraße 38,
 Mühlenstraße 72, Königstraße 5, Königstraße 43, Rio, Progymnasium Dr. Bussenius, Werkmeister-Haus, An der Mauer 51,
-Schullehrerseminarhaus. Geplant: Fassaden (nicht die Dächer) dieser Gebäude rechnerisch in Putzfarbe umfärben,
-Wand und Dach getrennt über die Flächenart des Renderers – ohne GPU.
+Schullehrerseminarhaus.
+
+Stand 8.12.: Rechnerisches Umfärben (`scripts/plaster.py`, Wände über die Höhenkarte erkannt) klappt nur bei großen,
+frei stehenden Bauten, deren gemalte Fassade genau auf der Geometrie liegt: **Reformierte Kirche und
+Schullehrerseminarhaus auf der Hauptkarte erledigt**. Sonst trifft es halbe Wände oder Nachbardächer. Alle übrigen
+(115 Aufträge: jedes Haus in jeder Ansicht, in der es mindestens 1000 Pixel groß ist) werden auf der GPU mit
+„weiß bzw. hellgelb verputzt“ neu gemalt, 2 Versuche je Auftrag, Hauptkarte zuerst. Kleinere sind im Kartenmaßstab
+nur ein paar Pixel und bleiben.
 
 ## C. Passt
 

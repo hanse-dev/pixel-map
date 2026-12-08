@@ -130,5 +130,20 @@
     "from_height_m": 44.5
    }
   ]
- }
+ },
+ "plaster": [
+  {
+   "name": "Reformierte Kirche",
+   "wikidata": "Q1766218",
+   "colour": "cream",
+   "pixels": 711
+  },
+  {
+   "name": "Schullehrerseminarhaus",
+   "wikidata": "Q25089255",
+   "colour": "cream",
+   "pixels": 1793
+  }
+ ],
+ "plaster_method": "walls (height rises ~1 step per pixel upward) of plastered buildings: brick-red pixels to plaster colour, lightness pattern kept"
 }

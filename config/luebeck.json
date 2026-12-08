@@ -341,5 +341,109 @@
   "Q896458",
   "Q375042",
   "Q316973"
+ ],
+ "plaster": [
+  {
+   "name": "Reformierte Kirche",
+   "wikidata": "Q1766218",
+   "method": "recolour"
+  },
+  {
+   "name": "Logenhaus",
+   "wikidata": "Q17506040",
+   "method": "repaint"
+  },
+  {
+   "name": "Schloss Rantzau",
+   "wikidata": "Q2243060",
+   "method": "repaint"
+  },
+  {
+   "name": "Behnhaus",
+   "wikidata": "Q814533",
+   "colour": "white",
+   "method": "repaint"
+  },
+  {
+   "name": "Buddenbrookhaus",
+   "wikidata": "Q315187",
+   "colour": "white",
+   "method": "repaint"
+  },
+  {
+   "name": "Willy-Brandt-Haus",
+   "wikidata": "Q2581800",
+   "method": "repaint"
+  },
+  {
+   "name": "Hoghehus",
+   "wikidata": "Q1623386",
+   "method": "repaint"
+  },
+  {
+   "name": "Wolpmann'sches Haus",
+   "wikidata": "Q2592800",
+   "method": "repaint"
+  },
+  {
+   "name": "Gertrudenherberge",
+   "wikidata": "Q1515805",
+   "method": "repaint"
+  },
+  {
+   "name": "Lindesche Villa",
+   "wikidata": "Q1596371",
+   "method": "repaint"
+  },
+  {
+   "name": "Schlösschen Bellevue",
+   "wikidata": "Q2245253",
+   "method": "repaint"
+  },
+  {
+   "name": "Aegidienstraße 22",
+   "wikidata": "Q380609",
+   "method": "repaint"
+  },
+  {
+   "name": "Mengstraße 38",
+   "wikidata": "Q24669830",
+   "method": "repaint"
+  },
+  {
+   "name": "Mühlenstraße 72",
+   "wikidata": "Q1958522",
+   "method": "repaint"
+  },
+  {
+   "name": "Königstraße 5",
+   "wikidata": "Q1796493",
+   "method": "repaint"
+  },
+  {
+   "name": "Königstraße 43",
+   "wikidata": "Q17577149",
+   "method": "repaint"
+  },
+  {
+   "name": "Rio",
+   "wikidata": "Q1417152",
+   "method": "repaint"
+  },
+  {
+   "name": "Progymnasium Dr. Bussenius",
+   "wikidata": "Q18629959",
+   "method": "repaint"
+  },
+  {
+   "name": "Werkmeister-Haus",
+   "wikidata": "Q2560411",
+   "method": "repaint"
+  },
+  {
+   "name": "Schullehrerseminarhaus",
+   "wikidata": "Q25089255",
+   "method": "recolour"
+  }
  ]
 }
