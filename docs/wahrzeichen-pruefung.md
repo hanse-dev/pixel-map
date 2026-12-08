@@ -29,7 +29,7 @@ jetzt diese Merkmale ausdrücklich (`captions.json`).
 | Dom | Nordost, Südost, Südwest | Türme ohne Fenster, Schiffdach fleckig/zerfasert | **alle drei erledigt** |
 | Dom | Nordwest (Hauptkarte) | eine Turmspitze rot statt Kupfergrün | **erledigt** (grün, `spires.py`) |
 | Aegidienkirche | alle 7 Ansichten | Turm rund mit Kegel statt quadratisch mit achteckigem Helm; Dach mit türkisen Glitzerflecken | **alle 7 erledigt** (quadratischer Turm, achteckiger Helm, sauberes Dach) |
-| Petrikirche | alle 7 Ansichten | Turm ohne Fenster und Ecktürmchen, Schiff ohne Fenster | **alle 7 erledigt** (Südost: untere Schiffswand liegt außerhalb der Maske, dort noch grüne Flecken) |
+| Petrikirche | alle 7 Ansichten | Turm ohne Fenster und Ecktürmchen, Schiff ohne Fenster | **alle 7 erledigt** (Südost: grüner Fleck an der Schiffswand ist Teil des Versuchs selbst – größere Fläche hilft nicht, bräuchte neuen GPU-Versuch) |
 | Jakobikirche | Ost, Südost, Süd, West | Turm ohne Fenster, West: grelles türkises Dach | **alle 4 erledigt** (Turm mit Fenstern, Helm mit Ecktürmchen; West: Dach wieder kupfergrün statt grell) |
 | Aegidienkirche, Petrikirche | Nordwest (Hauptkarte) | wie oben | **erledigt** (7.12.) |
 
@@ -51,7 +51,7 @@ Jedes Wahrzeichen in allen 8 Ansichten nebeneinander und neben dem Wikipedia-Fot
 | Dom | Nord, Süd | Turm als runder Schornstein ohne Fenster | **erledigt** (quadratischer Turm mit Fenstern und Kupferhelm) |
 | Petrikirche | Nord, Nordost | Nord ohne Uhr, Nordost Uhr unten an der Tür | **erledigt** (Uhr oben unter dem Helm) |
 | Jakobikirche | Nord, Nordost, Südwest | Nord/Nordost noch alter Schornsteinturm ohne Fenster; Südwest türkises Glitzerdach | **alle 3 erledigt** (ohne Uhren, sauberes Kupferdach) |
-| Katharinenkirche | alle 8 (auch Hauptkarte) | Hauptkarte: rotes Ziegeldach statt Kupfer; übrige: zerfaserte Dächer mit türkisen Kanten, kein Dachreiter | Hauptkarte, Nord, Nordost, Ost, Süd, Südwest, West **erledigt**; Südost verworfen: das Kupferdach endet mitten auf dem Schiff an der Grenze der Gebäudefläche, Rest bleibt Ziegel – braucht größere Fläche (Kupferdach, Dachreiter; Hauptkarte mit kleinem zweiten Reiter am Westgiebel); übrige in Warteschlange |
+| Katharinenkirche | alle 8 (auch Hauptkarte) | Hauptkarte: rotes Ziegeldach statt Kupfer; übrige: zerfaserte Dächer mit türkisen Kanten, kein Dachreiter | **alle 8 erledigt** (Südost im zweiten Einsetzen mit größerer Fläche, `BLEND_GROW=26`) (Kupferdach, Dachreiter; Hauptkarte mit kleinem zweiten Reiter am Westgiebel); übrige in Warteschlange |
 | Holstentor | Südost | rote Kegel mit weißen Flecken statt Schiefer – war übersehen | **erledigt** (Schieferkegel, schwarze Ziegelbänder) |
 | Burgtor | Ost | Kuppel ohne Laterne, Turm ohne Fenster | verworfen: in der Kartenauflösung verschwinden die Fenster des Versuchs wieder, kein Gewinn – bleibt wie bisher |
 | Salzspeicher | Nordost, Südost, Südwest | verwaschene Ruinenoptik bzw. ein Block mit Gauben | **alle 3 erledigt** (Giebelreihe mit roten Ziegeldächern) |
