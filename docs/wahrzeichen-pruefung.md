@@ -51,11 +51,11 @@ Jedes Wahrzeichen in allen 8 Ansichten nebeneinander und neben dem Wikipedia-Fot
 | Dom | Nord, Süd | Turm als runder Schornstein ohne Fenster | **erledigt** (quadratischer Turm mit Fenstern und Kupferhelm) |
 | Petrikirche | Nord, Nordost | Nord ohne Uhr, Nordost Uhr unten an der Tür | **erledigt** (Uhr oben unter dem Helm) |
 | Jakobikirche | Nord, Nordost, Südwest | Nord/Nordost noch alter Schornsteinturm ohne Fenster; Südwest türkises Glitzerdach | **alle 3 erledigt** (ohne Uhren, sauberes Kupferdach) |
-| Katharinenkirche | alle 8 (auch Hauptkarte) | Hauptkarte: rotes Ziegeldach statt Kupfer; übrige: zerfaserte Dächer mit türkisen Kanten, kein Dachreiter | **alle 8 erledigt** (Südost im zweiten Einsetzen mit größerer Fläche, `BLEND_GROW=26`) (Kupferdach, Dachreiter; Hauptkarte mit kleinem zweiten Reiter am Westgiebel); übrige in Warteschlange |
+| Katharinenkirche | alle 8 (auch Hauptkarte) | Hauptkarte: rotes Ziegeldach statt Kupfer; übrige: zerfaserte Dächer mit türkisen Kanten, kein Dachreiter | **alle 8 erledigt** (Südost im zweiten Einsetzen mit größerer Fläche, `BLEND_GROW=26`) (Kupferdach, Dachreiter; Hauptkarte mit kleinem zweiten Reiter am Westgiebel – Neuversuch 8.12. ohne Gewinn, bleibt); übrige in Warteschlange |
 | Holstentor | Südost | rote Kegel mit weißen Flecken statt Schiefer – war übersehen | **erledigt** (Schieferkegel, schwarze Ziegelbänder) |
 | Burgtor | Ost | Kuppel ohne Laterne, Turm ohne Fenster | verworfen: in der Kartenauflösung verschwinden die Fenster des Versuchs wieder, kein Gewinn – bleibt wie bisher |
 | Salzspeicher | Nordost, Südost, Südwest | verwaschene Ruinenoptik bzw. ein Block mit Gauben | **alle 3 erledigt** (Giebelreihe mit roten Ziegeldächern) |
-| Salzspeicher | Ost, West | Dächer grau statt rot | Umfärben verworfen (trifft Wasserkante); GPU-Versuche Ost und West verworfen (grelle Orangedächer, fremd zur Pixeloptik; der jetzige Stand mit Treppengiebeln ist besser) – bleibt so |
+| Salzspeicher | Ost, West | Dächer grau statt rot | **erledigt** im dritten Anlauf (gedeckt rote Ziegel, Treppengiebel) |
 | Aegidienkirche, Rathaus | alle | passen zueinander | – |
 
 ## B. Falsche Farbe – Putzbauten als Backstein gemalt (alle Ansichten, auch Hauptkarte)
