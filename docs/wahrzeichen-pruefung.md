@@ -73,7 +73,7 @@ Schullehrerseminarhaus auf der Hauptkarte erledigt**. Sonst trifft es halbe Wän
 „weiß bzw. hellgelb verputzt“ neu gemalt, 2 Versuche je Auftrag, Hauptkarte zuerst. Kleinere sind im Kartenmaßstab
 nur ein paar Pixel und bleiben.
 
-Übernommen: Logenhaus, Schloss Rantzau, Schlösschen Bellevue, Mengstraße 38, Gertrudenherberge, Aegidienstraße 22, Hoghehus, Buddenbrookhaus (Hauptkarte); Logenhaus, Schullehrerseminarhaus, Gertrudenherberge, Reformierte Kirche, Schloss Rantzau, Lindesche Villa, Mengstraße 38, Aegidienstraße 22 (Südost). Verworfen (wirken aufgeklebt, heller Schleier am Rand): Behnhaus, Königstraße 5, Wolpmann'sches Haus, Mühlenstraße 72 auf der Hauptkarte.
+Übernommen: Logenhaus, Schloss Rantzau, Schlösschen Bellevue, Mengstraße 38, Gertrudenherberge, Aegidienstraße 22, Hoghehus, Buddenbrookhaus (Hauptkarte); Logenhaus, Schullehrerseminarhaus, Gertrudenherberge, Reformierte Kirche, Schloss Rantzau, Lindesche Villa, Mengstraße 38, Aegidienstraße 22, Schlösschen Bellevue, Willy-Brandt-Haus (Südost). Verworfen (wirken aufgeklebt, heller Schleier am Rand): Behnhaus, Königstraße 5, Wolpmann'sches Haus, Mühlenstraße 72 auf der Hauptkarte; Behnhaus Südost (bläulich-weißer Schimmer).
 
 ## C. Passt
 
