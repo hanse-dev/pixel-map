@@ -92,6 +92,12 @@
    "try": "zoom2-1",
    "note": "repainted from geometry and a description of the building",
    "raw_sha256": "d66c3a9e64fe27b3b7b0fd1ee601cd373609a3b3bb9f43aedbfe1e0c36ac8584"
+  },
+  {
+   "wikidata": "Q17506040",
+   "try": "zoom2-1",
+   "note": "repainted from geometry and a description of the building",
+   "raw_sha256": "cc32d3745386f64701043574f83ad3397e2d2ae822cc97601cba9df36169a59c"
   }
  ],
  "rails": "all rails repainted from OSM tracks: outputs/rail-paint3 (track templates at 2x, bridges excluded)",

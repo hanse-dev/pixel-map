@@ -53,7 +53,7 @@ Jedes Wahrzeichen in allen 8 Ansichten nebeneinander und neben dem Wikipedia-Fot
 | Jakobikirche | Nord, Nordost, Südwest | Nord/Nordost noch alter Schornsteinturm ohne Fenster; Südwest türkises Glitzerdach | **alle 3 erledigt** (ohne Uhren, sauberes Kupferdach) |
 | Katharinenkirche | alle 8 (auch Hauptkarte) | Hauptkarte: rotes Ziegeldach statt Kupfer; übrige: zerfaserte Dächer mit türkisen Kanten, kein Dachreiter | **alle 8 erledigt** (Südost im zweiten Einsetzen mit größerer Fläche, `BLEND_GROW=26`) (Kupferdach, Dachreiter; Hauptkarte mit kleinem zweiten Reiter am Westgiebel – Neuversuch 8.12. ohne Gewinn, bleibt); übrige in Warteschlange |
 | Holstentor | Südost | rote Kegel mit weißen Flecken statt Schiefer – war übersehen | **erledigt** (Schieferkegel, schwarze Ziegelbänder) |
-| Burgtor | Ost | Kuppel ohne Laterne, Turm ohne Fenster | verworfen: in der Kartenauflösung verschwinden die Fenster des Versuchs wieder, kein Gewinn – bleibt wie bisher |
+| Burgtor | Ost | Kuppel ohne Laterne, Turm ohne Fenster | **erledigt** im zweiten Anlauf (Kuppel mit Laterne und Spitze) |
 | Salzspeicher | Nordost, Südost, Südwest | verwaschene Ruinenoptik bzw. ein Block mit Gauben | **alle 3 erledigt** (Giebelreihe mit roten Ziegeldächern) |
 | Salzspeicher | Ost, West | Dächer grau statt rot | **erledigt** im dritten Anlauf (gedeckt rote Ziegel, Treppengiebel) |
 | Aegidienkirche, Rathaus | alle | passen zueinander | – |
@@ -72,6 +72,8 @@ Schullehrerseminarhaus auf der Hauptkarte erledigt**. Sonst trifft es halbe Wän
 (115 Aufträge: jedes Haus in jeder Ansicht, in der es mindestens 1000 Pixel groß ist) werden auf der GPU mit
 „weiß bzw. hellgelb verputzt“ neu gemalt, 2 Versuche je Auftrag, Hauptkarte zuerst. Kleinere sind im Kartenmaßstab
 nur ein paar Pixel und bleiben.
+
+Übernommen: Logenhaus (Hauptkarte).
 
 ## C. Passt
 
