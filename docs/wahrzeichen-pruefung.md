@@ -55,7 +55,7 @@ Jedes Wahrzeichen in allen 8 Ansichten nebeneinander und neben dem Wikipedia-Fot
 | Holstentor | Südost | rote Kegel mit weißen Flecken statt Schiefer – war übersehen | **erledigt** (Schieferkegel, schwarze Ziegelbänder) |
 | Burgtor | Ost | Kuppel ohne Laterne, Turm ohne Fenster | verworfen: in der Kartenauflösung verschwinden die Fenster des Versuchs wieder, kein Gewinn – bleibt wie bisher |
 | Salzspeicher | Nordost, Südost, Südwest | verwaschene Ruinenoptik bzw. ein Block mit Gauben | **alle 3 erledigt** (Giebelreihe mit roten Ziegeldächern) |
-| Salzspeicher | Ost, West | Dächer grau statt rot | Umfärben verworfen (trifft Wasserkante); GPU-Versuch Ost verworfen (grelle Orangedächer verdecken die Treppengiebel, der jetzige Stand ist besser); West läuft |
+| Salzspeicher | Ost, West | Dächer grau statt rot | Umfärben verworfen (trifft Wasserkante); GPU-Versuche Ost und West verworfen (grelle Orangedächer, fremd zur Pixeloptik; der jetzige Stand mit Treppengiebeln ist besser) – bleibt so |
 | Aegidienkirche, Rathaus | alle | passen zueinander | – |
 
 ## B. Falsche Farbe – Putzbauten als Backstein gemalt (alle Ansichten, auch Hauptkarte)
