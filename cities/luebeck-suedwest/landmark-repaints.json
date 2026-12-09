@@ -77,6 +77,18 @@
    "try": "zoom2-1",
    "note": "repainted from geometry and a description of the building",
    "raw_sha256": "a00d6d1cbcf882022a5ea34400ce38289ed4275c1e05cb480daa18e332cd3c0e"
+  },
+  {
+   "wikidata": "Q2243060",
+   "try": "zoom4-0",
+   "note": "repainted from geometry and a description of the building",
+   "raw_sha256": "2d2c4edcb0573bef869f38bce459e5c41fcb01798cb79b91d13ecf918a04c364"
+  },
+  {
+   "wikidata": "Q25089255",
+   "try": "zoom2-1",
+   "note": "repainted from geometry and a description of the building",
+   "raw_sha256": "a4622a06816aebbf7e9e5e8e674966c2753598d93c574ece4d925df23ed0e0cb"
   }
  ],
  "spires": {
